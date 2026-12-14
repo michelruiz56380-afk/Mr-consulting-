@@ -33,8 +33,22 @@
   status = 301
   force = true
 
+# Médias de la série ODG (vidéos, affiches), affichés par michelruiz.fr/mr-consulting/odg :
+# servis tels quels, avant la redirection générale.
+[[redirects]]
+  from = "/odg-media/*"
+  to = "/odg-media/:splat"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "https://michelruiz.fr/mr-consulting"
   status = 301
   force = true
+
+[[headers]]
+  for = "/odg-media/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Cache-Control = "public, max-age=604800"

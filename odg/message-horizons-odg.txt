@@ -1,0 +1,64 @@
+Crée UNE nouvelle page à l'adresse /mr-consulting/odg : la vitrine de la série vidéo « ODG — Ordres de grandeur ». C'est une page cachée : NE l'ajoute PAS au menu, au footer, aux liens internes ni au sitemap.xml. Mets-lui <meta name="robots" content="noindex, nofollow"> via le même système que les autres pages (HeadMeta / react-helmet). Title : « ODG — Ordres de grandeur, avec Oscar ». Ne modifie AUCUNE autre page, aucun texte existant, aucune balise SEO, ni le script Google tag.
+
+La page garde le header et le footer du site, la charte (fond #0b0c0f, ivoire #f3f1ec, gris #a6a39b, bleu #7a9cff) et le fond de particules. Les titres de cette page utilisent Montserrat ExtraBold italique (Google Fonts), les phrases en italique Instrument Serif. Style « plateforme de streaming » (type Netflix).
+
+TOUS LES MÉDIAS sont des URL externes, à utiliser telles quelles (ne les télécharge pas, ne les remplace pas) :
+Base : https://mrconsulting.netlify.app/odg-media/
+
+1) EN-TÊTE PLEIN ÉCRAN (hauteur ~85 vh sur ordinateur)
+- Image de fond : https://mrconsulting.netlify.app/odg-media/hero-oscar.jpg en object-fit: cover, object-position 30% 30% (Oscar sourit sous la Voie lactée). Dégradé sombre de la droite vers la gauche (transparent à 25 %, #0b0c0f à 92 % sur le bord droit) et vers le bas.
+- Texte aligné à DROITE, par-dessus le ciel, largeur max 520 px :
+  - Petit surtitre : « Une série originale MR Consulting »
+  - Titre H1 : « Ordres de grandeur » (Montserrat ExtraBold italique, très grand)
+  - Sous-titre en Instrument Serif italique bleu : « Avec Oscar, l'explorateur du réel. »
+  - Phrase : « Comprendre en quelques secondes ce que les chiffres seuls ne permettent pas d'imaginer. »
+  - Ligne d'infos grises : « 6 films · Formats 9:16 et 16:9 · Créé par Michel Ruiz » (le nombre = nombre de films de la liste)
+  - Bouton principal ivoire « ▶ Regarder l'épisode 1 » (ouvre le lecteur sur le premier film) et bouton secondaire gris translucide « Toute la collection » (ancre vers la collection).
+- Mobile : image en haut (ratio 4:3, cadrée sur le visage), texte en dessous, aligné à gauche.
+
+2) POURQUOI CE PROGRAMME (bande sous l'en-tête)
+Titre : « Pourquoi ce programme ? » suivi, en Instrument Serif italique bleu, de « Et si on changeait d'échelle ? »
+Trois colonnes avec un trait bleu au-dessus (une seule colonne sur mobile) :
+- « Rendre les chiffres visibles » — « Un milliard, 4,5 milliards d'années, 11 km de fond : des nombres qu'on lit sans les voir. Oscar les ramène à des objets du quotidien. »
+- « Une notion, une comparaison » — « Chaque film tient en moins d'une minute : une seule idée, une image qui frappe, un chiffre à retenir. »
+- « Vérifié avant d'être animé » — « Chaque chiffre vient d'une source institutionnelle et chaque calcul est refait. Pas de source fiable, pas de film. »
+
+3) LA COLLECTION (id="collection")
+- Titre « La collection » à gauche ; à droite des pastilles de filtre par thème : « Tous » puis chaque thème présent dans la liste (la pastille active est ivoire).
+- Grille d'affiches VERTICALES 9:16 (auto-fill, min 186 px ; 2 colonnes sur mobile), coins arrondis 10 px, fine bordure #232833 qui passe en bleu au survol avec un léger zoom (1.035) et un rond ivoire « lecture » en haut à droite.
+- Sur chaque affiche, en bas, sur un dégradé noir opaque : « ÉPISODE 001 » (petit, bleu) puis le titre (blanc, gras).
+- Sous chaque affiche : l'objectif de compréhension (gris, 14 px), puis « 53 s · Nombres et argent ».
+- La liste doit venir d'un SEUL tableau de données dans le code (pour pouvoir ajouter facilement jusqu'à 50 films) :
+
+[
+ {id:"001", titre:"Un million, un milliard", theme:"Nombres et argent", duree:53,
+  objectif:"Sentir l'écart entre un million et un milliard : à 1 € par seconde, l'un se dépense en 12 jours, l'autre en 32 ans.",
+  cle:"10⁶ s ≈ 12 jours · 10⁹ s ≈ 32 ans", poster:"poster-001.jpg", v916:"ODG-001-9x16.mp4", v169:"ODG-001-16x9.mp4"},
+ {id:"002", titre:"L'humanité dans un coup de pinceau", theme:"Temps et histoire", duree:47,
+  objectif:"Mesurer la place de l'humanité dans l'histoire de la Terre : si 4,54 milliards d'années tiennent sur les 330 m de la tour Eiffel, Homo sapiens n'en occupe que 2,2 cm.",
+  cle:"300 000 ans = 2,2 cm sur 330 m", poster:"poster-002.jpg", v916:"ODG-002-9x16.mp4", v169:"ODG-002-16x9.mp4"},
+ {id:"003", titre:"Le Soleil de la taille d'une orange", theme:"Espace", duree:40,
+  objectif:"Visualiser la taille et la distance du Soleil : s'il était une orange de 10 cm, la Terre serait un point de 0,9 mm posé à 10,7 m.",
+  cle:"Le Soleil est 109 fois plus large que la Terre", poster:"poster-003.jpg", v916:"ODG-003-9x16.mp4", v169:"ODG-003-16x9.mp4"},
+ {id:"005", titre:"La Terre est une pomme", theme:"Terre et océans", duree:37,
+  objectif:"Comprendre à quel point l'humain a peu percé la Terre : le forage le plus profond, 12 262 m à Kola, ne ferait que 0,096 mm sur une pomme de 10 cm.",
+  cle:"Moins que l'épaisseur d'une feuille de papier", poster:"poster-005.jpg", v916:"ODG-005-9x16.mp4", v169:"ODG-005-16x9.mp4"},
+ {id:"006", titre:"Une galaxie dans notre tête", theme:"Le corps humain", duree:47,
+  objectif:"Relier deux immensités : environ 86 milliards de neurones dans notre cerveau, 100 à 400 milliards d'étoiles dans la Voie lactée. Même ordre de grandeur.",
+  cle:"≈ 86 milliards de neurones", poster:"poster-006.jpg", v916:"ODG-006-9x16.mp4", v169:"ODG-006-16x9.mp4"},
+ {id:"008", titre:"Trente-trois tours Eiffel sous l'océan", theme:"Terre et océans", duree:35,
+  objectif:"Se représenter le point le plus profond de l'océan : 10 935 m au Challenger Deep, soit 33 tours Eiffel empilées dont la dernière pointe reste à environ 45 m sous l'eau.",
+  cle:"10 935 m ≈ 33 tours Eiffel", poster:"poster-008.jpg", v916:"ODG-008-9x16.mp4", v169:"ODG-008-16x9.mp4"}
+]
+(chaque nom de fichier se préfixe par https://mrconsulting.netlify.app/odg-media/)
+
+4) LECTEUR (au clic sur une affiche)
+- Fenêtre plein écran, fond #0b0c0f, bouton rond « × » en haut à droite (Échap ferme aussi). À la fermeture, la vidéo s'arrête.
+- À gauche : la vidéo 9:16 (balise <video controls playsinline autoplay>, hauteur ~86 vh, ratio 9:16, coins arrondis) avec l'affiche comme poster.
+- À droite (dessous sur mobile) : « ÉPISODE 001 · 53 s » en bleu, le titre, l'objectif, puis un encadré avec trait bleu à gauche : « Le chiffre à retenir » + la valeur « cle ».
+- Boutons : « Voir en 16:9 » (bascule sur le fichier v169 au même moment de la vidéo, le lecteur passe en largeur 16:9 centrée, le bouton devient « Revenir en 9:16 »), « ← » et « → » pour l'épisode précédent / suivant (flèches du clavier aussi).
+
+5) PIED DE BANDE
+Une ligne discrète : « ODG — Ordres de grandeur · Une série originale MR Consulting, créée par Michel Ruiz · Animations réalisées avec des outils d'intelligence artificielle, données vérifiées. »
+
+CONTRAINTES : responsive sans défilement horizontal (marges 16 px mini sur mobile), focus visibles, prefers-reduced-motion respecté, images en loading="lazy" sauf l'en-tête. Aucune autre page modifiée.
