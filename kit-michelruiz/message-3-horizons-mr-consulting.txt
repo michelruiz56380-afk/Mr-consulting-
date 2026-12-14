@@ -1,0 +1,166 @@
+Intègre le cabinet MR Consulting DANS ce site, sous l'adresse /mr-consulting, avec 4 sous-pages. MR Consulting est le cabinet de conseil de Michel Ruiz : ce n'est pas un site séparé, c'est une rubrique du site michelruiz.fr.
+
+RÈGLES
+- Utilise EXACTEMENT les textes ci-dessous, sans les reformuler ni les traduire.
+- Même header, même footer, même charte et même fond de particules (ImmersiveBackground) que le reste du site. Mets les attributs data-formation / data-canvas-x indiqués sur chaque section.
+- Ajoute « MR Consulting » dans le menu principal (lien interne vers /mr-consulting, même onglet).
+- Remplace TOUS les liens vers https://mrconsulting.netlify.app (encart du footer, encart de l'accueil…) par des liens internes vers /mr-consulting, qui s'ouvrent dans le même onglet (pas de target=_blank).
+- Les boutons de contact (WhatsApp, E-mail, Téléphone) réutilisent ceux de la section contact du site, avec les mêmes liens.
+- Ne modifie aucune autre page, aucun texte existant, aucune balise SEO, ni le script Google tag.
+- Pour chaque nouvelle page, ajoute un title et une meta description (indiqués ci-dessous) avec le même système que les autres pages (HeadMeta / react-helmet), et ajoute les 5 nouvelles adresses au sitemap.xml.
+- Version EN : laisse ces pages en français pour l'instant.
+
+════════ PAGE /mr-consulting ════════
+Title : MR Consulting — Conseil indépendant : accompagnement, audit, IA et création
+Meta description : MR Consulting est le cabinet de conseil de Michel Ruiz. Nous accompagnons entreprises et organisations sur leurs enjeux d’innovation, d’intelligence artificielle, de qualité et de création.
+
+Section 1 — Hero (data-formation="0" data-canvas-x="0.72", texte à gauche)
+Surtitre : MR Consulting — Cabinet de conseil indépendant
+Titre H1 : Accompagnement, audit, IA et création : [en Instrument Serif italique bleu :] nous rendons les technologies utiles et maîtrisées.
+Sous-titre : De l’idéation à la mise en œuvre, avec rigueur, pragmatisme et force de création.
+Bouton principal : Parler de mon projet (ancre vers la section contact de cette page)
+Bouton secondaire : Demander un premier échange (même ancre)
+
+Section 2 — Qui sommes-nous (data-formation="1" data-canvas-x="0.74", texte à gauche)
+Surtitre : 00 Qui est MR Consulting
+Titre H2 : MR Consulting est le cabinet de conseil de Michel Ruiz.
+Texte (grand, en manifeste) : Nous accompagnons entreprises et organisations sur leurs enjeux d’innovation, d’intelligence artificielle, de qualité et de création. Indépendants, nous intervenons avec une double culture : la rigueur de l’audit et l’expérience concrète du terrain entrepreneurial.
+Conclusion (en bleu) : Notre objectif est simple : des résultats clairs, utiles et durables.
+
+Section 3 — Index des expertises (data-formation="1" data-canvas-x="0.74")
+Surtitre : Quatre expertises, une même exigence
+Liste de 4 grands liens séparés par des filets (numéro mono + nom), chacun vers sa sous-page :
+  01 Accompagnement → /mr-consulting/accompagnement
+  02 Audit → /mr-consulting/audit
+  03 Intelligence artificielle → /mr-consulting/intelligence-artificielle
+  04 Idéation & Création → /mr-consulting/ideation-creation
+
+Section 4 — Accompagnement (data-formation="2" data-canvas-x="0.72", texte à gauche, grand numéro 01 en contour très discret)
+Surtitre : 01 Accompagnement · Stratégique & opérationnel
+Titre H2 : Nous vous accompagnons sur vos projets stratégiques et opérationnels.
+Texte : Que vous soyez dirigeant, responsable de projet ou startup, nous vous aidons à avancer avec méthode et clarté.
+Pastilles : Structuration · Priorisation · Choix technologiques · Pilotage · Montée en compétence
+Lien : Découvrir l'offre accompagnement → /mr-consulting/accompagnement
+
+Section 5 — Audit (data-formation="3" data-canvas-x="0.28", texte à droite, grand numéro 02 en contour très discret)
+Surtitre : 02 Audit · Qualité, processus, IA & innovation
+Titre H2 : Nous réalisons des audits de processus, de dispositifs qualité ou de projets IA et innovation.
+Texte : La rigueur au service de la décision.
+Pastilles : Évaluation objective · Identification des écarts · Recommandations actionnables · Plan d’amélioration
+Lien : Découvrir l'offre audit → /mr-consulting/audit
+
+Section 6 — Intelligence artificielle (data-formation="4" data-canvas-x="0.72", texte à gauche, grand numéro 03 en contour très discret)
+Surtitre : 03 Intelligence artificielle · Utile, gouvernée, maîtrisée
+Titre H2 : Nous vous aidons à intégrer l’IA de façon utile et maîtrisée.
+Texte : Pas d’IA pour l’IA : de la valeur concrète pour votre organisation.
+Pastilles : Cas d’usage · Agents conversationnels · Automatisation raisonnée · Gouvernance · Maîtrise des risques
+Lien : Découvrir l'offre intelligence artificielle → /mr-consulting/intelligence-artificielle
+
+Section 7 — Idéation & Création (data-formation="5" data-canvas-x="0.28", texte à droite, grand numéro 04 en contour très discret)
+Surtitre : 04 Idéation & Création · Marque, web, identité
+Titre H2 : Nous concevons et créons avec vous.
+Texte : De l’idée à la réalisation, avec une exigence de cohérence et d’impact.
+Pastilles : Matrice de marque · Charte graphique · Identité visuelle · Création de pages web · Storytelling · Supports de communication
+Lien : Découvrir l'offre idéation & création → /mr-consulting/ideation-creation
+
+Section 8 — Pourquoi MR Consulting (data-formation="6" data-canvas-x="0.7")
+Surtitre : 05 Pourquoi MR Consulting
+Titre (très grand) : Indépendant, par conviction.
+Liste en colonnes séparées par des filets (numéro mono 01…05, titre, texte) :
+  01 Interlocuteur unique et indépendant — Un seul point de contact, de la réflexion à la réalisation.
+  02 Vision transversale — Stratégie, technologie, qualité et création réunies.
+  03 Aucun conflit d’intérêt produit — Nos recommandations ne dépendent d’aucun éditeur ni revendeur.
+  04 Pédagogie — Capacité à vulgariser et à embarquer les équipes.
+  05 Double culture — Rigueur d’auditeur + expérience de création et d’entrepreneuriat.
+
+Section 9 — Preuves (data-formation="6")
+Surtitre : 06 Preuves & approche
+Très grand chiffre en bleu, animé de 0 à 35 : « 35+ » avec la légende « ans d’expérience professionnelle »
+À côté, liste à puces bleues séparée par des filets :
+  • Expertise en audit qualité et en pédagogie
+  • Expérience concrète de construction de solutions technologiques
+  • Capacité de création et de direction de projets
+
+Section 10 — Notre approche (data-formation="6")
+Surtitre : Notre approche
+Titre H2 : De la complexité à la [Instrument Serif italique bleu :] clarté, en cinq temps.
+5 étapes sur une piste horizontale qui défile au scroll sur ordinateur (liste verticale sur mobile), chaque étape avec un filet en haut :
+  01 Comprendre — Écouter, observer, cadrer le besoin réel et les contraintes.
+  02 Évaluer — Objectiver la situation avec la rigueur de l’audit.
+  03 Concevoir — Imaginer et prioriser les solutions, créer les livrables.
+  04 Déployer — Mettre en œuvre de façon progressive et maîtrisée.
+  05 Transmettre — Rendre vos équipes autonomes et pérenniser les résultats.
+
+Section 11 — Contact (data-formation="7" data-canvas-x="0.5", id="contact")
+Surtitre : 07 Parlons-en
+Titre H2 : Vous avez un projet d’accompagnement, un besoin d’audit, une question d’IA ou un chantier de création ?
+Sous-titre (Instrument Serif italique bleu) : Parlons-en. Premier échange sans engagement.
+Panneau à droite : surtitre mono « Premier échange sans engagement », texte « Choisissez le moyen qui vous convient le mieux pour échanger directement avec moi. », puis les 3 boutons WhatsApp / Téléphone / E-mail.
+
+════════ PAGE /mr-consulting/accompagnement ════════
+Title : Accompagnement stratégique et opérationnel — MR Consulting
+Meta description : Nous vous accompagnons sur vos projets stratégiques et opérationnels. Que vous soyez dirigeant, responsable de projet ou startup, nous vous aidons à avancer avec méthode et clarté.
+Toute la page : data-formation="2" data-canvas-x="0.75".
+Fil d'Ariane : Accueil / MR Consulting / Accompagnement
+Surtitre : 01 Stratégique & opérationnel
+Titre H1 : Accompagnement stratégique et opérationnel
+Chapeau : Un interlocuteur unique pour structurer, décider et piloter vos projets — sans perdre de vue l’exécution.
+4 blocs séparés par des filets (numéro mono, titre, texte) :
+  01 Structurer — Clarifier les objectifs, cartographier l’existant, formaliser une feuille de route réaliste et partagée.
+  02 Prioriser & choisir — Arbitrer entre les options, sélectionner les technologies et les partenaires sans conflit d’intérêt produit.
+  03 Piloter — Mettre en place une gouvernance de projet légère, des indicateurs utiles et des points de décision clairs.
+  04 Faire monter en compétence — Transmettre les méthodes et les outils pour que vos équipes gagnent en autonomie durablement.
+Surtitre « Pour qui », puis pastilles : Dirigeants de PME et ETI · Responsables de projet · Startups et scale-ups
+Phrase signature (très grande, Instrument Serif italique bleu) : Avancer avec méthode et clarté.
+Panneau final : titre « Parlons-en. Premier échange sans engagement. », les 3 boutons de contact, puis le lien « Expertise suivante : Audit → » vers /mr-consulting/audit
+
+════════ PAGE /mr-consulting/audit ════════
+Title : Audit qualité, processus, IA et innovation — MR Consulting
+Meta description : Nous réalisons des audits de processus, de dispositifs qualité ou de projets IA et innovation. La rigueur au service de la décision.
+Toute la page : data-formation="3" data-canvas-x="0.75".
+Fil d'Ariane : Accueil / MR Consulting / Audit
+Surtitre : 02 Qualité, processus, IA & innovation
+Titre H1 : Audit qualité, processus, IA et innovation
+Chapeau : Un regard indépendant et méthodique pour objectiver la situation et éclairer vos décisions.
+4 blocs séparés par des filets (numéro mono, titre, texte) :
+  01 Évaluer objectivement — Analyse documentaire, entretiens et observation terrain, sur la base de référentiels explicites.
+  02 Identifier les écarts — Mettre en évidence les points de non-conformité, les risques et les gisements de valeur.
+  03 Recommander — Des recommandations hiérarchisées, concrètes et actionnables — pas un rapport qui dort dans un tiroir.
+  04 Planifier l’amélioration — Un plan d’action priorisé, avec des responsabilités et des jalons de suivi.
+Surtitre « Pour qui », puis pastilles : Dispositifs et systèmes qualité · Processus métiers · Projets IA et innovation
+Phrase signature (très grande, Instrument Serif italique bleu) : La rigueur au service de la décision.
+Panneau final : titre « Parlons-en. Premier échange sans engagement. », les 3 boutons de contact, puis le lien « Expertise suivante : Intelligence artificielle → » vers /mr-consulting/intelligence-artificielle
+
+════════ PAGE /mr-consulting/intelligence-artificielle ════════
+Title : Intelligence artificielle utile et maîtrisée — MR Consulting
+Meta description : Nous vous aidons à intégrer l’IA de façon utile et maîtrisée. Pas d’IA pour l’IA : de la valeur concrète pour votre organisation.
+Toute la page : data-formation="4" data-canvas-x="0.75".
+Fil d'Ariane : Accueil / MR Consulting / Intelligence artificielle
+Surtitre : 03 Utile, gouvernée, maîtrisée
+Titre H1 : Intelligence artificielle utile et maîtrisée
+Chapeau : Identifier où l’IA crée réellement de la valeur, la déployer progressivement et en garder la maîtrise.
+4 blocs séparés par des filets (numéro mono, titre, texte) :
+  01 Identifier les cas d’usage — Ateliers d’exploration, évaluation valeur / faisabilité / risque, sélection des cas prioritaires.
+  02 Agents & automatisation — Conception d’agents conversationnels et d’automatisations raisonnées, intégrés à vos processus réels.
+  03 Gouvernance — Règles d’usage, rôles, qualité des données, conformité réglementaire et suivi dans la durée.
+  04 Maîtrise des risques — Évaluation des risques (fiabilité, confidentialité, dépendance fournisseur) et mesures de contrôle adaptées.
+Surtitre « Pour qui », puis pastilles : Directions générales et innovation · Équipes métiers en quête de gains concrets · Organisations soucieuses de conformité
+Phrase signature (très grande, Instrument Serif italique bleu) : Pas d’IA pour l’IA.
+Panneau final : titre « Parlons-en. Premier échange sans engagement. », les 3 boutons de contact, puis le lien « Expertise suivante : Idéation & Création → » vers /mr-consulting/ideation-creation
+
+════════ PAGE /mr-consulting/ideation-creation ════════
+Title : Idéation, création et marketing — MR Consulting
+Meta description : Nous concevons et créons avec vous. De l’idée à la réalisation, avec une exigence de cohérence et d’impact.
+Toute la page : data-formation="5" data-canvas-x="0.75".
+Fil d'Ariane : Accueil / MR Consulting / Idéation & Création
+Surtitre : 04 Marque, web, identité
+Titre H1 : Idéation, création et marketing
+Chapeau : De la plateforme de marque aux supports concrets : une création cohérente, pensée pour l’impact.
+4 blocs séparés par des filets (numéro mono, titre, texte) :
+  01 Matrice de marque — Mission, valeurs, promesse, personnalité : poser les fondations qui guident toutes les expressions de la marque.
+  02 Identité & charte graphique — Identité visuelle, typographies, couleurs, règles d’usage — un système cohérent et facile à déployer.
+  03 Pages web — Conception et création de pages web modernes, performantes et orientées conversion. Ce site en est un exemple.
+  04 Storytelling & supports — Récit de marque, messages clés et supports de communication alignés sur vos objectifs.
+Surtitre « Pour qui », puis pastilles : Startups en lancement · Entreprises en repositionnement · Projets d’innovation à valoriser
+Phrase signature (très grande, Instrument Serif italique bleu) : Cohérence et impact.
+Panneau final : titre « Parlons-en. Premier échange sans engagement. », les 3 boutons de contact, puis le lien « Expertise suivante : Accompagnement → » vers /mr-consulting/accompagnement

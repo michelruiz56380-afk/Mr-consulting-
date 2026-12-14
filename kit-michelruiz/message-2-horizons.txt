@@ -1,0 +1,25 @@
+Applique la charte graphique de MR Consulting à tout le site, comme sur les captures jointes. NE CHANGE AUCUN TEXTE, aucun lien, aucune route, aucune balise SEO, ni le script Google tag. Garde la version EN.
+
+**Couleurs** : fond #0b0c0f, texte ivoire #f3f1ec, texte secondaire #a6a39b, filets rgba(243,241,236,0.10). Un seul accent : bleu #4d7cff (et #7a9cff pour le texte en accent sur fond sombre). Aucun dégradé de couleur dans les textes ou les boutons.
+
+**Typographie** : Geist (titres et texte), Instrument Serif italique pour les mots mis en valeur (en bleu #7a9cff), Geist Mono en majuscules espacées pour les surtitres. Titres très grands et serrés (letter-spacing -0.04em, interligne ~1). Logo « Michel *Ruiz* » avec « Ruiz » en Instrument Serif italique.
+
+**Mise en page** : surtitre numéroté devant chaque section (« 01 CHIFFRES CLÉS », « 02 UNE PAROLE RARE »…), précédé d'un trait bleu de 28 px. Titres alignés à gauche. Remplace les cartes grises par des listes séparées par des filets fins (numéro mono à gauche, titre, texte). Le texte d'une section occupe une moitié de l'écran ; l'autre moitié est laissée libre pour les particules.
+
+**Fond immersif, page d'accueil** : ajoute ces attributs sur les sections (le texte se place du côté opposé à data-canvas-x) :
+- Hero : `data-formation="0" data-canvas-x="0.72"`, texte à gauche. Garde la photo, mais plus petite et sans cadre, sous les boutons ou dans la section Biographie.
+- Chiffres clés : `data-formation="1" data-canvas-x="0.74"` (chiffres en bleu #7a9cff, séparés par des filets verticaux, sans fond).
+- « Une parole rare sur la technologie » : `data-formation="2" data-canvas-x="0.28"`, texte à droite.
+- Thèmes d'intervention : `data-formation="4" data-canvas-x="0.72"`, texte à gauche.
+- Conférences & interventions (vidéos) : `data-formation="6" data-canvas-x="0.5"`.
+- Formats d'intervention + Interventions & formations : `data-formation="3" data-canvas-x="0.28"`, texte à droite.
+- Presse : `data-formation="6" data-canvas-x="0.5"`.
+- Encart MR Consulting : en faire une section à part entière avec `data-formation="5" data-canvas-x="0.72"` (les particules dessinent « MR »), texte à gauche.
+- Contact : `data-formation="7" data-canvas-x="0.5"`.
+- Sur les autres pages, mets `data-formation="1" data-canvas-x="0.74"` sur le premier bloc et `data-formation="7"` sur le dernier.
+
+**Boutons** : principal = pilule fond ivoire, texte #0b0c0f, fond bleu #4d7cff au survol. Secondaire = pilule bordure fine ivoire 22 %, fond transparent flouté. Boutons WhatsApp / E-mail / Téléphone : même style sobre (bordure fine, icône bleue), plus de vert/orange.
+
+**Header** : fond #0b0c0f à 55 % flouté, filet fin en bas. **Animations** : apparition en fondu + montée de 28 px au défilement, une seule fois ; respecter prefers-reduced-motion.
+
+**Contraintes** : aucun défilement horizontal sur mobile, marges de 16 px minimum, contrastes AA, focus visibles.

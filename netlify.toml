@@ -6,3 +6,35 @@
 [build.environment]
   NODE_VERSION = "22"
   NEXT_TELEMETRY_DISABLED = "1"
+
+# MR Consulting fait désormais partie de michelruiz.fr : chaque ancienne adresse
+# renvoie (301, définitif) vers la page correspondante de michelruiz.fr/mr-consulting.
+[[redirects]]
+  from = "/accompagnement"
+  to = "https://michelruiz.fr/mr-consulting/accompagnement"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/audit"
+  to = "https://michelruiz.fr/mr-consulting/audit"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/intelligence-artificielle"
+  to = "https://michelruiz.fr/mr-consulting/intelligence-artificielle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ideation-creation"
+  to = "https://michelruiz.fr/mr-consulting/ideation-creation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "https://michelruiz.fr/mr-consulting"
+  status = 301
+  force = true

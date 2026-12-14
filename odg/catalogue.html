@@ -1,0 +1,203 @@
+<title>ODG — Ordres de grandeur</title>
+<meta name="claude:search" content="Catalogue des films de la série d'animation ODG, Ordres de grandeur, avec Oscar l'explorateur du réel, une série originale MR Consulting. En tête, Oscar sous la Voie lactée et la raison d'être du programme ; dessous, la collection de films en affiches verticales, filtrable par thème, avec pour chacun son objectif de compréhension. Un clic lance la vidéo en 9:16, avec un bouton pour la voir en 16:9. Page façon plateforme de streaming.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,800;1,800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion : vitrine de série, façon plateforme de streaming
+   IDEA une page d'accueil de plateforme vidéo consacrée à une seule série
+   PICTURE Oscar sous la Voie lactée en plein cadre, puis le mur d'affiches 9:16
+   COLOUR fond #0A0C10, ivoire #F8F8F5, bleu pervenche #7B9EFD, contours #232833
+   TYPE Montserrat ExtraBold italique + Instrument Serif italique (charte ODG)
+   LAYOUT laptop : image plein cadre, texte à droite sur le ciel ; mobile : image puis texte, grille 2 colonnes */
+:root{color-scheme:dark;--bg:#0A0C10;--panel:#12151c;--ink:#F8F8F5;--muted:#A7ACB5;--line:#232833;--blue:#7B9EFD}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg);height:auto}
+body{margin:0;color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit;cursor:pointer}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+.mut{color:var(--muted)}
+/* En-tête */
+.bar{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:calc(env(safe-area-inset-top,0px) + 18px)}
+.logo{font-weight:800;font-style:italic;font-size:26px;letter-spacing:-.02em}
+.logo span{color:var(--blue)}
+.bar small{font-size:13px;color:var(--muted)}
+.hero{position:relative;min-height:min(88svh,760px);display:grid;align-items:end;margin-top:calc(-1*env(safe-area-inset-top,0px));overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,16,0) 25%,rgba(10,12,16,.72) 58%,rgba(10,12,16,.92) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(10,12,16,0) 30%)}
+.hero .txt{position:relative;z-index:2;justify-self:end;width:min(520px,100%);padding-block:120px 56px}
+h1{margin:0;font-weight:800;font-style:italic;font-size:clamp(44px,6.4vw,88px);line-height:.95;letter-spacing:-.03em}
+.with{font-size:clamp(22px,2.4vw,30px);color:var(--blue);margin:12px 0 16px}
+.pitch{font-size:18px;margin:0 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--muted);margin-bottom:24px}
+.facts b{color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.b1,.b2{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:8px;border:0;font-weight:600;font-size:16px;text-decoration:none}
+.b1{background:var(--ink);color:var(--bg)}
+.b1:hover{background:var(--blue)}
+.b2{background:rgba(167,172,181,.22);color:var(--ink)}
+.b2:hover{background:rgba(167,172,181,.34)}
+.tri{width:0;height:0;border-left:13px solid currentColor;border-block:8px solid transparent}
+/* Pourquoi */
+.why{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:clamp(24px,4vw,64px);padding-block:40px 56px;border-bottom:1px solid var(--line)}
+.why h2,.coll h2{margin:0;font-weight:800;font-size:clamp(26px,3vw,36px);line-height:1.05;letter-spacing:-.02em}
+.why h2 em{color:var(--blue)}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pillars h3{margin:0 0 6px;font-size:17px;font-weight:600}
+.pillars p{margin:0;font-size:15px;color:var(--muted)}
+.pillars div{border-top:2px solid var(--blue);padding-top:12px}
+/* Collection */
+.coll{padding-block:44px 72px}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{height:38px;padding:0 16px;border-radius:100px;border:1px solid var(--line);background:transparent;font-size:14px;color:var(--muted)}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(186px,1fr));gap:22px 16px}
+.card{display:block;text-align:left;background:none;border:0;padding:0}
+.poster{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--panel);outline:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.8,.2,1),outline-color .25s}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
+.poster::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,12,16,1) 0%,rgba(10,12,16,.94) 24%,rgba(10,12,16,0) 52%)}
+.poster .cap{position:absolute;left:12px;right:12px;bottom:12px;z-index:1}
+.ep{font-size:12px;font-weight:600;color:var(--blue);letter-spacing:.04em}
+.ttl{display:block;font-weight:800;font-size:17px;line-height:1.15;margin-top:4px}
+.play{position:absolute;top:10px;right:10px;z-index:1;width:38px;height:38px;border-radius:50%;background:rgba(248,248,245,.92);color:var(--bg);display:grid;place-items:center;opacity:0;transition:opacity .25s}
+.play .tri{border-left-width:11px;border-block-width:7px;margin-left:3px}
+.card:hover .poster,.card:focus-visible .poster{transform:scale(1.035);outline-color:var(--blue)}
+.card:hover .play,.card:focus-visible .play{opacity:1}
+.card:focus-visible{outline:none}
+.obj{margin:10px 2px 0;font-size:14px;line-height:1.45;color:var(--muted)}
+.meta{margin:6px 2px 0;font-size:13px;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600}
+.none{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:14px;color:var(--muted)}
+/* Lecteur */
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);max-width:none;max-height:none;width:100%;height:100%}
+dialog::backdrop{background:rgba(5,6,9,.9)}
+.player{height:100%;display:grid;grid-template-columns:auto minmax(0,380px);gap:28px;align-items:center;justify-content:center;padding:max(20px,env(safe-area-inset-top,0px)) max(4vw,16px)}
+.player.wide{grid-template-columns:minmax(0,1fr);justify-items:center;align-content:center}
+.vid{background:#000;border-radius:12px;overflow:hidden;outline:1px solid var(--line)}
+.vid video{display:block;width:100%;height:100%;background:#000}
+.player:not(.wide) .vid{height:min(86svh,820px);aspect-ratio:9/16}
+.player.wide .vid{width:min(100%,1100px,calc((86svh - 160px)*16/9));aspect-ratio:16/9}
+.info h2{margin:6px 0 12px;font-weight:800;font-size:clamp(24px,2.6vw,32px);line-height:1.08}
+.info .goal{font-size:16px;margin:0 0 14px}
+.key{border-left:3px solid var(--blue);padding:4px 0 4px 14px;margin:0 0 18px}
+.key small{display:block;color:var(--muted);font-size:13px}
+.key b{font-size:18px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px}
+.player.wide .info{text-align:center;max-width:720px}
+.player.wide .key{display:none}
+.player.wide .ctrl{justify-content:center}
+.x{position:fixed;top:max(14px,env(safe-area-inset-top,0px));right:max(14px,env(safe-area-inset-right,0px));z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);font-size:22px;line-height:1}
+@media(max-width:900px){.why{grid-template-columns:minmax(0,1fr)}.pillars{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+  .hero{min-height:0;align-items:start;padding-top:62vw}
+  .hero img{height:78vw;object-position:30% 20%}
+  .hero::after{background:linear-gradient(180deg,rgba(10,12,16,0) 0,rgba(10,12,16,0) 46vw,var(--bg) 78vw)}
+  .hero .txt{justify-self:start;padding-block:0 36px}
+  .bar small{display:none}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .player{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:18px;overflow:auto;padding-top:72px;padding-bottom:32px}
+  .player:not(.wide) .vid{flex:none;width:min(88vw,32svh);height:calc(min(88vw,32svh)*16/9);aspect-ratio:auto}
+  .player.wide .vid{flex:none;width:100%}
+  .info{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.poster,.play{transition:none}}
+</style>
+
+<header class="hero">
+  <div class="bar pad"><div class="logo">ODG<span>.</span></div><small>Une série originale MR Consulting</small></div>
+  <img src="/_blob/aaebc5a7a16aae7b75c83ea5ee0d92c9" alt="Oscar, l'explorateur du réel, sourit en levant les yeux vers la Voie lactée">
+  <div class="txt pad">
+    <h1>Ordres de grandeur</h1>
+    <p class="with serif">Avec Oscar, l’explorateur du réel.</p>
+    <p class="pitch">Comprendre en quelques secondes ce que les chiffres seuls ne permettent pas d’imaginer.</p>
+    <p class="facts"><span><b id="nEp">0</b> films</span><span>Formats 9:16 et 16:9</span><span>Créé par <b>Michel Ruiz</b></span></p>
+    <div class="btns"><button class="b1" id="playFirst" type="button"><span class="tri"></span>Regarder l’épisode 1</button><a class="b2" href="#collection">Toute la collection</a></div>
+  </div>
+</header>
+
+<section class="why pad" aria-labelledby="whyT">
+  <h2 id="whyT">Pourquoi ce programme&nbsp;? <em class="serif">Et si on changeait d’échelle&nbsp;?</em></h2>
+  <div class="pillars">
+    <div><h3>Rendre les chiffres visibles</h3><p>Un milliard, 4,5 milliards d’années, 11 km de fond : des nombres qu’on lit sans les voir. Oscar les ramène à des objets du quotidien.</p></div>
+    <div><h3>Une notion, une comparaison</h3><p>Chaque film tient en moins d’une minute : une seule idée, une image qui frappe, un chiffre à retenir.</p></div>
+    <div><h3>Vérifié avant d’être animé</h3><p>Chaque chiffre vient d’une source institutionnelle et chaque calcul est refait. Pas de source fiable, pas de film.</p></div>
+  </div>
+</section>
+
+<main class="coll pad" id="collection" aria-labelledby="collT">
+  <div class="head"><h2 id="collT">La collection</h2><div class="chips" id="chips" role="group" aria-label="Filtrer par thème"></div></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="pad">ODG — Ordres de grandeur · Une série originale MR Consulting, créée par Michel Ruiz · Animations réalisées avec des outils d’intelligence artificielle, données vérifiées.</footer>
+
+<dialog id="dlg" aria-labelledby="pTitle">
+  <button class="x" id="close" type="button" aria-label="Fermer">×</button>
+  <div class="player" id="player">
+    <div class="vid"><video id="video" controls playsinline preload="metadata"></video></div>
+    <div class="info">
+      <span class="ep" id="pEp"></span>
+      <h2 id="pTitle"></h2>
+      <p class="goal" id="pGoal"></p>
+      <div class="key"><small>Le chiffre à retenir</small><b id="pKey"></b></div>
+      <div class="ctrl"><button class="b2" id="fmt" type="button"></button><button class="b2" id="prev" type="button" aria-label="Épisode précédent">←</button><button class="b2" id="next" type="button" aria-label="Épisode suivant">→</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+/* Collection : une entrée par film. Ajouter un film = ajouter une ligne. */
+const B="/_blob/";
+const FILMS=[
+  {id:"001",titre:"Un million, un milliard",theme:"Nombres et argent",duree:53,objectif:"Sentir l’écart entre un million et un milliard : à 1 € par seconde, l’un se dépense en 12 jours, l’autre en 32 ans.",cle:"10⁶ s ≈ 12 jours · 10⁹ s ≈ 32 ans",poster:"06fa36c7e92be9f69f09548f6955527a",v916:"ff33249b2eff0e80c2c7837453100ffb",v169:"ae541b33f8aa21d9c5c009f8696b89d7"},
+  {id:"002",titre:"L’humanité dans un coup de pinceau",theme:"Temps et histoire",duree:47,objectif:"Mesurer la place de l’humanité dans l’histoire de la Terre : si 4,54 milliards d’années tiennent sur les 330 m de la tour Eiffel, Homo sapiens n’en occupe que 2,2 cm.",cle:"300 000 ans = 2,2 cm sur 330 m",poster:"62a1464fdd53e2027cb334df123b9625",v916:"bdbcda3bc3da084ef5e7b85f50dac440",v169:"29d74c76858c367563bbad496f75c35f"},
+  {id:"003",titre:"Le Soleil de la taille d’une orange",theme:"Espace",duree:40,objectif:"Visualiser la taille et la distance du Soleil : s’il était une orange de 10 cm, la Terre serait un point de 0,9 mm posé à 10,7 m.",cle:"Le Soleil est 109 fois plus large que la Terre",poster:"bb34932a423e391fa511d40369bbaf38",v916:"1652e7b388a064b9f44e6a6180d5823e",v169:"761ac8aefbf27aa128c914cff1118582"},
+  {id:"005",titre:"La Terre est une pomme",theme:"Terre et océans",duree:37,objectif:"Comprendre à quel point l’humain a peu percé la Terre : le forage le plus profond, 12 262 m à Kola, ne ferait que 0,096 mm sur une pomme de 10 cm.",cle:"Moins que l’épaisseur d’une feuille de papier",poster:"62c7cdbabb815e5d75cdb445d5103e5e",v916:"57bcd9be4cfd90915a40ce859e6cb973",v169:"018b895d0a3b04a115a8b23a36cc5ac7"},
+  {id:"006",titre:"Une galaxie dans notre tête",theme:"Le corps humain",duree:47,objectif:"Relier deux immensités : environ 86 milliards de neurones dans notre cerveau, 100 à 400 milliards d’étoiles dans la Voie lactée. Même ordre de grandeur.",cle:"≈ 86 milliards de neurones",poster:"68cd261ef791af088687145587c124e5",v916:"640f210aa0d245756b5d37f6438dac2b",v169:"90879bf714c4abf90b3b77397e321872"},
+  {id:"008",titre:"Trente-trois tours Eiffel sous l’océan",theme:"Terre et océans",duree:35,objectif:"Se représenter le point le plus profond de l’océan : 10 935 m au Challenger Deep, soit 33 tours Eiffel empilées dont la dernière pointe reste à environ 45 m sous l’eau.",cle:"10 935 m ≈ 33 tours Eiffel",poster:"bcebd4badc9e295a2638a52fd8bf349f",v916:"fa19e54563564ec9023ec096208c7f70",v169:"ecedecf970c1818c920145ef8358ee20"}
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const themes=["Tous",...new Set(FILMS.map(f=>f.theme))];
+let filtre="Tous",cur=0,wide=false;
+$("nEp").textContent=FILMS.length;
+
+const renderChips=()=>{$("chips").innerHTML=themes.map(t=>`<button type="button" aria-pressed="${t===filtre}" data-t="${esc(t)}">${esc(t)}</button>`).join("")};
+const renderGrid=()=>{
+  const list=FILMS.map((f,i)=>[f,i]).filter(([f])=>filtre==="Tous"||f.theme===filtre);
+  $("grid").innerHTML=list.length?list.map(([f,i])=>`<div><button class="card" type="button" data-i="${i}" aria-label="Lire l’épisode ${esc(f.id)} : ${esc(f.titre)}"><div class="poster"><img src="${B+f.poster}" alt="" loading="lazy"><span class="play"><span class="tri"></span></span><span class="cap"><span class="ep">ÉPISODE ${esc(f.id)}</span><span class="ttl">${esc(f.titre)}</span></span></div></button><p class="obj">${esc(f.objectif)}</p><p class="meta"><b>${f.duree} s</b> · ${esc(f.theme)}</p></div>`).join(""):`<p class="none">Aucun film dans ce thème pour l’instant.</p>`;
+};
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filtre=b.dataset.t;renderChips();renderGrid()});
+$("grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)open(+c.dataset.i)});
+
+const v=$("video"),dlg=$("dlg");
+const load=(keepTime)=>{
+  const f=FILMS[cur],t=keepTime?v.currentTime:0;
+  $("player").classList.toggle("wide",wide);
+  v.src=B+(wide?f.v169:f.v916);
+  v.poster=wide?"":B+f.poster;
+  v.addEventListener("loadedmetadata",()=>{if(t)v.currentTime=t;v.play().catch(()=>{})},{once:true});
+  $("pEp").textContent="ÉPISODE "+f.id+" · "+f.duree+" s";
+  $("pTitle").textContent=f.titre;
+  $("pGoal").textContent=f.objectif;
+  $("pKey").textContent=f.cle;
+  $("fmt").textContent=wide?"Revenir en 9:16":"Voir en 16:9";
+};
+const open=i=>{cur=i;wide=false;load(false);if(!dlg.open)dlg.showModal()};
+const shut=()=>{v.pause();v.removeAttribute("src");v.load();dlg.close()};
+$("fmt").onclick=()=>{wide=!wide;load(true)};
+$("prev").onclick=()=>{cur=(cur-1+FILMS.length)%FILMS.length;load(false)};
+$("next").onclick=()=>{cur=(cur+1)%FILMS.length;load(false)};
+$("close").onclick=shut;
+dlg.addEventListener("cancel",e=>{e.preventDefault();shut()});
+dlg.addEventListener("click",e=>{if(e.target===dlg||e.target===$("player"))shut()});
+document.addEventListener("keydown",e=>{if(!dlg.open)return;if(e.key==="ArrowRight")$("next").click();if(e.key==="ArrowLeft")$("prev").click()});
+$("playFirst").onclick=()=>open(0);
+renderChips();renderGrid();
+}
+</script>

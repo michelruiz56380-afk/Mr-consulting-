@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette michelruiz.fr</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+/* Charte MR Consulting, appliquée à michelruiz.fr */
+:root{
+  --bg:#0b0c0f;--bg-2:#14161b;--ink:#f3f1ec;--muted:#a6a39b;--faint:#77736c;
+  --accent:#4d7cff;--accent-l:#7a9cff;--line:rgba(243,241,236,.1);--line-strong:rgba(243,241,236,.22);
+  --gutter:clamp(16px,4vw,56px);--max:1320px;--ease:cubic-bezier(.16,1,.3,1);
+  --fs-display:clamp(2.6rem,7vw,7.2rem);--fs-h2:clamp(1.9rem,4vw,3.8rem);--fs-lead:clamp(1.1rem,1.6vw,1.35rem);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Geist,system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.02}
+p{margin:0}
+em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--accent-l);padding-right:.06em}
+.container{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.mono{font-family:"Geist Mono",monospace;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+.label{display:inline-flex;align-items:center;gap:12px;color:var(--muted);margin-bottom:28px}
+.label::before{content:"";width:28px;height:1px;background:var(--accent)}
+.label b{color:var(--accent-l);font-weight:400}
+.h2{font-size:var(--fs-h2);text-wrap:balance}
+.lead{font-size:var(--fs-lead);color:var(--muted);max-width:46ch}
+.btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 26px;border-radius:100px;border:1px solid transparent;font:inherit;font-weight:500;font-size:.98rem;text-decoration:none;transition:background .4s var(--ease),color .4s,border-color .3s}
+.btn--primary{background:var(--ink);color:var(--bg)}
+.btn--primary:hover{background:var(--accent);color:#fff}
+.btn--ghost{border-color:var(--line-strong);background:rgba(11,12,15,.35);backdrop-filter:blur(8px)}
+.btn--ghost:hover{border-color:var(--accent-l);color:var(--accent-l)}
+.link{display:inline-flex;gap:10px;text-decoration:none;padding-bottom:6px;background:linear-gradient(var(--accent-l),var(--accent-l)) left bottom/100% 1px no-repeat;font-weight:500}
+/* Header */
+.site-header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,12,15,.55);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.site-header__inner{display:flex;align-items:center;gap:32px;max-width:var(--max);margin-inline:auto;padding:16px var(--gutter)}
+.brand{font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:1.1rem}
+.brand em{color:var(--ink);font-size:1.12em}
+.nav{margin-left:auto;display:flex;gap:4px}
+.nav a{padding:8px 14px;font-size:.92rem;color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--ink)}
+/* Sections */
+section{position:relative}
+.hero{min-height:100svh;display:flex;align-items:center;padding:140px 0 120px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid var(--line-strong);border-radius:100px;color:var(--muted);background:rgba(11,12,15,.4);backdrop-filter:blur(8px);margin-bottom:36px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.display{font-size:var(--fs-display);letter-spacing:-.045em;line-height:.98;max-width:13ch;text-wrap:balance}
+.hero .lead{margin-top:32px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:44px}
+.stats{padding-block:80px}
+.stats ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stats li{padding:28px 24px 28px 0;border-bottom:1px solid var(--line)}
+.stats li+li{padding-left:24px;border-left:1px solid var(--line)}
+.stat{display:block;font-size:clamp(2.2rem,3.8vw,3.8rem);white-space:nowrap;font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--accent-l)}
+.stats span.mono{display:block;margin-top:12px;color:var(--muted)}
+.split{min-height:100vh;display:flex;align-items:center;padding-block:120px}
+.split__inner{display:grid;grid-template-columns:repeat(12,1fr);width:100%}
+.split__content{grid-column:1/span 6}
+.split--right .split__content{grid-column:7/span 6}
+.list{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:48px 1fr;gap:8px 16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.list .mono{color:var(--accent-l);padding-top:6px}
+.list h3{font-size:1.35rem;letter-spacing:-.02em}
+.list p{grid-column:2;color:var(--muted);font-size:.98rem}
+.portrait{margin-top:44px;border-radius:12px;overflow:hidden;max-width:420px;position:relative}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,12,15,.75))}
+.videos{padding-block:140px}
+.grid-videos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.grid-videos img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;transition:transform .6s var(--ease)}
+.grid-videos a{overflow:hidden;border-radius:10px}
+.grid-videos a:hover img{transform:scale(1.04)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:32px 0 0;padding:0}
+.chips li{padding:9px 16px;border:1px solid var(--line-strong);border-radius:100px;font-size:.92rem}
+.press{padding-block:100px;border-block:1px solid var(--line);overflow:hidden}
+.marquee{display:flex;gap:72px;white-space:nowrap;font-size:clamp(1.4rem,2.6vw,2.2rem);font-weight:600;letter-spacing:-.03em;color:rgba(243,241,236,.45);animation:mq 60s linear infinite;width:max-content}
+@keyframes mq{to{transform:translateX(-50%)}}
+.cabinet{min-height:100vh;display:flex;align-items:center}
+.contact{padding-block:160px 140px}
+.contact__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start}
+.panel{padding:clamp(22px,3vw,40px);border:1px solid var(--line);border-radius:12px;background:rgba(20,22,27,.72);backdrop-filter:blur(18px)}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.action{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:112px;padding:18px;border:1px solid var(--line-strong);border-radius:12px;text-decoration:none;font-weight:500;transition:background .3s,color .3s}
+.action svg{width:24px;height:24px;fill:none;stroke:var(--accent-l);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.action:hover{background:var(--ink);color:var(--bg)}
+footer{border-top:1px solid var(--line);padding:48px 0;color:var(--faint);font-size:.85rem}
+/* Révélations */
+.js [data-reveal]{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js [data-reveal].in{opacity:1;transform:none}
+@media (max-width:900px){
+  .nav{display:none}
+  .split__content,.split--right .split__content{grid-column:1/-1}
+  .stats ol{grid-template-columns:1fr 1fr}
+  .stats li:nth-child(3){padding-left:0;border-left:0}
+  .grid-videos{grid-template-columns:1fr 1fr}
+  .contact__grid{grid-template-columns:1fr}
+  .split{min-height:auto;padding-block:100px}
+}
+@media (max-width:600px){.ctas .btn{width:100%;justify-content:center}.actions{grid-template-columns:1fr 1fr 1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="bg"></div>
+
+<header class="site-header"><div class="site-header__inner">
+  <a class="brand" href="#">Michel <em>Ruiz</em></a>
+  <nav class="nav"><a href="#">Biographie</a><a href="#">Exploration</a><a href="#">Blog</a><a href="#">Conférences / Formations</a><a href="#">EN</a></nav>
+  <a class="btn btn--primary" style="height:42px;padding:0 18px;font-size:.88rem" href="#contact">Inviter Michel Ruiz</a>
+</div></header>
+
+<main>
+<section class="hero" data-formation="0" data-canvas-x="0.72">
+  <div class="container">
+    <p class="eyebrow mono"><span class="dot"></span> Conférencier · IA · XR · Blockchain</p>
+    <h1 class="display">La technologie transforme le monde. À nous de préserver <em>ce qui fait l’humain.</em></h1>
+    <p class="lead">Conférencier, entrepreneur et pédagogue basé en Bretagne, Michel Ruiz intervient sur l’IA, la XR et la blockchain pour aider les organisations à voir clair, décider juste et agir concrètement.</p>
+    <div class="ctas"><a class="btn btn--primary" href="#contact">Inviter Michel Ruiz →</a><a class="btn btn--ghost" href="#">Découvrir les conférences</a></div>
+  </div>
+</section>
+
+<section class="stats" data-formation="1" data-canvas-x="0.74">
+  <div class="container">
+    <p class="label mono" data-reveal><b>01</b> Chiffres clés et expertise</p>
+    <ol data-reveal>
+      <li><span class="stat">+35 ans</span><span class="mono">d’expérience</span></li>
+      <li><span class="stat">+10&nbsp;000&nbsp;h</span><span class="mono">de face-à-face pédagogique</span></li>
+      <li><span class="stat">Keynotes</span><span class="mono">séminaires, accompagnements</span></li>
+      <li><span class="stat">IA · XR</span><span class="mono">& blockchain</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="split split--right" data-formation="2" data-canvas-x="0.28">
+  <div class="container split__inner"><div class="split__content">
+    <p class="label mono" data-reveal><b>02</b> Une parole rare</p>
+    <h2 class="h2" data-reveal>Une parole rare sur la technologie&nbsp;: <em>claire, humaine,</em> ancrée dans le réel.</h2>
+    <ol class="list" data-reveal>
+      <li><span class="mono">01</span><h3>Vision utile</h3><p>Comprendre ce qui change vraiment, au-delà des effets de mode et du jargon technique.</p></li>
+      <li><span class="mono">02</span><h3>Pédagogie forte</h3><p>Rendre lisibles les sujets complexes grâce à une expérience éprouvée de la transmission.</p></li>
+      <li><span class="mono">03</span><h3>Impact concret</h3><p>Faire émerger des décisions et mettre en mouvement les équipes face aux transformations.</p></li>
+    </ol>
+  </div></div>
+</section>
+
+<section class="split" data-formation="4" data-canvas-x="0.72">
+  <div class="container split__inner"><div class="split__content">
+    <p class="label mono" data-reveal><b>03</b> Thèmes d’intervention</p>
+    <h2 class="h2" data-reveal>Ce que l’IA, la XR et la blockchain <em>changent vraiment.</em></h2>
+    <ol class="list" data-reveal>
+      <li><span class="mono">01</span><h3>Intelligence artificielle & XR</h3><p>Comprendre ce que l’IA et la réalité étendue changent réellement dans les métiers.</p></li>
+      <li><span class="mono">02</span><h3>Blockchain & innovation</h3><p>Lire les transformations sans subir les effets de mode.</p></li>
+      <li><span class="mono">03</span><h3>Pédagogie</h3><p>Réinventer la transmission à l’ère de l’IA.</p></li>
+      <li><span class="mono">04</span><h3>Leadership</h3><p>Décider dans un monde instable.</p></li>
+    </ol>
+  </div></div>
+</section>
+
+<section class="videos" data-formation="6" data-canvas-x="0.5">
+  <div class="container">
+    <p class="label mono" data-reveal><b>04</b> Conférences & interventions</p>
+    <h2 class="h2" data-reveal style="max-width:20ch">Keynotes, interviews et <em>prises de parole.</em></h2>
+    <div class="grid-videos" data-reveal>
+      <a href="#"><img src="https://img.youtube.com/vi/6PvkoyF4O8k/maxresdefault.jpg" alt=""></a>
+      <a href="#"><img src="https://img.youtube.com/vi/uvDy9n5Pup8/maxresdefault.jpg" alt=""></a>
+      <a href="#"><img src="https://img.youtube.com/vi/8uzCZfDhFQM/maxresdefault.jpg" alt=""></a>
+      <a href="#"><img src="https://img.youtube.com/vi/yU3sqHIbCqc/maxresdefault.jpg" alt=""></a>
+      <a href="#"><img src="https://img.youtube.com/vi/uVvg-fA7Q10/maxresdefault.jpg" alt=""></a>
+      <a href="#"><img src="https://img.youtube.com/vi/Q-Ly5YF0i5s/maxresdefault.jpg" alt=""></a>
+      <a href="#"><img src="https://img.youtube.com/vi/tG33oyD2k2I/maxresdefault.jpg" alt=""></a>
+      <a href="#"><img src="https://img.youtube.com/vi/RHX7dOdcDzc/maxresdefault.jpg" alt=""></a>
+    </div>
+  </div>
+</section>
+
+<section class="split split--right" data-formation="3" data-canvas-x="0.28">
+  <div class="container split__inner"><div class="split__content">
+    <p class="label mono" data-reveal><b>05</b> Formats d’intervention</p>
+    <h2 class="h2" data-reveal>Des formats pour <em>chaque public.</em></h2>
+    <ul class="chips" data-reveal><li>Keynote</li><li>Conférence</li><li>Table ronde</li><li>Séminaire</li><li>École / Université</li><li>Accompagnement stratégique</li></ul>
+    <ol class="list" data-reveal>
+      <li><span class="mono">→</span><h3>Formation intelligence artificielle</h3><p>Des formations pratiques pour comprendre, maîtriser et déployer l’IA en organisation.</p></li>
+      <li><span class="mono">→</span><h3>Conférencier IA</h3><p>Réserver une conférence inspirante sur l’IA, la XR et la blockchain.</p></li>
+    </ol>
+  </div></div>
+</section>
+
+<section class="press" data-formation="6" data-canvas-x="0.5">
+  <p class="label mono container" style="display:flex">Vu dans la presse</p>
+  <div class="marquee"><span>Maddyness</span><span>David Fayon</span><span>Lyon Éco & Culture</span><span>Augmented Reality.fr</span><span>Authority Magazine</span><span>The Startup Mag</span><span>Bourse.fr</span><span>Maddyness</span><span>David Fayon</span><span>Lyon Éco & Culture</span><span>Augmented Reality.fr</span><span>Authority Magazine</span><span>The Startup Mag</span><span>Bourse.fr</span></div>
+</section>
+
+<section class="cabinet" data-formation="5" data-canvas-x="0.72">
+  <div class="container"><div style="max-width:560px">
+    <p class="label mono" data-reveal><b>06</b> Le cabinet</p>
+    <h2 class="h2" data-reveal>MR <em>Consulting</em>, le cabinet de conseil de Michel Ruiz.</h2>
+    <p class="lead" data-reveal style="margin-top:24px">Accompagnement, audit, intelligence artificielle et création. Des technologies utiles et maîtrisées.</p>
+    <p data-reveal style="margin-top:32px"><a class="link" href="#">Découvrir le cabinet <span>→</span></a></p>
+  </div></div>
+</section>
+
+<section class="contact" id="contact" data-formation="7" data-canvas-x="0.5">
+  <div class="container contact__grid">
+    <div>
+      <p class="label mono" data-reveal><b>07</b> Me contacter</p>
+      <h2 class="h2" data-reveal>Vous organisez un événement <em>ou un séminaire&nbsp;?</em></h2>
+    </div>
+    <div class="panel" data-reveal>
+      <p class="lead">Choisissez le moyen qui vous convient le mieux pour échanger directement avec moi.</p>
+      <div class="actions">
+        <a class="action" href="#"><svg viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"/></svg>WhatsApp</a>
+        <a class="action" href="#"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>E-mail</a>
+        <a class="action" href="#"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Téléphone</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="container">© 2026 Michel Ruiz — maquette de travail, non publiée.</div></footer>
+
+<!-- Fond immersif : même composant que MR Consulting -->
+<div aria-hidden="true" style="position:fixed;inset:0;z-index:-3;pointer-events:none;background:radial-gradient(60vmax 60vmax at 85% 0%,rgba(77,124,255,.09),transparent 65%),#0b0c0f"></div>
+<canvas id="story" aria-hidden="true" style="position:fixed;inset:0;width:100vw;height:100vh;z-index:-2;pointer-events:none"></canvas>
+<div aria-hidden="true" style="position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(11,12,15,.85) 0%,rgba(11,12,15,.25) 55%,rgba(11,12,15,.1) 100%)"></div>
+<script type="module">
+import { startImmersiveBackground } from "../immersive-background.js";
+startImmersiveBackground(document.getElementById("story"), { monogram: "MR" });
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -12% 0px" });
+document.querySelectorAll("[data-reveal]").forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
