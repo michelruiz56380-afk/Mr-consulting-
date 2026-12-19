@@ -1,4 +1,4 @@
-ODG — Ordres de grandeur : liste des épisodes (28)
+ODG — Ordres de grandeur : liste des épisodes (29)
 Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorateur du réel.
 Catalogue : https://michelruiz.fr/mr-consulting/odg
 
@@ -253,3 +253,12 @@ Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-061-9x16.mp4
 Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-061-16x9.mp4
 Affiche : https://mrconsulting.netlify.app/odg-media/poster-061.jpg
 Page : https://michelruiz.fr/mr-consulting/odg#film-061
+
+=== 062 — Le saut du cercope
+Thème : Le vivant | Durée : 30 s
+Chiffre clé : 70 cm ÷ 6 mm ≈ 115 longueurs de corps ; 1,80 m × 115 ≈ 207 m
+Résumé : Mesurer un saut à proportions égales : le cercope des prés (Philaenus spumarius), long d’environ 6 mm, peut bondir jusqu’à 70 cm de haut, soit environ 115 fois la longueur de son corps (Burrows, Nature, 2003). À la même échelle, Oscar (1,80 m) s’élèverait à 207 m, à 3 m du toit de la tour Montparnasse (210 m).
+Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-062-9x16.mp4
+Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-062-16x9.mp4
+Affiche : https://mrconsulting.netlify.app/odg-media/poster-062.jpg
+Page : https://michelruiz.fr/mr-consulting/odg#film-062
