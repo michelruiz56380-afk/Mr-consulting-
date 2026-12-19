@@ -5,7 +5,7 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Catalogue : https://michelruiz.fr/mr-consulting/odg
 - Lien direct d'un épisode : https://michelruiz.fr/mr-consulting/odg#film-XXX
 - Formats : 9:16 (Reels, Stories, Shorts) et 16:9 (vidéo classique)
-- 28 épisodes. Liste mise à jour à chaque nouvel épisode.
+- 29 épisodes. Liste mise à jour à chaque nouvel épisode.
 
 ## 001 — Un million, un milliard
 
@@ -286,3 +286,13 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-061-16x9.mp4
 - Affiche : https://mrconsulting.netlify.app/odg-media/poster-061.jpg
 - Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-061
+
+## 062 — Le saut du cercope
+
+- Thème : Le vivant · Durée : 30 s
+- Chiffre clé : 70 cm ÷ 6 mm ≈ 115 longueurs de corps ; 1,80 m × 115 ≈ 207 m
+- Résumé : Mesurer un saut à proportions égales : le cercope des prés (Philaenus spumarius), long d’environ 6 mm, peut bondir jusqu’à 70 cm de haut, soit environ 115 fois la longueur de son corps (Burrows, Nature, 2003). À la même échelle, Oscar (1,80 m) s’élèverait à 207 m, à 3 m du toit de la tour Montparnasse (210 m).
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-062-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-062-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-062.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-062
