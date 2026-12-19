@@ -5,7 +5,7 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Catalogue : https://michelruiz.fr/mr-consulting/odg
 - Lien direct d'un épisode : https://michelruiz.fr/mr-consulting/odg#film-XXX
 - Formats : 9:16 (Reels, Stories, Shorts) et 16:9 (vidéo classique)
-- 27 épisodes. Liste mise à jour à chaque nouvel épisode.
+- 28 épisodes. Liste mise à jour à chaque nouvel épisode.
 
 ## 001 — Un million, un milliard
 
@@ -276,3 +276,13 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-060-16x9.mp4
 - Affiche : https://mrconsulting.netlify.app/odg-media/poster-060.jpg
 - Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-060
+
+## 061 — La pieuvre qui a veillé 53 mois
+
+- Thème : Le vivant · Durée : 39 s
+- Chiffre clé : 53 mois de couvaison = 4 ans et 5 mois, de la petite section au CE1
+- Résumé : Sentir une durée hors norme : à près de 1 400 m de fond dans le canyon de Monterey, une pieuvre (Graneledone boreopacifica) a couvé ses œufs sans les quitter pendant 53 mois, soit 4 ans et 5 mois — la plus longue couvaison connue de tout le règne animal (Robison et al., PLOS ONE, 2014). Un enfant entré en petite section serait déjà en CE1 à l’éclosion.
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-061-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-061-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-061.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-061
