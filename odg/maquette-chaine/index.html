@@ -1,8 +1,8 @@
-<title>Chaîne ODG Oscar</title>
-<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne ODG, Ordres de grandeur, avec Oscar l'explorateur du réel. Fond sombre, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
+<title>Ordres de grandeur</title>
+<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne Ordres de grandeur (ODG), avec Oscar l'explorateur du réel. Fond spatial bleu nuit et or avec le logo rond d'Oscar et le principe de la chaîne en trois temps, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#06080e;--p:#10141f;--p2:#171c2b;--ink:#f3f5fb;--mu:#a3abbf;--ac:#4f7dff;--ac2:#8fb0ff;--gold:#ffc95a;--g:max(4vw,16px,env(safe-area-inset-left,0px));--gr:max(4vw,16px,env(safe-area-inset-right,0px))}
+:root{color-scheme:dark;--bg:#06080e;--p:#10141f;--p2:#171c2b;--ink:#f3f5fb;--mu:#a3abbf;--ac:#f2b33d;--ac2:#ffd27a;--gold:#ffd27a;--bl:#4f7dff;--g:max(4vw,16px,env(safe-area-inset-left,0px));--gr:max(4vw,16px,env(safe-area-inset-right,0px))}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg);color:var(--ink)}
 body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -12,19 +12,38 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
 header{position:fixed;top:env(safe-area-inset-top,0px);inset-inline:0;z-index:20;display:flex;align-items:center;gap:28px;padding:14px var(--gr) 14px var(--g);background:linear-gradient(#06080ef2,#06080e00);transition:background .3s}
 header.solid{background:#06080ef7;box-shadow:0 1px 0 #ffffff12}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:26px;letter-spacing:-.5px;text-decoration:none;flex:none}
-.logo svg{width:38px;height:38px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.3px;line-height:1.1;text-decoration:none;flex:none}
+.logo img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 1px #f2b33d66,0 0 18px #f2b33d40}
 .logo small{display:block;font:500 11px Inter,sans-serif;color:var(--mu);letter-spacing:0;margin-top:-2px}
 nav{display:flex;gap:20px;font-size:15px;color:var(--mu)}nav a{text-decoration:none}nav a:hover,nav a.on{color:var(--ink)}
 .srch{margin-left:auto;display:flex;align-items:center;gap:8px;background:#ffffff10;border:1px solid #ffffff1f;border-radius:999px;padding:0 14px;height:44px;width:min(280px,40vw)}
 .srch input{all:unset;font-size:16px;width:100%}
 .srch svg{flex:none;width:18px;opacity:.7}
-.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.intro{position:relative;overflow:hidden;padding:calc(env(safe-area-inset-top,0px) + 110px) var(--gr) clamp(40px,6vw,72px) var(--g);background:radial-gradient(ellipse 70% 80% at 78% 35%,#1b2f7a 0%,#0b1640 38%,#05070f 78%);isolation:isolate}
+.intro::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.9;background-image:radial-gradient(1.4px 1.4px at 12% 22%,#fff 50%,#0000),radial-gradient(1px 1px at 28% 68%,#fff 50%,#0000),radial-gradient(1.2px 1.2px at 46% 14%,#ffe7b0 50%,#0000),radial-gradient(1px 1px at 61% 82%,#fff 50%,#0000),radial-gradient(1.6px 1.6px at 72% 9%,#fff 50%,#0000),radial-gradient(1px 1px at 88% 58%,#ffe7b0 50%,#0000),radial-gradient(1.2px 1.2px at 94% 88%,#fff 50%,#0000),radial-gradient(1px 1px at 6% 90%,#fff 50%,#0000),radial-gradient(1px 1px at 38% 40%,#fff 50%,#0000),radial-gradient(1.3px 1.3px at 53% 55%,#fff 50%,#0000);background-size:420px 420px}
+.intro::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-62%;height:90%;border-radius:50%;z-index:-1;background:radial-gradient(ellipse at 50% 0%,#2f6bff55 0%,#0b1640 40%,#05070f 70%);box-shadow:0 -2px 0 #6fa0ff40,0 -30px 80px #3d6bff30}
+.iw{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:center;max-width:1320px}
+.intro .eb{display:flex;align-items:center;gap:10px;color:var(--ac2);font-weight:600;font-size:15px}
+.intro .eb i{width:28px;height:2px;background:var(--ac)}
+.intro h1{font-size:clamp(38px,6.2vw,80px);line-height:1.02;letter-spacing:-1.5px;margin:14px 0 18px}
+.intro h1 em{font-style:normal;background:linear-gradient(180deg,#ffe4a3,#f2b33d 60%,#c98a1c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro .lead{font-size:clamp(17px,1.5vw,20px);color:#dfe5f5;max-width:56ch;margin:0}
+.lg{position:relative;justify-self:center;width:min(100%,460px)}
+.lg img{width:100%;display:block;filter:drop-shadow(0 0 40px #f2b33d55) drop-shadow(0 20px 40px #000a)}
+.lg::before{content:"";position:absolute;inset:-6%;border-radius:50%;border:1px solid #f2b33d40;transform:rotate(-14deg) scaleY(.36);translate:0 22%}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px;max-width:1320px}
+.steps button{all:unset;cursor:pointer;display:block;background:#ffffff0c;border:1px solid #ffffff1c;border-radius:14px;padding:16px 18px;backdrop-filter:blur(6px)}
+.steps button:hover{background:#ffffff16;border-color:#f2b33d66}.steps button:focus-visible{outline:2px solid var(--ac2)}
+.steps small{display:block;color:var(--ac2);font-weight:600;font-size:13.5px}
+.steps b{display:block;font:700 clamp(19px,1.8vw,24px)/1.15 Sora,sans-serif;margin:6px 0 4px}
+.steps span{color:var(--mu);font-size:14px}
+.kpi{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;color:var(--mu);font-size:15px}.kpi b{color:var(--ink);font-family:Sora,sans-serif}
+.hero{position:relative;min-height:min(72vh,680px);display:flex;align-items:flex-end;overflow:hidden}
 .hero video,.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06080ef0 0%,#06080eb0 38%,#06080e10 70%),linear-gradient(0deg,var(--bg) 0%,#06080e00 35%)}
-.hin{position:relative;z-index:1;padding:120px var(--gr) clamp(48px,8vw,96px) var(--g);max-width:720px}
+.hin{position:relative;z-index:1;padding:64px var(--gr) clamp(48px,8vw,96px) var(--g);max-width:720px}
 .tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ac2)}
-.tag b{background:var(--ac);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px}
+.tag b{background:var(--ac);color:#1a1205;border-radius:6px;padding:2px 8px;font-size:13px}
 .hero h1{font-size:clamp(34px,5.4vw,64px);line-height:1.04;margin:12px 0 10px;letter-spacing:-1px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mu);font-size:15px}
 .hero p{font-size:17px;color:#dfe4f1;max-width:60ch;margin:14px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -34,7 +53,7 @@ nav{display:flex;gap:20px;font-size:15px;color:var(--mu)}nav a{text-decoration:n
 .b1{background:var(--ink);color:#06080e}.b1:hover{background:#fff}
 .b2{background:#ffffff26;backdrop-filter:blur(6px)}.b2:hover{background:#ffffff38}
 .b1 svg,.b2 svg{width:18px}
-main{position:relative;z-index:2;margin-top:-40px}
+main{position:relative;z-index:2;margin-top:-30px}
 .row{margin:0 0 34px}
 .rh{display:flex;align-items:baseline;gap:12px;padding:0 var(--gr) 0 var(--g);margin-bottom:10px}
 .rh h2{font-size:21px;margin:0}.rh span{color:var(--mu);font-size:14px}
@@ -49,7 +68,7 @@ main{position:relative;z-index:2;margin-top:-40px}
 .card:hover .pv,.card:focus-visible .pv{transform:translateY(-4px) scale(1.03);box-shadow:0 14px 30px #000a,0 0 0 2px var(--ac)}
 .pv .n{position:absolute;top:8px;left:8px;background:#06080ecc;font:700 12px Sora,sans-serif;padding:3px 7px;border-radius:5px}
 .pv .du{position:absolute;bottom:8px;right:8px;background:#06080ecc;font-size:12px;padding:2px 7px;border-radius:5px}
-.pv .nw{position:absolute;top:8px;right:8px;background:var(--ac);color:#fff;font-size:11px;font-weight:700;padding:3px 7px;border-radius:5px}
+.pv .nw{position:absolute;top:8px;right:8px;background:var(--ac);color:#1a1205;font-size:11px;font-weight:700;padding:3px 7px;border-radius:5px}
 .card h3{font:600 14px/1.3 Inter,sans-serif;margin:8px 2px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .th{font-size:12.5px;color:var(--mu);margin:2px 2px 0}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:4px var(--gr) 22px var(--g);scrollbar-width:none}
@@ -78,25 +97,43 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 .db h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:8px 0}
 .db p{color:#dbe0ee;margin:12px 0 0}
 .fmt{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
-.fmt button{height:40px;padding:0 14px;border-radius:8px;border:1px solid #ffffff26;background:#ffffff0a;font-size:14px}.fmt button.on{background:var(--ac);border-color:var(--ac)}
+.fmt button{height:40px;padding:0 14px;border-radius:8px;border:1px solid #ffffff26;background:#ffffff0a;font-size:14px}.fmt button.on{background:var(--ac);border-color:var(--ac);color:#1a1205}
 .more h3{font-size:17px;margin:26px 0 10px}
 .more .trk{padding-inline:0}
 .empty{padding:0 var(--g);color:var(--mu)}
-@media(max-width:860px){nav{display:none}.oscar{grid-template-columns:minmax(0,1fr)}.mosaic{display:none}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#06080ec0 50%,#06080e40 100%)}}
+@media(max-width:860px){.iw{grid-template-columns:minmax(0,1fr)}.lg{order:-1;width:min(62vw,260px)}.steps{grid-template-columns:minmax(0,1fr)}.intro{padding-top:calc(env(safe-area-inset-top,0px) + 84px)}nav{display:none}.oscar{grid-template-columns:minmax(0,1fr)}.mosaic{display:none}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#06080ec0 50%,#06080e40 100%)}}
 @media(max-width:520px){.hero p{-webkit-line-clamp:2}.rh span{display:none}.hero{min-height:78vh}.logo small{display:none}.srch{width:44px;padding:0 13px}.srch input{width:0}.srch:focus-within{width:60vw}.srch:focus-within input{width:100%}.stats b{font-size:24px}header{gap:12px}.mrc{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
 <header id="hd">
- <a class="logo" href="#" aria-label="ODG, accueil"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="18" ry="7.5" fill="none" stroke="#4f7dff" stroke-width="2.4" transform="rotate(-18 20 20)"/><circle cx="20" cy="20" r="9" fill="#f3f5fb"/><circle cx="33.5" cy="14.6" r="2.6" fill="#ffc95a"/></svg><span>ODG<small>Ordres de grandeur</small></span></a>
+ <a class="logo" href="#" aria-label="Ordres de grandeur, accueil"><img src="/_blob/0fe067ee1110d5c5b5e675e572f748f4" alt=""><span>Ordres de grandeur<small>avec Oscar, l’explorateur du réel</small></span></a>
  <nav><a href="#" class="on">Accueil</a><a href="#themes">Thèmes</a><a href="#nouveautes">Nouveautés</a><a href="#oscar">Qui est Oscar ?</a></nav>
  <label class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Rechercher un épisode" aria-label="Rechercher un épisode"></label>
 </header>
 
+<section class="intro" aria-label="La chaîne Ordres de grandeur">
+ <div class="iw">
+  <div>
+   <div class="eb"><i></i>Ordres de grandeur, la chaîne d’Oscar l’explorateur du réel</div>
+   <h1>Les chiffres vertigineux, <em>enfin à notre échelle.</em></h1>
+   <p class="lead">Un milliard, une année-lumière, 53 mois à couver ses œufs : nos cerveaux ne savent pas se représenter les très grands nombres. Dans chaque épisode, Oscar en prend un et le ramène à quelque chose que l’on connaît. De 30 secondes à une minute, chaque chiffre vérifié et sourcé.</p>
+   <div class="cta"><button class="b1" id="ip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>Regarder le dernier épisode</button><a class="b2" href="#themes">Explorer les thèmes</a></div>
+  </div>
+  <div class="lg"><img src="/_blob/92e92294c7edffce426e66d0f92b56bc" alt="Logo Ordres de grandeur : Oscar l’explorateur, la tête dans les étoiles"></div>
+ </div>
+ <div class="steps" aria-label="Le principe en trois temps, exemple de l’épisode 062">
+  <button data-open="062"><small>1. Un chiffre qui donne le vertige</small><b>70 cm de saut pour 6 mm de corps</b><span>Le cercope des prés, champion du saut chez les insectes</span></button>
+  <button data-open="062"><small>2. Une comparaison familière</small><b>Oscar sauterait 207 m</b><span>À 3 m du toit de la tour Montparnasse</span></button>
+  <button data-open="062"><small>3. Une source vérifiée</small><b>Burrows, Nature, 2003</b><span>Chaque épisode cite la sienne</span></button>
+ </div>
+ <div class="kpi" id="kpi"></div>
+</section>
+
 <section class="hero" id="hero">
- <video id="hv" muted loop playsinline autoplay preload="auto"></video>
+ <video id="hv" muted loop playsinline preload="metadata"></video>
  <div class="hin">
-  <span class="tag"><b>Nouvel épisode</b><span id="hn"></span></span>
+  <span class="tag"><b>À la une</b><span id="hn"></span></span>
   <h1 id="ht"></h1>
   <div class="meta" id="hm"></div>
   <p id="ho"></p>
@@ -110,8 +147,8 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
  <div id="rows"></div>
  <section class="oscar" id="oscar">
   <div>
-   <h2>Le savoir, à la bonne échelle</h2>
-   <p>Un milliard, une année-lumière, 53 mois de couvaison : les grands nombres ne parlent à personne. Oscar, l’explorateur du réel, les ramène à des choses que l’on connaît, une orange, une tour, une cour d’école.</p>
+   <h2>Qui est Oscar ?</h2>
+   <p>Oscar est un explorateur du réel : sac au dos, loupe à la main, il part à la rencontre des chiffres qui nous dépassent, au fond des océans, au sommet des séquoias ou au bout de la galaxie. Il les ramène à des choses que l’on connaît : une orange, une tour, une cour d’école.</p>
    <p>Des épisodes de 30 secondes à une minute, chaque chiffre vérifié et sourcé. Gratuits, pour tous les âges.</p>
    <div class="stats" id="st"></div>
   </div>
@@ -120,7 +157,7 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 </main>
 
 <footer>
- <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true" width="30" height="30"><ellipse cx="20" cy="20" rx="18" ry="7.5" fill="none" stroke="#4f7dff" stroke-width="2.4" transform="rotate(-18 20 20)"/><circle cx="20" cy="20" r="9" fill="#f3f5fb"/><circle cx="33.5" cy="14.6" r="2.6" fill="#ffc95a"/></svg>ODG</a>
+ <a class="logo" href="#"><img src="/_blob/0fe067ee1110d5c5b5e675e572f748f4" alt="" style="width:34px;height:34px">Ordres de grandeur</a>
  <div>oscar-odg.fr<br>Une série originale de Michel Ruiz</div>
  <a class="mrc" href="https://michelruiz.fr/mr-consulting">MR Consulting<small>Producteur de la série · conseil et conférences</small></a>
  <div class="note">Maquette de travail : contenus réels, adresse oscar-odg.fr non encore active.</div>
@@ -167,7 +204,8 @@ const F=EP.at(-1);
 $('#hv').src=M[F.id].v;$('#hn').textContent='Épisode '+F.id;$('#ht').textContent=F.t;
 $('#hm').innerHTML=`<span>${esc(F.th)}</span><span>${F.d} secondes</span><span>Tous publics</span>`;
 $('#ho').textContent=F.o;$('#hk').textContent=F.k;
-$('#hp').onclick=()=>open(F.id,true);$('#hi').onclick=()=>open(F.id,false);
+$('#hp').onclick=()=>open(F.id,true);$('#ip').onclick=()=>open(F.id,true);
+$('#kpi').innerHTML=`<span><b>${EP.length}</b> épisodes</span><span><b>${[...new Set(EP.map(e=>e.th))].length}</b> thèmes</span><span><b>30 s à 1 min</b> par épisode</span><span><b>Gratuit</b>, pour tous les âges</span>`;$('#hi').onclick=()=>open(F.id,false);
 $('#st').innerHTML=`<div><b>${EP.length}</b><span>épisodes</span></div><div><b>${themes.length}</b><span>thèmes</span></div><div><b>${Math.round(EP.reduce((a,e)=>a+e.d,0)/60)} min</b><span>de savoir</span></div>`;
 $('#mo').innerHTML=['064','061','054','060','055','062'].map(i=>`<img src="${M[i].p}" alt="">`).join('');
 let fmt='v';
@@ -199,7 +237,7 @@ $('#dx').onclick=close;
 $('#dl').addEventListener('close',()=>{$('#dvv').pause();$('#hv').play().catch(()=>{});try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}});
 $('#dl').addEventListener('click',ev=>{if(ev.target===$('#dl'))close()});
 document.addEventListener('click',ev=>{
- const c=ev.target.closest('.card');if(c){open(c.dataset.id,true);return}
+ const c=ev.target.closest('.card,[data-open]');if(c){open(c.dataset.id||c.dataset.open,true);return}
  const s=ev.target.closest('[data-s]');if(s){const t=s.closest('.row').querySelector('.trk');t.scrollBy({left:t.clientWidth*.85*+s.dataset.s,behavior:'smooth'});return}
  const ch=ev.target.closest('[data-t]');if(ch){cur=ch.dataset.t;renderRows();document.getElementById('themes').scrollIntoView({block:'start'})}
 });
@@ -210,6 +248,7 @@ $('#q').addEventListener('input',ev=>{const q=norm(ev.target.value.trim());if(!q
  $('#res').innerHTML=l.length?row('','Résultats',l.length+' épisode'+(l.length>1?'s':''),l):`<section class="row"><div class="rh"><h2>Résultats</h2></div><p class="empty">Aucun épisode ne correspond à « ${esc(ev.target.value)} ».</p></section>`;
  $('#res').scrollIntoView({block:'start'});});
 addEventListener('scroll',()=>$('#hd').classList.toggle('solid',scrollY>40),{passive:true});
+$('#hv').pause();new IntersectionObserver(es=>{for(const e of es){if($('#dl').open)return;e.isIntersecting?$('#hv').play().catch(()=>{}):$('#hv').pause()}},{threshold:.35}).observe($('#hero'));
 const fromHash=()=>{const m=location.hash.match(/^#episode-(\d{3})$/);if(m)open(m[1],false)};
 addEventListener('hashchange',fromHash);fromHash();
 }
