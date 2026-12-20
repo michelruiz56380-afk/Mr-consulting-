@@ -1,0 +1,215 @@
+<title>Chaîne ODG Oscar</title>
+<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne ODG, Ordres de grandeur, avec Oscar l'explorateur du réel. Fond sombre, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06080e;--p:#10141f;--p2:#171c2b;--ink:#f3f5fb;--mu:#a3abbf;--ac:#4f7dff;--ac2:#8fb0ff;--gold:#ffc95a;--g:max(4vw,16px,env(safe-area-inset-left,0px));--gr:max(4vw,16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:Sora,Inter,sans-serif}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--ac2);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:fixed;top:env(safe-area-inset-top,0px);inset-inline:0;z-index:20;display:flex;align-items:center;gap:28px;padding:14px var(--gr) 14px var(--g);background:linear-gradient(#06080ef2,#06080e00);transition:background .3s}
+header.solid{background:#06080ef7;box-shadow:0 1px 0 #ffffff12}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:26px;letter-spacing:-.5px;text-decoration:none;flex:none}
+.logo svg{width:38px;height:38px}
+.logo small{display:block;font:500 11px Inter,sans-serif;color:var(--mu);letter-spacing:0;margin-top:-2px}
+nav{display:flex;gap:20px;font-size:15px;color:var(--mu)}nav a{text-decoration:none}nav a:hover,nav a.on{color:var(--ink)}
+.srch{margin-left:auto;display:flex;align-items:center;gap:8px;background:#ffffff10;border:1px solid #ffffff1f;border-radius:999px;padding:0 14px;height:44px;width:min(280px,40vw)}
+.srch input{all:unset;font-size:16px;width:100%}
+.srch svg{flex:none;width:18px;opacity:.7}
+.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.hero video,.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06080ef0 0%,#06080eb0 38%,#06080e10 70%),linear-gradient(0deg,var(--bg) 0%,#06080e00 35%)}
+.hin{position:relative;z-index:1;padding:120px var(--gr) clamp(48px,8vw,96px) var(--g);max-width:720px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ac2)}
+.tag b{background:var(--ac);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px}
+.hero h1{font-size:clamp(34px,5.4vw,64px);line-height:1.04;margin:12px 0 10px;letter-spacing:-1px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mu);font-size:15px}
+.hero p{font-size:17px;color:#dfe4f1;max-width:60ch;margin:14px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.key{margin-top:16px;display:inline-block;border-left:3px solid var(--gold);padding:4px 0 4px 12px;color:var(--gold);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.b1,.b2{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:10px;border:0;font-weight:600;font-size:16px;text-decoration:none}
+.b1{background:var(--ink);color:#06080e}.b1:hover{background:#fff}
+.b2{background:#ffffff26;backdrop-filter:blur(6px)}.b2:hover{background:#ffffff38}
+.b1 svg,.b2 svg{width:18px}
+main{position:relative;z-index:2;margin-top:-40px}
+.row{margin:0 0 34px}
+.rh{display:flex;align-items:baseline;gap:12px;padding:0 var(--gr) 0 var(--g);margin-bottom:10px}
+.rh h2{font-size:21px;margin:0}.rh span{color:var(--mu);font-size:14px}
+.rh .ar{margin-left:auto;display:flex;gap:8px}
+.ar button{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff26;background:#ffffff0d;display:grid;place-items:center}
+.ar button:hover{background:#ffffff26}.ar svg{width:16px}
+.trk{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);padding:6px var(--gr) 14px var(--g);scrollbar-width:none}
+.trk::-webkit-scrollbar{display:none}
+.card{flex:none;width:clamp(138px,15vw,190px);scroll-snap-align:start;border:0;padding:0;background:none;text-align:left}
+.pv{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--p2);transition:transform .25s,box-shadow .25s}
+.pv img{width:100%;height:100%;object-fit:cover;display:block}
+.card:hover .pv,.card:focus-visible .pv{transform:translateY(-4px) scale(1.03);box-shadow:0 14px 30px #000a,0 0 0 2px var(--ac)}
+.pv .n{position:absolute;top:8px;left:8px;background:#06080ecc;font:700 12px Sora,sans-serif;padding:3px 7px;border-radius:5px}
+.pv .du{position:absolute;bottom:8px;right:8px;background:#06080ecc;font-size:12px;padding:2px 7px;border-radius:5px}
+.pv .nw{position:absolute;top:8px;right:8px;background:var(--ac);color:#fff;font-size:11px;font-weight:700;padding:3px 7px;border-radius:5px}
+.card h3{font:600 14px/1.3 Inter,sans-serif;margin:8px 2px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .th{font-size:12.5px;color:var(--mu);margin:2px 2px 0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px var(--gr) 22px var(--g);scrollbar-width:none}
+.chips button{flex:none;height:40px;padding:0 16px;border-radius:999px;border:1px solid #ffffff26;background:#ffffff0a;font-size:14px}
+.chips button.on{background:var(--ink);color:#06080e;border-color:var(--ink)}
+.oscar{margin:30px 0 0;padding:clamp(36px,6vw,80px) var(--gr) clamp(36px,6vw,80px) var(--g);background:radial-gradient(ellipse at 80% 20%,#1d2f6e 0%,#0b1124 55%,var(--bg) 100%);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.oscar h2{font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 14px}
+.oscar p{color:#d3d9ea;max-width:58ch;margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.stats div{background:#ffffff0d;border-radius:12px;padding:14px}
+.stats b{display:block;font:800 30px Sora,sans-serif}.stats span{color:var(--mu);font-size:13.5px}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;transform:rotate(-4deg)}
+.mosaic img{border-radius:10px;aspect-ratio:9/16;object-fit:cover;width:100%;box-shadow:0 10px 30px #0008}
+.mosaic img:nth-child(3n+2){transform:translateY(28px)}
+footer{border-top:1px solid #ffffff14;padding:36px var(--gr) calc(36px + env(safe-area-inset-bottom,0px)) var(--g);display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;color:var(--mu);font-size:14px}
+footer .logo{font-size:20px;color:var(--ink)}
+.mrc{margin-left:auto;display:flex;align-items:center;gap:12px;text-decoration:none;background:#ffffff0d;border:1px solid #ffffff1f;border-radius:12px;padding:12px 18px;color:var(--ink)}
+.mrc:hover{background:#ffffff1a}.mrc small{display:block;color:var(--mu);font-size:12.5px}
+.note{width:100%;font-size:13px;opacity:.75}
+dialog{border:0;padding:0;background:var(--p);color:var(--ink);width:min(980px,94vw);max-height:92vh;border-radius:16px;overflow:auto;box-shadow:0 30px 80px #000c}
+dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
+.dv{position:relative;background:#000}
+.dv video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#06080ecc;display:grid;place-items:center;z-index:2}.x svg{width:18px}
+.db{padding:22px clamp(18px,3vw,32px) 28px}
+.db h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:8px 0}
+.db p{color:#dbe0ee;margin:12px 0 0}
+.fmt{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.fmt button{height:40px;padding:0 14px;border-radius:8px;border:1px solid #ffffff26;background:#ffffff0a;font-size:14px}.fmt button.on{background:var(--ac);border-color:var(--ac)}
+.more h3{font-size:17px;margin:26px 0 10px}
+.more .trk{padding-inline:0}
+.empty{padding:0 var(--g);color:var(--mu)}
+@media(max-width:860px){nav{display:none}.oscar{grid-template-columns:minmax(0,1fr)}.mosaic{display:none}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#06080ec0 50%,#06080e40 100%)}}
+@media(max-width:520px){.hero p{-webkit-line-clamp:2}.rh span{display:none}.hero{min-height:78vh}.logo small{display:none}.srch{width:44px;padding:0 13px}.srch input{width:0}.srch:focus-within{width:60vw}.srch:focus-within input{width:100%}.stats b{font-size:24px}header{gap:12px}.mrc{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header id="hd">
+ <a class="logo" href="#" aria-label="ODG, accueil"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="18" ry="7.5" fill="none" stroke="#4f7dff" stroke-width="2.4" transform="rotate(-18 20 20)"/><circle cx="20" cy="20" r="9" fill="#f3f5fb"/><circle cx="33.5" cy="14.6" r="2.6" fill="#ffc95a"/></svg><span>ODG<small>Ordres de grandeur</small></span></a>
+ <nav><a href="#" class="on">Accueil</a><a href="#themes">Thèmes</a><a href="#nouveautes">Nouveautés</a><a href="#oscar">Qui est Oscar ?</a></nav>
+ <label class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Rechercher un épisode" aria-label="Rechercher un épisode"></label>
+</header>
+
+<section class="hero" id="hero">
+ <video id="hv" muted loop playsinline autoplay preload="auto"></video>
+ <div class="hin">
+  <span class="tag"><b>Nouvel épisode</b><span id="hn"></span></span>
+  <h1 id="ht"></h1>
+  <div class="meta" id="hm"></div>
+  <p id="ho"></p>
+  <div class="key" id="hk"></div>
+  <div class="cta"><button class="b1" id="hp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>Regarder</button><button class="b2" id="hi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Plus d’infos</button></div>
+ </div>
+</section>
+
+<main>
+ <div id="res"></div>
+ <div id="rows"></div>
+ <section class="oscar" id="oscar">
+  <div>
+   <h2>Le savoir, à la bonne échelle</h2>
+   <p>Un milliard, une année-lumière, 53 mois de couvaison : les grands nombres ne parlent à personne. Oscar, l’explorateur du réel, les ramène à des choses que l’on connaît, une orange, une tour, une cour d’école.</p>
+   <p>Des épisodes de 30 secondes à une minute, chaque chiffre vérifié et sourcé. Gratuits, pour tous les âges.</p>
+   <div class="stats" id="st"></div>
+  </div>
+  <div class="mosaic" id="mo" aria-hidden="true"></div>
+ </section>
+</main>
+
+<footer>
+ <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true" width="30" height="30"><ellipse cx="20" cy="20" rx="18" ry="7.5" fill="none" stroke="#4f7dff" stroke-width="2.4" transform="rotate(-18 20 20)"/><circle cx="20" cy="20" r="9" fill="#f3f5fb"/><circle cx="33.5" cy="14.6" r="2.6" fill="#ffc95a"/></svg>ODG</a>
+ <div>oscar-odg.fr<br>Une série originale de Michel Ruiz</div>
+ <a class="mrc" href="https://michelruiz.fr/mr-consulting">MR Consulting<small>Producteur de la série · conseil et conférences</small></a>
+ <div class="note">Maquette de travail : contenus réels, adresse oscar-odg.fr non encore active.</div>
+</footer>
+
+<dialog id="dl" aria-label="Lecteur">
+ <div class="dv"><video id="dvv" controls playsinline preload="metadata"></video><button class="x" id="dx" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="db">
+  <span class="tag" id="dn"></span>
+  <h2 id="dt"></h2>
+  <div class="meta" id="dm"></div>
+  <p id="do"></p>
+  <div class="key" id="dk"></div>
+  <div class="fmt"><button id="f169" class="on">Format écran 16:9</button><button id="f916">Format mobile 9:16</button></div>
+  <div class="more"><h3 id="dmh"></h3><div class="trk" id="dmt"></div></div>
+ </div>
+</dialog>
+
+<script>
+/*DATA*/
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId=Object.fromEntries(EP.map(e=>[e.id,e]));
+const NEW=EP.slice(-6).map(e=>e.id);
+const card=e=>`<button class="card" data-id="${e.id}" aria-label="${esc(e.t)}"><div class="pv"><img loading="lazy" src="${M[e.id].p}" alt=""><span class="n">${e.id}</span>${NEW.includes(e.id)?'<span class="nw">Nouveau</span>':''}<span class="du">${e.d} s</span></div><h3>${esc(e.t)}</h3><div class="th">${esc(e.th)}</div></button>`;
+const arr=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="${d?'m9 5 7 7-7 7':'m15 5-7 7 7 7'}"/></svg>`;
+const row=(id,title,sub,list)=>`<section class="row" ${id?`id="${id}"`:''}><div class="rh"><h2>${esc(title)}</h2><span>${esc(sub)}</span><div class="ar"><button data-s="-1" aria-label="Précédent">${arr(0)}</button><button data-s="1" aria-label="Suivant">${arr(1)}</button></div></div><div class="trk">${list.map(card).join('')}</div></section>`;
+const themes=[...new Set(EP.map(e=>e.th))].sort((a,b)=>EP.filter(e=>e.th===b).length-EP.filter(e=>e.th===a).length);
+let cur='Tous';
+function renderRows(){
+ const chips=`<div class="chips" id="themes">${['Tous',...themes].map(t=>`<button class="${t===cur?'on':''}" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
+ if(cur!=='Tous'){const l=EP.filter(e=>e.th===cur);$('#rows').innerHTML=chips+row('',cur,l.length+' épisodes',l);return;}
+ const rec=[...EP].reverse();
+ $('#rows').innerHTML=row('nouveautes','Nouveautés','Les derniers épisodes',rec.slice(0,10))+chips+
+  row('','Moins de 40 secondes','Pour une pause café',EP.filter(e=>e.d<40))+
+  themes.map(t=>{const l=EP.filter(e=>e.th===t);return l.length>1?row('',t,l.length+' épisodes',l):''}).join('')+
+  row('','Encore plus d’échelles','Les autres thèmes',EP.filter(e=>EP.filter(x=>x.th===e.th).length<2))+
+  row('','Depuis le début','Tous les épisodes, du 001 au '+EP.at(-1).id,EP);
+}
+renderRows();
+const F=EP.at(-1);
+$('#hv').src=M[F.id].v;$('#hn').textContent='Épisode '+F.id;$('#ht').textContent=F.t;
+$('#hm').innerHTML=`<span>${esc(F.th)}</span><span>${F.d} secondes</span><span>Tous publics</span>`;
+$('#ho').textContent=F.o;$('#hk').textContent=F.k;
+$('#hp').onclick=()=>open(F.id,true);$('#hi').onclick=()=>open(F.id,false);
+$('#st').innerHTML=`<div><b>${EP.length}</b><span>épisodes</span></div><div><b>${themes.length}</b><span>thèmes</span></div><div><b>${Math.round(EP.reduce((a,e)=>a+e.d,0)/60)} min</b><span>de savoir</span></div>`;
+$('#mo').innerHTML=['064','061','054','060','055','062'].map(i=>`<img src="${M[i].p}" alt="">`).join('');
+let fmt='v';
+function open(id,play){
+ const e=byId[id];if(!e)return;
+ $('#hv').pause();
+ $('#dn').innerHTML='<b>ODG-'+e.id+'</b>';$('#dt').textContent=e.t;
+ $('#dm').innerHTML=`<span>${esc(e.th)}</span><span>${e.d} secondes</span>`;
+ $('#do').textContent=e.o;$('#dk').textContent=e.k;
+ const v=$('#dvv');v.dataset.id=id;setFmt(fmt,false);
+ const l=EP.filter(x=>x.th===e.th&&x.id!==id);
+ $('#dmh').textContent=l.length?'Dans le même thème':'À voir aussi';
+ $('#dmt').innerHTML=(l.length?l:[...EP].reverse().filter(x=>x.id!==id).slice(0,8)).map(card).join('');
+ if(!$('#dl').open)$('#dl').showModal();
+ $('#dl').scrollTop=0;
+ try{history.replaceState(null,'','#episode-'+id)}catch(_){}
+ if(play)v.play().catch(()=>{});
+}
+function setFmt(f,keep){
+ fmt=f;const v=$('#dvv'),id=v.dataset.id,t=keep?v.currentTime:0,p=keep&&!v.paused;
+ v.src=f==='v'?M[id].v:(M[id].m||M[id].v);v.style.aspectRatio=f==='v'?'16/9':'9/16';v.style.maxHeight=f==='v'?'':'70vh';v.style.margin='0 auto';
+ $('#f169').classList.toggle('on',f==='v');$('#f916').classList.toggle('on',f!=='v');
+ if(keep){v.currentTime=t;if(p)v.play().catch(()=>{})}
+}
+$('#f169').onclick=()=>setFmt('v',true);$('#f916').onclick=()=>setFmt('m',true);
+$('#f916').hidden=!Object.values(M).some(m=>m.m);
+function close(){const v=$('#dvv');v.pause();$('#dl').close();}
+$('#dx').onclick=close;
+$('#dl').addEventListener('close',()=>{$('#dvv').pause();$('#hv').play().catch(()=>{});try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}});
+$('#dl').addEventListener('click',ev=>{if(ev.target===$('#dl'))close()});
+document.addEventListener('click',ev=>{
+ const c=ev.target.closest('.card');if(c){open(c.dataset.id,true);return}
+ const s=ev.target.closest('[data-s]');if(s){const t=s.closest('.row').querySelector('.trk');t.scrollBy({left:t.clientWidth*.85*+s.dataset.s,behavior:'smooth'});return}
+ const ch=ev.target.closest('[data-t]');if(ch){cur=ch.dataset.t;renderRows();document.getElementById('themes').scrollIntoView({block:'start'})}
+});
+document.addEventListener('keydown',ev=>{const t=ev.target.closest&&ev.target.closest('.trk');if(t&&(ev.key==='ArrowRight'||ev.key==='ArrowLeft')){ev.preventDefault();const cs=[...t.children],i=cs.indexOf(ev.target.closest('.card'));const n=cs[i+(ev.key==='ArrowRight'?1:-1)];if(n){n.focus();n.scrollIntoView({inline:'nearest',block:'nearest'})}}});
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+$('#q').addEventListener('input',ev=>{const q=norm(ev.target.value.trim());if(!q){$('#res').innerHTML='';return}
+ const l=EP.filter(e=>norm(e.t+' '+e.th+' '+e.o+' '+e.id).includes(q));
+ $('#res').innerHTML=l.length?row('','Résultats',l.length+' épisode'+(l.length>1?'s':''),l):`<section class="row"><div class="rh"><h2>Résultats</h2></div><p class="empty">Aucun épisode ne correspond à « ${esc(ev.target.value)} ».</p></section>`;
+ $('#res').scrollIntoView({block:'start'});});
+addEventListener('scroll',()=>$('#hd').classList.toggle('solid',scrollY>40),{passive:true});
+const fromHash=()=>{const m=location.hash.match(/^#episode-(\d{3})$/);if(m)open(m[1],false)};
+addEventListener('hashchange',fromHash);fromHash();
+}
+</script>

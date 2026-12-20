@@ -1,0 +1,216 @@
+<title>Chaîne ODG Oscar</title>
+<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne ODG, Ordres de grandeur, avec Oscar l'explorateur du réel. Fond sombre, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06080e;--p:#10141f;--p2:#171c2b;--ink:#f3f5fb;--mu:#a3abbf;--ac:#4f7dff;--ac2:#8fb0ff;--gold:#ffc95a;--g:max(4vw,16px,env(safe-area-inset-left,0px));--gr:max(4vw,16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:Sora,Inter,sans-serif}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--ac2);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:fixed;top:env(safe-area-inset-top,0px);inset-inline:0;z-index:20;display:flex;align-items:center;gap:28px;padding:14px var(--gr) 14px var(--g);background:linear-gradient(#06080ef2,#06080e00);transition:background .3s}
+header.solid{background:#06080ef7;box-shadow:0 1px 0 #ffffff12}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:26px;letter-spacing:-.5px;text-decoration:none;flex:none}
+.logo svg{width:38px;height:38px}
+.logo small{display:block;font:500 11px Inter,sans-serif;color:var(--mu);letter-spacing:0;margin-top:-2px}
+nav{display:flex;gap:20px;font-size:15px;color:var(--mu)}nav a{text-decoration:none}nav a:hover,nav a.on{color:var(--ink)}
+.srch{margin-left:auto;display:flex;align-items:center;gap:8px;background:#ffffff10;border:1px solid #ffffff1f;border-radius:999px;padding:0 14px;height:44px;width:min(280px,40vw)}
+.srch input{all:unset;font-size:16px;width:100%}
+.srch svg{flex:none;width:18px;opacity:.7}
+.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.hero video,.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06080ef0 0%,#06080eb0 38%,#06080e10 70%),linear-gradient(0deg,var(--bg) 0%,#06080e00 35%)}
+.hin{position:relative;z-index:1;padding:120px var(--gr) clamp(48px,8vw,96px) var(--g);max-width:720px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ac2)}
+.tag b{background:var(--ac);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px}
+.hero h1{font-size:clamp(34px,5.4vw,64px);line-height:1.04;margin:12px 0 10px;letter-spacing:-1px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mu);font-size:15px}
+.hero p{font-size:17px;color:#dfe4f1;max-width:60ch;margin:14px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.key{margin-top:16px;display:inline-block;border-left:3px solid var(--gold);padding:4px 0 4px 12px;color:var(--gold);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.b1,.b2{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:10px;border:0;font-weight:600;font-size:16px;text-decoration:none}
+.b1{background:var(--ink);color:#06080e}.b1:hover{background:#fff}
+.b2{background:#ffffff26;backdrop-filter:blur(6px)}.b2:hover{background:#ffffff38}
+.b1 svg,.b2 svg{width:18px}
+main{position:relative;z-index:2;margin-top:-40px}
+.row{margin:0 0 34px}
+.rh{display:flex;align-items:baseline;gap:12px;padding:0 var(--gr) 0 var(--g);margin-bottom:10px}
+.rh h2{font-size:21px;margin:0}.rh span{color:var(--mu);font-size:14px}
+.rh .ar{margin-left:auto;display:flex;gap:8px}
+.ar button{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff26;background:#ffffff0d;display:grid;place-items:center}
+.ar button:hover{background:#ffffff26}.ar svg{width:16px}
+.trk{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);padding:6px var(--gr) 14px var(--g);scrollbar-width:none}
+.trk::-webkit-scrollbar{display:none}
+.card{flex:none;width:clamp(138px,15vw,190px);scroll-snap-align:start;border:0;padding:0;background:none;text-align:left}
+.pv{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--p2);transition:transform .25s,box-shadow .25s}
+.pv img{width:100%;height:100%;object-fit:cover;display:block}
+.card:hover .pv,.card:focus-visible .pv{transform:translateY(-4px) scale(1.03);box-shadow:0 14px 30px #000a,0 0 0 2px var(--ac)}
+.pv .n{position:absolute;top:8px;left:8px;background:#06080ecc;font:700 12px Sora,sans-serif;padding:3px 7px;border-radius:5px}
+.pv .du{position:absolute;bottom:8px;right:8px;background:#06080ecc;font-size:12px;padding:2px 7px;border-radius:5px}
+.pv .nw{position:absolute;top:8px;right:8px;background:var(--ac);color:#fff;font-size:11px;font-weight:700;padding:3px 7px;border-radius:5px}
+.card h3{font:600 14px/1.3 Inter,sans-serif;margin:8px 2px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .th{font-size:12.5px;color:var(--mu);margin:2px 2px 0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px var(--gr) 22px var(--g);scrollbar-width:none}
+.chips button{flex:none;height:40px;padding:0 16px;border-radius:999px;border:1px solid #ffffff26;background:#ffffff0a;font-size:14px}
+.chips button.on{background:var(--ink);color:#06080e;border-color:var(--ink)}
+.oscar{margin:30px 0 0;padding:clamp(36px,6vw,80px) var(--gr) clamp(36px,6vw,80px) var(--g);background:radial-gradient(ellipse at 80% 20%,#1d2f6e 0%,#0b1124 55%,var(--bg) 100%);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.oscar h2{font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 14px}
+.oscar p{color:#d3d9ea;max-width:58ch;margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.stats div{background:#ffffff0d;border-radius:12px;padding:14px}
+.stats b{display:block;font:800 30px Sora,sans-serif}.stats span{color:var(--mu);font-size:13.5px}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;transform:rotate(-4deg)}
+.mosaic img{border-radius:10px;aspect-ratio:9/16;object-fit:cover;width:100%;box-shadow:0 10px 30px #0008}
+.mosaic img:nth-child(3n+2){transform:translateY(28px)}
+footer{border-top:1px solid #ffffff14;padding:36px var(--gr) calc(36px + env(safe-area-inset-bottom,0px)) var(--g);display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;color:var(--mu);font-size:14px}
+footer .logo{font-size:20px;color:var(--ink)}
+.mrc{margin-left:auto;display:flex;align-items:center;gap:12px;text-decoration:none;background:#ffffff0d;border:1px solid #ffffff1f;border-radius:12px;padding:12px 18px;color:var(--ink)}
+.mrc:hover{background:#ffffff1a}.mrc small{display:block;color:var(--mu);font-size:12.5px}
+.note{width:100%;font-size:13px;opacity:.75}
+dialog{border:0;padding:0;background:var(--p);color:var(--ink);width:min(980px,94vw);max-height:92vh;border-radius:16px;overflow:auto;box-shadow:0 30px 80px #000c}
+dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
+.dv{position:relative;background:#000}
+.dv video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#06080ecc;display:grid;place-items:center;z-index:2}.x svg{width:18px}
+.db{padding:22px clamp(18px,3vw,32px) 28px}
+.db h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:8px 0}
+.db p{color:#dbe0ee;margin:12px 0 0}
+.fmt{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.fmt button{height:40px;padding:0 14px;border-radius:8px;border:1px solid #ffffff26;background:#ffffff0a;font-size:14px}.fmt button.on{background:var(--ac);border-color:var(--ac)}
+.more h3{font-size:17px;margin:26px 0 10px}
+.more .trk{padding-inline:0}
+.empty{padding:0 var(--g);color:var(--mu)}
+@media(max-width:860px){nav{display:none}.oscar{grid-template-columns:minmax(0,1fr)}.mosaic{display:none}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#06080ec0 50%,#06080e40 100%)}}
+@media(max-width:520px){.hero p{-webkit-line-clamp:2}.rh span{display:none}.hero{min-height:78vh}.logo small{display:none}.srch{width:44px;padding:0 13px}.srch input{width:0}.srch:focus-within{width:60vw}.srch:focus-within input{width:100%}.stats b{font-size:24px}header{gap:12px}.mrc{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header id="hd">
+ <a class="logo" href="#" aria-label="ODG, accueil"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="18" ry="7.5" fill="none" stroke="#4f7dff" stroke-width="2.4" transform="rotate(-18 20 20)"/><circle cx="20" cy="20" r="9" fill="#f3f5fb"/><circle cx="33.5" cy="14.6" r="2.6" fill="#ffc95a"/></svg><span>ODG<small>Ordres de grandeur</small></span></a>
+ <nav><a href="#" class="on">Accueil</a><a href="#themes">Thèmes</a><a href="#nouveautes">Nouveautés</a><a href="#oscar">Qui est Oscar ?</a></nav>
+ <label class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Rechercher un épisode" aria-label="Rechercher un épisode"></label>
+</header>
+
+<section class="hero" id="hero">
+ <video id="hv" muted loop playsinline autoplay preload="auto"></video>
+ <div class="hin">
+  <span class="tag"><b>Nouvel épisode</b><span id="hn"></span></span>
+  <h1 id="ht"></h1>
+  <div class="meta" id="hm"></div>
+  <p id="ho"></p>
+  <div class="key" id="hk"></div>
+  <div class="cta"><button class="b1" id="hp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>Regarder</button><button class="b2" id="hi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Plus d’infos</button></div>
+ </div>
+</section>
+
+<main>
+ <div id="res"></div>
+ <div id="rows"></div>
+ <section class="oscar" id="oscar">
+  <div>
+   <h2>Le savoir, à la bonne échelle</h2>
+   <p>Un milliard, une année-lumière, 53 mois de couvaison : les grands nombres ne parlent à personne. Oscar, l’explorateur du réel, les ramène à des choses que l’on connaît, une orange, une tour, une cour d’école.</p>
+   <p>Des épisodes de 30 secondes à une minute, chaque chiffre vérifié et sourcé. Gratuits, pour tous les âges.</p>
+   <div class="stats" id="st"></div>
+  </div>
+  <div class="mosaic" id="mo" aria-hidden="true"></div>
+ </section>
+</main>
+
+<footer>
+ <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true" width="30" height="30"><ellipse cx="20" cy="20" rx="18" ry="7.5" fill="none" stroke="#4f7dff" stroke-width="2.4" transform="rotate(-18 20 20)"/><circle cx="20" cy="20" r="9" fill="#f3f5fb"/><circle cx="33.5" cy="14.6" r="2.6" fill="#ffc95a"/></svg>ODG</a>
+ <div>oscar-odg.fr<br>Une série originale de Michel Ruiz</div>
+ <a class="mrc" href="https://michelruiz.fr/mr-consulting">MR Consulting<small>Producteur de la série · conseil et conférences</small></a>
+ <div class="note">Maquette de travail : contenus réels, adresse oscar-odg.fr non encore active.</div>
+</footer>
+
+<dialog id="dl" aria-label="Lecteur">
+ <div class="dv"><video id="dvv" controls playsinline preload="metadata"></video><button class="x" id="dx" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="db">
+  <span class="tag" id="dn"></span>
+  <h2 id="dt"></h2>
+  <div class="meta" id="dm"></div>
+  <p id="do"></p>
+  <div class="key" id="dk"></div>
+  <div class="fmt"><button id="f169" class="on">Format écran 16:9</button><button id="f916">Format mobile 9:16</button></div>
+  <div class="more"><h3 id="dmh"></h3><div class="trk" id="dmt"></div></div>
+ </div>
+</dialog>
+
+<script>
+const EP=[{"id":"001","t":"Un million, un milliard","th":"Nombres et argent","d":53,"o":"Sentir l’écart entre un million et un milliard : à 1 € par seconde, l’un se dépense en 12 jours, l’autre en 32 ans.","k":"10⁶ s ≈ 12 jours · 10⁹ s ≈ 32 ans"},{"id":"002","t":"L’humanité dans un coup de pinceau","th":"Temps et histoire","d":47,"o":"Mesurer la place de l’humanité dans l’histoire de la Terre : si 4,54 milliards d’années tiennent sur les 330 m de la tour Eiffel, Homo sapiens n’en occupe que 2,2 cm.","k":"300 000 ans = 2,2 cm sur 330 m"},{"id":"003","t":"Le Soleil de la taille d’une orange","th":"Espace","d":40,"o":"Visualiser la taille et la distance du Soleil : s’il était une orange de 10 cm, la Terre serait un point de 0,9 mm posé à 10,7 m.","k":"Le Soleil est 109 fois plus large que la Terre"},{"id":"005","t":"La Terre est une pomme","th":"Terre et océans","d":37,"o":"Comprendre à quel point l’humain a peu percé la Terre : le forage le plus profond, 12 262 m à Kola, ne ferait que 0,096 mm sur une pomme de 10 cm.","k":"Moins que l’épaisseur d’une feuille de papier"},{"id":"006","t":"Une galaxie dans notre tête","th":"Le corps humain","d":47,"o":"Relier deux immensités : environ 86 milliards de neurones dans notre cerveau, 100 à 400 milliards d’étoiles dans la Voie lactée. Même ordre de grandeur.","k":"≈ 86 milliards de neurones"},{"id":"007","t":"Quatre tours de la Terre dans notre cerveau","th":"Le corps humain","d":44,"o":"Prendre la mesure du câblage du cerveau : mises bout à bout, les fibres de la substance blanche d’un adulte de 20 ans mesureraient 149 000 à 176 000 km, environ quatre fois le tour de la Terre.","k":"≈ 4 tours de la Terre (40 075 km à l’équateur)"},{"id":"008","t":"Trente-trois tours Eiffel sous l’océan","th":"Terre et océans","d":35,"o":"Se représenter le point le plus profond de l’océan : 10 935 m au Challenger Deep, soit 33 tours Eiffel empilées dont la dernière pointe reste à environ 45 m sous l’eau.","k":"10 935 m ≈ 33 tours Eiffel"},{"id":"009","t":"Tout l’or du monde dans un cube","th":"Nombres et argent","d":34,"o":"Se représenter tout l’or extrait dans l’histoire : environ 223 000 tonnes tiendraient dans un seul cube de 22,6 m de côté, à peine moins long qu’un court de tennis.","k":"≈ 223 000 t d’or = un cube de 22,6 m"},{"id":"010","t":"Ce nuage pèse cent éléphants","th":"Ciel et climat","d":33,"o":"Se rendre compte du poids de l’eau d’un nuage : un cumulus d’environ 1 km³ contient à peu près 500 tonnes d’eau liquide, le poids de 100 éléphants, dispersée en minuscules gouttelettes que l’air en mouvement maintient en suspension.","k":"≈ 500 t d’eau = 100 éléphants de 5 t"},{"id":"016","t":"Le cerveau extraordinaire d’un bébé","th":"Le corps humain","d":51,"o":"Mesurer tout ce qu’un tout-petit absorbe : à environ 2 Mo par seconde de signal visuel, un enfant de 4 ans en a reçu de l’ordre de 100 To, et il apprend en vérifiant ce qui le surprend.","k":"≈ 100 To de signal visuel à 4 ans (ordre de grandeur)"},{"id":"021","t":"Un atome de la taille d’un stade","th":"L’infiniment petit","d":34,"o":"Se représenter le vide de la matière : un atome d’hydrogène mesure environ 0,1 nanomètre, son noyau, un proton, environ 1,7 femtomètre (CODATA 2022). Si l’atome avait la taille d’un terrain de foot de 100 m, son noyau ne ferait qu’environ 1,6 mm : un grain de sable au milieu du stade.","k":"Atome = 100 m → noyau ≈ 1,6 mm"},{"id":"024","t":"Cléopâtre, de Khéops à Apollo 11","th":"Temps et histoire","d":53,"o":"Remettre l’Histoire à l’échelle : Cléopâtre a vécu plus près de nous et des premiers pas sur la Lune que de la construction de la grande pyramide de Khéops.","k":"≈ 2 500 ans avant elle, ≈ 2 000 ans après"},{"id":"033","t":"Mistral : plus de 95 000 ans de lecture","th":"Technologie et IA","d":45,"o":"Prendre la mesure de ce qu’une IA a « lu » : Mistral Small 4 a été entraîné sur plus de 10 000 milliards de tokens de texte (borne basse publiée par Mistral AI). À 200 tokens par minute, jour et nuit, il faudrait plus de 95 000 ans pour les lire.","k":"> 10¹³ tokens ÷ 200/min ≈ 95 000 ans"},{"id":"034","t":"Les centres de données face à la France","th":"Technologie et IA","d":50,"o":"Comparer deux consommations d’électricité de la même année : en 2025, tous les centres de données du monde ont consommé environ 485 TWh (AIE), soit environ 9 % de plus que toute la France métropolitaine (446 TWh, consommation brute, RTE). Et cela couvre tous leurs usages, pas seulement l’IA.","k":"485 TWh contre 446 TWh ≈ 9 % de plus"},{"id":"037","t":"44 millions de parties d’échecs","th":"Technologie et IA","d":44,"o":"Mesurer la puissance du calcul en parallèle : en 9 heures d’entraînement, AlphaZero (Google DeepMind) a joué 44 millions de parties d’échecs contre lui-même. Sur un seul échiquier, à une partie par heure, jour et nuit, il faudrait environ 5 000 ans.","k":"44 millions de parties en 9 h ≈ 5 000 ans sur un seul échiquier"},{"id":"041","t":"32 000 films en une seconde","th":"Technologie et IA","d":49,"o":"Prendre la mesure d’un record de débit : au Japon, en laboratoire, 1,02 pétabit par seconde a circulé sur l’équivalent de 1 808 km dans une fibre optique à 19 cœurs (NICT, 2025). Soit 127,5 To/s : près de 32 000 films de 4 Go en une seconde, quand une connexion à 1 Gbit/s mettrait environ 12 jours.","k":"1,02 Pbit/s ≈ 32 000 films de 4 Go par seconde"},{"id":"043","t":"Les 10 000 heures qu’on ne voit pas","th":"Savoir-faire","d":36,"o":"Rendre visible le travail derrière un geste maîtrisé : à 4 heures par jour, 5 jours par semaine et 50 semaines par an, on cumule 1 000 heures par an ; 10 000 heures, c’est dix ans à ce rythme. Un ordre de grandeur issu d’études sur la pratique, pas un seuil universel.","k":"4 h × 5 j × 50 sem. = 1 000 h/an → 10 000 h ≈ 10 ans"},{"id":"045","t":"630 millions de respirations","th":"Le corps humain","d":40,"o":"Compter ce qu’on fait sans y penser : à 15 respirations par minute, on respire 21 600 fois par jour, soit environ 630 millions de fois en 80 ans (calcul à rythme constant). À un clic par seconde, jour et nuit, il faudrait 20 ans rien que pour les compter. Le tronc cérébral donne le rythme et l’ajuste au taux de CO₂.","k":"15/min × 1 440 min × 365 j × 80 ans ≈ 630 millions"},{"id":"046","t":"Un éclair de 829 kilomètres","th":"Ciel et climat","d":39,"o":"Prendre la mesure d’un record météo : le 22 octobre 2017, un seul éclair s’est étendu de l’est du Texas jusque près de Kansas City, sur 829 ± 8 km (record validé par l’OMM en 2025, mesuré par satellite). C’est presque Lille–Marseille à vol d’oiseau, environ 835 km. La mesure est l’écart entre les deux points les plus éloignés, pas la longueur de toutes ses branches.","k":"829 ± 8 km ≈ Lille–Marseille (≈ 835 km)"},{"id":"048","t":"La forêt qui a poussé à partir d’un seul arbre","th":"Le vivant","d":39,"o":"Découvrir qu’une forêt peut être un seul être vivant : en Utah, Pando, un clone de peuplier faux-tremble, compte environ 47 000 troncs issus des racines d’un même arbre. Il couvre 42,6 hectares, à peu près la surface de 60 terrains de foot de 105 × 68 m.","k":"≈ 47 000 troncs · 42,6 ha ≈ 60 terrains de foot"},{"id":"049","t":"Le film de ta journée a 6 000 coupes","th":"Le corps humain","d":46,"o":"Compter les changements de scène de notre esprit : en IRM, des chercheurs ont repéré des transitions d’activité cérébrale liées aux changements de pensée, de l’ordre de 6 par minute (Tseng et Poppenk, 2020). Sur 16 heures d’éveil, cela ferait presque 6 000 coupes (extrapolation). Et dans 9 relevés sur 10, plus de 11 000 personnes ont déclaré ressentir au moins une émotion (Trampe et al., 2015).","k":"≈ 6 transitions/min × 960 min ≈ 6 000 coupes par jour"},{"id":"051","t":"Le cœur qui attend 30 secondes","th":"Le vivant","d":54,"o":"Écouter le cœur du plus grand animal du monde : grâce à un capteur posé sur une baleine bleue, des chercheurs ont mesuré 4 à 8 battements par minute en plongée, avec un minimum de 2 battements par minute, soit un battement toutes les 30 secondes. À la surface, il remonte à 25 à 37 battements par minute (Goldbogen et al., PNAS, 2019).","k":"≈ 2 battements/min → un battement toutes les 30 s"},{"id":"053","t":"Le train qu’il faut une heure et demie pour longer","th":"Technologie et IA","d":35,"o":"Marcher le long d’un train hors norme : le 21 juin 2001, en Australie-Occidentale, BHP a fait rouler un train de minerai de fer de 682 wagons et 8 locomotives, conduit par une seule personne. La rame mesurait 7,353 km (Guinness World Records). À 5 km/h, il faudrait 1 h 28 min pour aller de la première locomotive au dernier wagon.","k":"7,353 km ÷ 5 km/h ≈ 1 h 28 min"},{"id":"054","t":"Le requin qui traverse les siècles","th":"Le vivant","d":46,"o":"Mesurer une vie de requin du Groenland : en datant au carbone 14 le cœur du cristallin de l’œil, des chercheurs ont estimé l’âge du plus grand des 28 requins étudiés (5,02 m) à 392 ans, avec une fourchette de 272 à 512 ans (Nielsen et al., Science, 2016). Ce n’est pas une date de naissance exacte, mais à cette échelle, une seule vie peut couvrir les travaux de Versailles sous Louis XIV, la Révolution et le premier pas sur la Lune.","k":"≈ 392 ans (fourchette 272 à 512 ans)"},{"id":"055","t":"Le désert qui nourrit la forêt","th":"Ciel et climat","d":39,"o":"Suivre la poussière du Sahara jusqu’en Amazonie : d’après les mesures du satellite CALIPSO, environ 27,7 millions de tonnes de poussière retombent chaque année sur le bassin amazonien (moyenne 2007–2013, Yu et al., 2015). C’est l’équivalent d’environ 3 800 camions de 20 tonnes par jour. Cette poussière apporte du phosphore, un nutriment rare dans les sols de la forêt.","k":"27,7 Mt/an ÷ 365 ÷ 20 t ≈ 3 800 camions par jour"},{"id":"059","t":"La grotte qui a coulé sans bouger","th":"Terre et océans","d":36,"o":"Comprendre pourquoi une grotte ornée se trouve sous la mer : l’entrée de la grotte Cosquer, près de Marseille, s’ouvre aujourd’hui à 37 m de profondeur, soit environ 12 étages de 3 m (ministère de la Culture). Quand les hommes y ont laissé leurs mains sur la roche, à l’époque glaciaire, la mer était environ 120 à 130 m plus bas qu’aujourd’hui. La grotte n’a pas bougé : c’est la mer qui est montée.","k":"37 m ÷ 3 m ≈ 12 étages sous la mer"},{"id":"060","t":"La sterne arctique et la Lune","th":"Le vivant","d":38,"o":"Additionner les voyages d’un oiseau : équipées de géolocalisateurs, des sternes arctiques ont parcouru en moyenne 70 900 km par an entre le Groenland et l’Antarctique (Egevang et al., PNAS, 2010). Comme elles peuvent vivre plus de 30 ans, leur trajet sur toute une vie pourrait dépasser 2,4 millions de km, soit environ trois allers-retours Terre–Lune (384 400 km à l’aller).","k":"≈ 2,4 millions de km ÷ 768 800 km ≈ 3 allers-retours vers la Lune"},{"id":"061","t":"La pieuvre qui a veillé 53 mois","th":"Le vivant","d":39,"o":"Sentir une durée hors norme : à près de 1 400 m de fond dans le canyon de Monterey, une pieuvre (Graneledone boreopacifica) a couvé ses œufs sans les quitter pendant 53 mois, soit 4 ans et 5 mois — la plus longue couvaison connue de tout le règne animal (Robison et al., PLOS ONE, 2014). Un enfant entré en petite section serait déjà en CE1 à l’éclosion.","k":"53 mois de couvaison = 4 ans et 5 mois, de la petite section au CE1"},{"id":"062","t":"Le saut du cercope","th":"Le vivant","d":30,"o":"Mesurer un saut à proportions égales : le cercope des prés (Philaenus spumarius), long d’environ 6 mm, peut bondir jusqu’à 70 cm de haut, soit environ 115 fois la longueur de son corps (Burrows, Nature, 2003). À la même échelle, Oscar (1,80 m) s’élèverait à 207 m, à 3 m du toit de la tour Montparnasse (210 m).","k":"70 cm ÷ 6 mm ≈ 115 longueurs de corps ; 1,80 m × 115 ≈ 207 m"},{"id":"063","t":"Le fil de l’araignée de Darwin","th":"Le vivant","d":39,"o":"Changer d’échelle un fil de soie : l’araignée de Darwin (Caerostris darwini), à Madagascar, tisse la soie la plus résistante connue, environ 1,65 GPa à la rupture (Agnarsson et al., PLOS ONE, 2010). Agrandi en un fil plein de 5 mm de diamètre, ce fil supporterait en théorie plus de 2,7 tonnes avant de rompre — soit environ deux petites voitures. Calcul théorique et volontairement prudent, pas un essai de levage.","k":"Un fil de soie de 5 mm de diamètre ≈ 2,7 tonnes à la rupture (calcul théorique)"},{"id":"064","t":"Le séquoia qui boit au 37e étage","th":"Le vivant","d":34,"o":"Comprendre une prouesse de plomberie naturelle : avec une paille, on ne peut pas aspirer l’eau à plus d’environ 10 m de haut (limite fixée par la pression atmosphérique). Pourtant, les séquoias de Californie (Sequoia sempervirens) dépassent 110 m, soit environ 37 étages de 3 m. Ils ne poussent pas l’eau : l’évaporation dans les aiguilles la tire vers le haut, en colonnes continues dans le bois (Koch et al., Nature, 2004).","k":"Paille : ≈ 10 m maximum ; séquoia : plus de 110 m ≈ 37 étages"}];
+const M={"001":{"p":"/_blob/fe4ef7f28a0199934b5337235f6c2bbf","v":"/_blob/775882826f812a3710af8e321ae8eea1"},"002":{"p":"/_blob/9dc808ff8c462981a3a8329c3e8a842f","v":"/_blob/fc08b27614d780e048d7802321cb7271"},"003":{"p":"/_blob/e2a94af7e0f6afe4cd2e39338785d7fa","v":"/_blob/efe6b7003ab4b1b7fe7a44029a6661b3"},"005":{"p":"/_blob/690e2fd63f5aa57da025e521037d02eb","v":"/_blob/4517c059c1cc8c7f02876e4917e1c5d2"},"006":{"p":"/_blob/0cf69cadc031da3be6f04e9da07aa620","v":"/_blob/5dd914e5d87ce4d557b68adff26f29b8"},"007":{"p":"/_blob/1616e0208faf048627ba272a8feb3be8","v":"/_blob/7aca2dab12303fc5b797c24dec6a0fee"},"008":{"p":"/_blob/5c61a06b1f48100937708a2e5d3ea368","v":"/_blob/4955c7a43d1c2854064b712c8ac22419"},"009":{"p":"/_blob/bfdbad3a21d135f38460090431721778","v":"/_blob/6ad50f25c540d381359037ef53e07400"},"010":{"p":"/_blob/8a6e2b12a248ed1d76b931d7a9be1c66","v":"/_blob/460a393fc98cdcfccc1552e492890735"},"016":{"p":"/_blob/2b5575b63c43ad9097c5ed10edaac54f","v":"/_blob/07eb8c09503576ee80ab573bee2b1aab"},"021":{"p":"/_blob/f796041e4b0fad4f38be99d2f6d56ca2","v":"/_blob/f37fe1ee64fa701bc6949d3b7acac807"},"024":{"p":"/_blob/b7e50e884e73f08ac211711e8eb69777","v":"/_blob/20265d15c0c8d68ea0aef7985dda37ce"},"033":{"p":"/_blob/0512734ad66d6d92cb1c3329856ddc2e","v":"/_blob/8af9c61ea46ebc73f2323044930b8f40"},"034":{"p":"/_blob/82e50758095a53de145a3ca04239cf62","v":"/_blob/543ab4d1a0b87f743870dfb631da575c"},"037":{"p":"/_blob/80e6d1ebbaf578bb20d945d941b9261d","v":"/_blob/a60dff15198b2aa82d8f63d675bb47b1"},"041":{"p":"/_blob/da1b430729adbeb2932afdc59e6f41e5","v":"/_blob/1ac51a3fc0086b9eef007dfd3c259eaf"},"043":{"p":"/_blob/e12af7e391f50252749ef221e54d7492","v":"/_blob/d885e3e587ef52964bbf4f721bbe17cd"},"045":{"p":"/_blob/0ce6e070a5528459ca8d34a6bc510e33","v":"/_blob/47c3e9306cf671f2327effb2f33a7a5d"},"046":{"p":"/_blob/b228cd7f0ad14ed5fe58bdf953967f04","v":"/_blob/8b719d84c9bcb172af01cfcdad5ba34b"},"048":{"p":"/_blob/0db808bb2eff6ff2bd88dac88847f8bc","v":"/_blob/5fc5cd98c386b2f62d2f5dcf1bf4d970"},"049":{"p":"/_blob/f67e783471fb2763295bbfa0f0fa5e80","v":"/_blob/431e72f716cd75973ec3621d67ea56e6"},"051":{"p":"/_blob/461e3082ef878fa784ca3243db622ed9","v":"/_blob/f7f9740ee7e5984f75a22c21e1073ee1"},"053":{"p":"/_blob/3d55dba65380cc54a2d22908395fc298","v":"/_blob/4a49a0766b41179b73d2778f22a5aece"},"054":{"p":"/_blob/40c2a199e8686bbb2ded64da1a17a060","v":"/_blob/ad07c2eae22b4b2b808181250854a394"},"055":{"p":"/_blob/b3335f2978908981370a4478066c4995","v":"/_blob/0a00aaff32d2d0f249cd983980de0d36"},"059":{"p":"/_blob/93e4f0cab1a75229b345df76fa68eb31","v":"/_blob/9a98a4c1e2ed19fc54bf88e41001ffd0"},"060":{"p":"/_blob/457269965131c8c5142790391767ae0b","v":"/_blob/06fae8194a77dd9e3ebb68ad296a76dc"},"061":{"p":"/_blob/d76ed76d038341740f22bab91ad70347","v":"/_blob/1902847ccdae263c67473cd97b5ba498"},"062":{"p":"/_blob/41b7e8c19923934d485e7db2f93ea692","v":"/_blob/83ae286976a9605179e37eb18cc5f1ce"},"063":{"p":"/_blob/589235475e495e6fae8a587287cd6a00","v":"/_blob/f3b242c7b074965f92d38e328bd0cd40"},"064":{"p":"/_blob/45ae61dcb9e536cbbfb58e414671879a","v":"/_blob/a2f33d8014dcec53c7cca1e4f0f45fb3"}};
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId=Object.fromEntries(EP.map(e=>[e.id,e]));
+const NEW=EP.slice(-6).map(e=>e.id);
+const card=e=>`<button class="card" data-id="${e.id}" aria-label="${esc(e.t)}"><div class="pv"><img loading="lazy" src="${M[e.id].p}" alt=""><span class="n">${e.id}</span>${NEW.includes(e.id)?'<span class="nw">Nouveau</span>':''}<span class="du">${e.d} s</span></div><h3>${esc(e.t)}</h3><div class="th">${esc(e.th)}</div></button>`;
+const arr=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="${d?'m9 5 7 7-7 7':'m15 5-7 7 7 7'}"/></svg>`;
+const row=(id,title,sub,list)=>`<section class="row" ${id?`id="${id}"`:''}><div class="rh"><h2>${esc(title)}</h2><span>${esc(sub)}</span><div class="ar"><button data-s="-1" aria-label="Précédent">${arr(0)}</button><button data-s="1" aria-label="Suivant">${arr(1)}</button></div></div><div class="trk">${list.map(card).join('')}</div></section>`;
+const themes=[...new Set(EP.map(e=>e.th))].sort((a,b)=>EP.filter(e=>e.th===b).length-EP.filter(e=>e.th===a).length);
+let cur='Tous';
+function renderRows(){
+ const chips=`<div class="chips" id="themes">${['Tous',...themes].map(t=>`<button class="${t===cur?'on':''}" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
+ if(cur!=='Tous'){const l=EP.filter(e=>e.th===cur);$('#rows').innerHTML=chips+row('',cur,l.length+' épisodes',l);return;}
+ const rec=[...EP].reverse();
+ $('#rows').innerHTML=row('nouveautes','Nouveautés','Les derniers épisodes',rec.slice(0,10))+chips+
+  row('','Moins de 40 secondes','Pour une pause café',EP.filter(e=>e.d<40))+
+  themes.map(t=>{const l=EP.filter(e=>e.th===t);return l.length>1?row('',t,l.length+' épisodes',l):''}).join('')+
+  row('','Encore plus d’échelles','Les autres thèmes',EP.filter(e=>EP.filter(x=>x.th===e.th).length<2))+
+  row('','Depuis le début','Tous les épisodes, du 001 au '+EP.at(-1).id,EP);
+}
+renderRows();
+const F=EP.at(-1);
+$('#hv').src=M[F.id].v;$('#hn').textContent='Épisode '+F.id;$('#ht').textContent=F.t;
+$('#hm').innerHTML=`<span>${esc(F.th)}</span><span>${F.d} secondes</span><span>Tous publics</span>`;
+$('#ho').textContent=F.o;$('#hk').textContent=F.k;
+$('#hp').onclick=()=>open(F.id,true);$('#hi').onclick=()=>open(F.id,false);
+$('#st').innerHTML=`<div><b>${EP.length}</b><span>épisodes</span></div><div><b>${themes.length}</b><span>thèmes</span></div><div><b>${Math.round(EP.reduce((a,e)=>a+e.d,0)/60)} min</b><span>de savoir</span></div>`;
+$('#mo').innerHTML=['064','061','054','060','055','062'].map(i=>`<img src="${M[i].p}" alt="">`).join('');
+let fmt='v';
+function open(id,play){
+ const e=byId[id];if(!e)return;
+ $('#hv').pause();
+ $('#dn').innerHTML='<b>ODG-'+e.id+'</b>';$('#dt').textContent=e.t;
+ $('#dm').innerHTML=`<span>${esc(e.th)}</span><span>${e.d} secondes</span>`;
+ $('#do').textContent=e.o;$('#dk').textContent=e.k;
+ const v=$('#dvv');v.dataset.id=id;setFmt(fmt,false);
+ const l=EP.filter(x=>x.th===e.th&&x.id!==id);
+ $('#dmh').textContent=l.length?'Dans le même thème':'À voir aussi';
+ $('#dmt').innerHTML=(l.length?l:[...EP].reverse().filter(x=>x.id!==id).slice(0,8)).map(card).join('');
+ if(!$('#dl').open)$('#dl').showModal();
+ $('#dl').scrollTop=0;
+ try{history.replaceState(null,'','#episode-'+id)}catch(_){}
+ if(play)v.play().catch(()=>{});
+}
+function setFmt(f,keep){
+ fmt=f;const v=$('#dvv'),id=v.dataset.id,t=keep?v.currentTime:0,p=keep&&!v.paused;
+ v.src=f==='v'?M[id].v:(M[id].m||M[id].v);v.style.aspectRatio=f==='v'?'16/9':'9/16';v.style.maxHeight=f==='v'?'':'70vh';v.style.margin='0 auto';
+ $('#f169').classList.toggle('on',f==='v');$('#f916').classList.toggle('on',f!=='v');
+ if(keep){v.currentTime=t;if(p)v.play().catch(()=>{})}
+}
+$('#f169').onclick=()=>setFmt('v',true);$('#f916').onclick=()=>setFmt('m',true);
+$('#f916').hidden=!Object.values(M).some(m=>m.m);
+function close(){const v=$('#dvv');v.pause();$('#dl').close();}
+$('#dx').onclick=close;
+$('#dl').addEventListener('close',()=>{$('#dvv').pause();$('#hv').play().catch(()=>{});try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}});
+$('#dl').addEventListener('click',ev=>{if(ev.target===$('#dl'))close()});
+document.addEventListener('click',ev=>{
+ const c=ev.target.closest('.card');if(c){open(c.dataset.id,true);return}
+ const s=ev.target.closest('[data-s]');if(s){const t=s.closest('.row').querySelector('.trk');t.scrollBy({left:t.clientWidth*.85*+s.dataset.s,behavior:'smooth'});return}
+ const ch=ev.target.closest('[data-t]');if(ch){cur=ch.dataset.t;renderRows();document.getElementById('themes').scrollIntoView({block:'start'})}
+});
+document.addEventListener('keydown',ev=>{const t=ev.target.closest&&ev.target.closest('.trk');if(t&&(ev.key==='ArrowRight'||ev.key==='ArrowLeft')){ev.preventDefault();const cs=[...t.children],i=cs.indexOf(ev.target.closest('.card'));const n=cs[i+(ev.key==='ArrowRight'?1:-1)];if(n){n.focus();n.scrollIntoView({inline:'nearest',block:'nearest'})}}});
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+$('#q').addEventListener('input',ev=>{const q=norm(ev.target.value.trim());if(!q){$('#res').innerHTML='';return}
+ const l=EP.filter(e=>norm(e.t+' '+e.th+' '+e.o+' '+e.id).includes(q));
+ $('#res').innerHTML=l.length?row('','Résultats',l.length+' épisode'+(l.length>1?'s':''),l):`<section class="row"><div class="rh"><h2>Résultats</h2></div><p class="empty">Aucun épisode ne correspond à « ${esc(ev.target.value)} ».</p></section>`;
+ $('#res').scrollIntoView({block:'start'});});
+addEventListener('scroll',()=>$('#hd').classList.toggle('solid',scrollY>40),{passive:true});
+const fromHash=()=>{const m=location.hash.match(/^#episode-(\d{3})$/);if(m)open(m[1],false)};
+addEventListener('hashchange',fromHash);fromHash();
+}
+</script>
