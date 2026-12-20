@@ -1,6 +1,6 @@
 <title>Ordres de grandeur</title>
-<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne Ordres de grandeur (ODG), avec Oscar l'explorateur du réel. Fond spatial bleu nuit et or avec le logo rond d'Oscar et le principe de la chaîne en trois temps, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne Ordres de grandeur (ODG), avec Oscar l'explorateur du réel. Fond spatial bleu nuit et or avec le logo rond d’Oscar, le principe du changement d’échelle en trois temps et un pied de page aux couleurs du site de Michel Ruiz, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=Geist:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#06080e;--p:#10141f;--p2:#171c2b;--ink:#f3f5fb;--mu:#a3abbf;--ac:#f2b33d;--ac2:#ffd27a;--gold:#ffd27a;--bl:#4f7dff;--g:max(4vw,16px,env(safe-area-inset-left,0px));--gr:max(4vw,16px,env(safe-area-inset-right,0px))}
 *{box-sizing:border-box;min-width:0}
@@ -27,6 +27,7 @@ nav{display:flex;gap:20px;font-size:15px;color:var(--mu)}nav a{text-decoration:n
 .intro .eb i{width:28px;height:2px;background:var(--ac)}
 .intro h1{font-size:clamp(38px,6.2vw,80px);line-height:1.02;letter-spacing:-1.5px;margin:14px 0 18px}
 .intro h1 em{font-style:normal;background:linear-gradient(180deg,#ffe4a3,#f2b33d 60%,#c98a1c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro .lead2{color:var(--ac2);font-weight:500;margin:12px 0 0;font-size:16px}
 .intro .lead{font-size:clamp(17px,1.5vw,20px);color:#dfe5f5;max-width:56ch;margin:0}
 .lg{position:relative;justify-self:center;width:min(100%,460px)}
 .lg img{width:100%;display:block;filter:drop-shadow(0 0 40px #f2b33d55) drop-shadow(0 20px 40px #000a)}
@@ -83,11 +84,19 @@ main{position:relative;z-index:2;margin-top:-30px}
 .mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;transform:rotate(-4deg)}
 .mosaic img{border-radius:10px;aspect-ratio:9/16;object-fit:cover;width:100%;box-shadow:0 10px 30px #0008}
 .mosaic img:nth-child(3n+2){transform:translateY(28px)}
-footer{border-top:1px solid #ffffff14;padding:36px var(--gr) calc(36px + env(safe-area-inset-bottom,0px)) var(--g);display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;color:var(--mu);font-size:14px}
-footer .logo{font-size:20px;color:var(--ink)}
-.mrc{margin-left:auto;display:flex;align-items:center;gap:12px;text-decoration:none;background:#ffffff0d;border:1px solid #ffffff1f;border-radius:12px;padding:12px 18px;color:var(--ink)}
-.mrc:hover{background:#ffffff1a}.mrc small{display:block;color:var(--mu);font-size:12.5px}
-.note{width:100%;font-size:13px;opacity:.75}
+footer{position:relative;overflow:hidden;background:#0b0c0f;color:#f3f1ec;font:16px/1.6 Geist,Inter,sans-serif;border-top:1px solid #ffffff12;padding:64px var(--gr) calc(28px + env(safe-area-inset-bottom,0px)) var(--g)}
+footer::before{content:"";position:absolute;width:680px;height:680px;right:4%;top:-40px;border-radius:50%;opacity:.55;pointer-events:none;background:radial-gradient(circle,#7a9cff 0 1.2px,#0000 1.8px) 0 0/22px 22px,radial-gradient(circle,#f3f1ec 0 1px,#0000 1.5px) 11px 11px/22px 22px;-webkit-mask:radial-gradient(circle,#000 0 45%,#0008 62%,#0000 70%);mask:radial-gradient(circle,#000 0 45%,#0008 62%,#0000 70%)}
+.fg{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px;max-width:1220px;margin:0 auto}
+.mr{font:600 28px/1 Geist,Inter,sans-serif;letter-spacing:-.5px;text-decoration:none;color:#f3f1ec}.mr i{font:italic 400 30px "Instrument Serif",Georgia,serif;color:#7a9cff;letter-spacing:0}
+.fg p{color:#a6a39b;max-width:36ch;margin:18px 0 0}
+.soc{display:flex;gap:6px;margin-top:18px}.soc a{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:#a6a39b}.soc a:hover{color:#f3f1ec;background:#ffffff10}.soc svg{width:19px}
+.fg h4{font:600 16px Geist,Inter,sans-serif;margin:0 0 14px}
+.fg ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.fg ul a{color:#a6a39b;text-decoration:none}.fg ul a:hover{color:#f3f1ec}
+.inv{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:999px;background:#f3f1ec;color:#0b0c0f;font:500 15px Geist,Inter,sans-serif;text-decoration:none}.inv:hover{background:#fff}
+.fa p{margin-top:14px;font-size:14.5px}
+.fb{position:relative;max-width:1220px;margin:48px auto 0;padding-top:22px;border-top:1px solid #ffffff14;display:flex;flex-wrap:wrap;gap:10px 24px;font-size:14px;color:#a6a39b}
+.fb nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 20px;color:#a6a39b}.fb a{color:#a6a39b;text-decoration:none}.fb a:hover{color:#f3f1ec}
+.note{position:relative;max-width:1220px;margin:14px auto 0;font-size:13px;color:#77746d}
 dialog{border:0;padding:0;background:var(--p);color:var(--ink);width:min(980px,94vw);max-height:92vh;border-radius:16px;overflow:auto;box-shadow:0 30px 80px #000c}
 dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 .dv{position:relative;background:#000}
@@ -101,8 +110,8 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 .more h3{font-size:17px;margin:26px 0 10px}
 .more .trk{padding-inline:0}
 .empty{padding:0 var(--g);color:var(--mu)}
-@media(max-width:860px){.iw{grid-template-columns:minmax(0,1fr)}.lg{order:-1;width:min(62vw,260px)}.steps{grid-template-columns:minmax(0,1fr)}.intro{padding-top:calc(env(safe-area-inset-top,0px) + 84px)}nav{display:none}.oscar{grid-template-columns:minmax(0,1fr)}.mosaic{display:none}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#06080ec0 50%,#06080e40 100%)}}
-@media(max-width:520px){.hero p{-webkit-line-clamp:2}.rh span{display:none}.hero{min-height:78vh}.logo small{display:none}.srch{width:44px;padding:0 13px}.srch input{width:0}.srch:focus-within{width:60vw}.srch:focus-within input{width:100%}.stats b{font-size:24px}header{gap:12px}.mrc{margin-left:0}}
+@media(max-width:860px){.iw{grid-template-columns:minmax(0,1fr)}.lg{display:none}.fg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fg>div:first-child{grid-column:1/-1}.fb nav{margin-left:0}footer::before{width:420px;height:420px;right:-30%;opacity:.3}.intro{padding-top:calc(env(safe-area-inset-top,0px) + 78px);padding-bottom:22px}.intro .eb{display:none}.intro h1{font-size:clamp(32px,8.6vw,44px);margin:0 0 12px}.intro .lead{font-size:16px}.intro .lead2{font-size:14.5px;margin-top:8px}.intro .cta{margin-top:18px}.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px calc(-1*var(--gr)) 0 calc(-1*var(--g));padding:0 var(--gr) 4px var(--g);scrollbar-width:none}.steps button{flex:none;width:76%;scroll-snap-align:start;padding:12px 14px}.steps b{font-size:18px}.kpi{display:none}.hero{min-height:0}.hin{padding-top:28px;padding-bottom:56px}.hero p,.hero .key{display:none}.hero h1{font-size:28px}main{margin-top:-24px}nav{display:none}.oscar{grid-template-columns:minmax(0,1fr)}.mosaic{display:none}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#06080ec0 50%,#06080e40 100%)}}
+@media(max-width:520px){.rh span{display:none}.hero{min-height:0}.intro .cta .b2{display:none}.fg{grid-template-columns:minmax(0,1fr)}.logo small{display:none}.srch{width:44px;padding:0 13px}.srch input{width:0}.srch:focus-within{width:60vw}.srch:focus-within input{width:100%}.stats b{font-size:24px}header{gap:12px}.mrc{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -116,8 +125,9 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
  <div class="iw">
   <div>
    <div class="eb"><i></i>Ordres de grandeur, la chaîne d’Oscar l’explorateur du réel</div>
-   <h1>Les chiffres vertigineux, <em>enfin à notre échelle.</em></h1>
-   <p class="lead">Un milliard, une année-lumière, 53 mois à couver ses œufs : nos cerveaux ne savent pas se représenter les très grands nombres. Dans chaque épisode, Oscar en prend un et le ramène à quelque chose que l’on connaît. De 30 secondes à une minute, chaque chiffre vérifié et sourcé.</p>
+   <h1>Changer d’échelle <em>pour enfin comprendre.</em></h1>
+   <p class="lead">Un milliard, une année-lumière, 53 mois : notre esprit a du mal à se représenter certaines valeurs et certains concepts. En changeant d’échelle, on les ramène à ce que l’on connaît, et tout devient plus simple : le Soleil prend la taille d’une orange, un saut d’insecte devient une tour de 200 mètres.</p>
+   <p class="lead2">Avec Oscar, l’explorateur du réel. De 30 secondes à une minute, chaque chiffre vérifié et sourcé.</p>
    <div class="cta"><button class="b1" id="ip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>Regarder le dernier épisode</button><a class="b2" href="#themes">Explorer les thèmes</a></div>
   </div>
   <div class="lg"><img src="/_blob/92e92294c7edffce426e66d0f92b56bc" alt="Logo Ordres de grandeur : Oscar l’explorateur, la tête dans les étoiles"></div>
@@ -157,9 +167,36 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 </main>
 
 <footer>
- <a class="logo" href="#"><img src="/_blob/0fe067ee1110d5c5b5e675e572f748f4" alt="" style="width:34px;height:34px">Ordres de grandeur</a>
- <div>oscar-odg.fr<br>Une série originale de Michel Ruiz</div>
- <a class="mrc" href="https://michelruiz.fr/mr-consulting">MR Consulting<small>Producteur de la série · conseil et conférences</small></a>
+ <div class="fg">
+  <div>
+   <a class="mr" href="https://michelruiz.fr/">Michel<i>Ruiz</i></a>
+   <p>Une parole rare sur la technologie. Basé en Bretagne, intervenant dans toute la France. Créateur de la série Ordres de grandeur.</p>
+   <div class="soc">
+    <a href="https://www.linkedin.com/in/michel-ruiz-marketing/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3zm6 0h2.9v1.7h.1c.4-.8 1.4-1.9 3.2-1.9 3.4 0 4 2.2 4 5.1V21h-3v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21H9z"/></svg></a>
+    <a href="https://x.com/michelruiz5" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+    <a href="mailto:contact@michelruiz.fr" aria-label="E-mail : contact@michelruiz.fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a>
+   </div>
+  </div>
+  <div>
+   <h4>Navigation</h4>
+   <ul>
+    <li><a href="https://michelruiz.fr/mr-consulting">MR Consulting</a></li>
+    <li><a href="https://michelruiz.fr/conferencier">Conférencier IA</a></li>
+    <li><a href="https://michelruiz.fr/formation-intelligence-artificielle">Formation IA</a></li>
+    <li><a href="https://michelruiz.fr/biography">Biographie</a></li>
+    <li><a href="https://michelruiz.fr/blog">Blog</a></li>
+   </ul>
+  </div>
+  <div class="fa">
+   <h4>Action</h4>
+   <a class="inv" href="https://michelruiz.fr/#contact">Inviter Michel Ruiz</a>
+   <p>Une conférence ou un atelier autour des ordres de grandeur ? Oscar peut venir avec moi.</p>
+  </div>
+ </div>
+ <div class="fb">
+  <span>© 2026 Michel Ruiz · Ordres de grandeur · oscar-odg.fr</span>
+  <nav><a href="https://michelruiz.fr/legal">Mentions légales</a><a href="https://michelruiz.fr/legal">Politique de confidentialité</a><a href="https://michelruiz.fr/mr-consulting">MR Consulting</a></nav>
+ </div>
  <div class="note">Maquette de travail : contenus réels, adresse oscar-odg.fr non encore active.</div>
 </footer>
 
