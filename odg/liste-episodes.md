@@ -5,7 +5,7 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Catalogue : https://michelruiz.fr/mr-consulting/odg
 - Lien direct d'un épisode : https://michelruiz.fr/mr-consulting/odg#film-XXX
 - Formats : 9:16 (Reels, Stories, Shorts) et 16:9 (vidéo classique)
-- 29 épisodes. Liste mise à jour à chaque nouvel épisode.
+- 31 épisodes. Liste mise à jour à chaque nouvel épisode.
 
 ## 001 — Un million, un milliard
 
@@ -296,3 +296,23 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-062-16x9.mp4
 - Affiche : https://mrconsulting.netlify.app/odg-media/poster-062.jpg
 - Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-062
+
+## 063 — Le fil de l’araignée de Darwin
+
+- Thème : Le vivant · Durée : 39 s
+- Chiffre clé : Un fil de soie de 5 mm de diamètre ≈ 2,7 tonnes à la rupture (calcul théorique)
+- Résumé : Changer d’échelle un fil de soie : l’araignée de Darwin (Caerostris darwini), à Madagascar, tisse la soie la plus résistante connue, environ 1,65 GPa à la rupture (Agnarsson et al., PLOS ONE, 2010). Agrandi en un fil plein de 5 mm de diamètre, ce fil supporterait en théorie plus de 2,7 tonnes avant de rompre — soit environ deux petites voitures. Calcul théorique et volontairement prudent, pas un essai de levage.
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-063-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-063-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-063.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-063
+
+## 064 — Le séquoia qui boit au 37e étage
+
+- Thème : Le vivant · Durée : 34 s
+- Chiffre clé : Paille : ≈ 10 m maximum ; séquoia : plus de 110 m ≈ 37 étages
+- Résumé : Comprendre une prouesse de plomberie naturelle : avec une paille, on ne peut pas aspirer l’eau à plus d’environ 10 m de haut (limite fixée par la pression atmosphérique). Pourtant, les séquoias de Californie (Sequoia sempervirens) dépassent 110 m, soit environ 37 étages de 3 m. Ils ne poussent pas l’eau : l’évaporation dans les aiguilles la tire vers le haut, en colonnes continues dans le bois (Koch et al., Nature, 2004).
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-064-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-064-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-064.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-064
