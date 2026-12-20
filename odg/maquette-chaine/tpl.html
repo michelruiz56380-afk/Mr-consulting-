@@ -1,5 +1,5 @@
 <title>Ordres de grandeur</title>
-<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne Ordres de grandeur (ODG), avec Oscar l'explorateur du réel. Fond spatial bleu nuit et or avec le logo rond d’Oscar, le principe du changement d’échelle en trois temps et un pied de page qui renvoie vers MR Consulting, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Maquette d'une plateforme de vidéos du savoir : la chaîne Ordres de grandeur (ODG), avec Oscar l'explorateur du réel. Fond spatial bleu nuit et or avec le logo rond d’Oscar, le principe du changement d’échelle en trois temps et un pied de page qui renvoie vers MR Consulting ; sur mobile le lecteur s'ouvre en 9:16 avec un bouton pour passer en 16:9, épisode à la une avec vidéo, rangées d'affiches par thème qui défilent sur le côté, recherche et lecteur vidéo. Ressemble à une plateforme de streaming."><meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=Geist:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#06080e;--p:#10141f;--p2:#171c2b;--ink:#f3f5fb;--mu:#a3abbf;--ac:#f2b33d;--ac2:#ffd27a;--gold:#ffd27a;--bl:#4f7dff;--g:max(4vw,16px,env(safe-area-inset-left,0px));--gr:max(4vw,16px,env(safe-area-inset-right,0px))}
@@ -107,7 +107,7 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 .db{padding:22px clamp(18px,3vw,32px) 28px}
 .db h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:8px 0}
 .db p{color:#dbe0ee;margin:12px 0 0}
-.fmt{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.fmt{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .fmt button{height:40px;padding:0 14px;border-radius:8px;border:1px solid #ffffff26;background:#ffffff0a;font-size:14px}.fmt button.on{background:var(--ac);border-color:var(--ac);color:#1a1205}
 .more h3{font-size:17px;margin:26px 0 10px}
 .more .trk{padding-inline:0}
@@ -183,9 +183,9 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
   <span class="tag" id="dn"></span>
   <h2 id="dt"></h2>
   <div class="meta" id="dm"></div>
+  <div class="fmt"><button id="f916">Format mobile 9:16</button><button id="f169">Format écran 16:9</button></div>
   <p id="do"></p>
   <div class="key" id="dk"></div>
-  <div class="fmt"><button id="f169" class="on">Format écran 16:9</button><button id="f916">Format mobile 9:16</button></div>
   <div class="more"><h3 id="dmh"></h3><div class="trk" id="dmt"></div></div>
  </div>
 </dialog>
@@ -221,7 +221,7 @@ $('#hp').onclick=()=>open(F.id,true);$('#ip').onclick=()=>open(F.id,true);
 $('#kpi').innerHTML=`<span><b>${EP.length}</b> épisodes</span><span><b>${[...new Set(EP.map(e=>e.th))].length}</b> thèmes</span><span><b>30 s à 1 min</b> par épisode</span><span><b>Gratuit</b>, pour tous les âges</span>`;$('#hi').onclick=()=>open(F.id,false);
 $('#st').innerHTML=`<div><b>${EP.length}</b><span>épisodes</span></div><div><b>${themes.length}</b><span>thèmes</span></div><div><b>${Math.round(EP.reduce((a,e)=>a+e.d,0)/60)} min</b><span>de savoir</span></div>`;
 $('#mo').innerHTML=['064','061','054','060','055','062'].map(i=>`<img src="${M[i].p}" alt="">`).join('');
-let fmt='v';
+const MOB=matchMedia('(max-width:860px)');let fmt=MOB.matches?'m':'v';
 function open(id,play){
  const e=byId[id];if(!e)return;
  $('#hv').pause();
@@ -239,7 +239,7 @@ function open(id,play){
 }
 function setFmt(f,keep){
  fmt=f;const v=$('#dvv'),id=v.dataset.id,t=keep?v.currentTime:0,p=keep&&!v.paused;
- v.src=f==='v'?M[id].v:(M[id].m||M[id].v);v.style.aspectRatio=f==='v'?'16/9':'9/16';v.style.maxHeight=f==='v'?'':'70vh';v.style.margin='0 auto';
+ v.src=f==='v'?M[id].v:(M[id].m||M[id].v);v.style.aspectRatio=f==='v'?'16/9':'9/16';v.style.maxHeight=f==='v'?'':(MOB.matches?'78vh':'70vh');v.style.margin='0 auto';
  $('#f169').classList.toggle('on',f==='v');$('#f916').classList.toggle('on',f!=='v');
  if(keep){v.currentTime=t;if(p)v.play().catch(()=>{})}
 }
