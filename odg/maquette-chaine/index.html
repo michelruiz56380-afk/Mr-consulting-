@@ -78,7 +78,7 @@ main{position:relative;z-index:2;margin-top:-30px}
 .oscar{margin:30px 0 0;padding:clamp(36px,6vw,80px) var(--gr) clamp(36px,6vw,80px) var(--g);background:radial-gradient(ellipse at 80% 20%,#1d2f6e 0%,#0b1124 55%,var(--bg) 100%);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
 .oscar h2{font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 14px}
 .oscar p{color:#d3d9ea;max-width:58ch;margin:0 0 12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
 .stats div{background:#ffffff0d;border-radius:12px;padding:14px}
 .stats b{display:block;font:800 30px Sora,sans-serif}.stats span{color:var(--mu);font-size:13.5px}
 .mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;transform:rotate(-4deg)}
@@ -113,7 +113,7 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
 .more .trk{padding-inline:0}
 .empty{padding:0 var(--g);color:var(--mu)}
 @media(max-width:860px){.iw{grid-template-columns:minmax(0,1fr)}.lg{display:none}.fb nav{margin-left:0}footer::before{width:420px;height:420px;right:-30%;opacity:.3}.intro{padding-top:calc(env(safe-area-inset-top,0px) + 78px);padding-bottom:22px}.intro .eb{display:none}.intro h1{font-size:clamp(32px,8.6vw,44px);margin:0 0 12px}.intro .lead{font-size:16px}.intro .lead2{font-size:14.5px;margin-top:8px}.intro .cta{margin-top:18px}.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px calc(-1*var(--gr)) 0 calc(-1*var(--g));padding:0 var(--gr) 4px var(--g);scrollbar-width:none}.steps button{flex:none;width:76%;scroll-snap-align:start;padding:12px 14px}.steps b{font-size:18px}.kpi{display:none}.hero{min-height:0}.hin{padding-top:28px;padding-bottom:56px}.hero p,.hero .key{display:none}.hero h1{font-size:28px}main{margin-top:-24px}nav{display:none}.oscar{grid-template-columns:minmax(0,1fr)}.mosaic{display:none}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#06080ec0 50%,#06080e40 100%)}}
-@media(max-width:520px){.rh span{display:none}.hero{min-height:0}.intro .cta .b2{display:none}.logo small{display:none}.srch{width:44px;padding:0 13px}.srch input{width:0}.srch:focus-within{width:60vw}.srch:focus-within input{width:100%}.stats b{font-size:24px}header{gap:12px}.mrc{margin-left:0}}
+@media(max-width:520px){.rh span{display:none}.hero{min-height:0}.intro .cta .b2{display:none}.logo small{display:none}.srch{width:44px;padding:0 13px}.srch input{width:0}.srch:focus-within{width:60vw}.srch:focus-within input{width:100%}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats b{font-size:24px}header{gap:12px}.mrc{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -161,7 +161,7 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(4px)}
   <div>
    <h2>Qui est Oscar ?</h2>
    <p>Oscar est un explorateur du réel : sac au dos, loupe à la main, il part à la rencontre des chiffres qui nous dépassent, au fond des océans, au sommet des séquoias ou au bout de la galaxie. Il les ramène à des choses que l’on connaît : une orange, une tour, une cour d’école.</p>
-   <p>Des épisodes de 30 secondes à une minute, chaque chiffre vérifié et sourcé. Gratuits, pour tous les âges.</p>
+   <p>Chaque épisode dure moins d’une minute et explique un point clé. Chaque chiffre est vérifié, avec une source simple à retrouver : NASA, Nature, NIST… Pour les jeunes comme pour les adultes, et gratuit.</p>
    <div class="stats" id="st"></div>
   </div>
   <div class="mosaic" id="mo" aria-hidden="true"></div>
@@ -219,8 +219,8 @@ $('#hv').src=M[F.id].v;$('#hn').textContent='Épisode '+F.id;$('#ht').textConten
 $('#hm').innerHTML=`<span>${esc(F.th)}</span><span>${F.d} secondes</span><span>Tous publics</span>`;
 $('#ho').textContent=F.o;$('#hk').textContent=F.k;
 $('#hp').onclick=()=>open(F.id,true);$('#ip').onclick=()=>open(F.id,true);
-$('#kpi').innerHTML=`<span><b>${EP.length}</b> épisodes</span><span><b>${[...new Set(EP.map(e=>e.th))].length}</b> thèmes</span><span><b>30 s à 1 min</b> par épisode</span><span><b>Gratuit</b>, pour tous les âges</span>`;$('#hi').onclick=()=>open(F.id,false);
-$('#st').innerHTML=`<div><b>${EP.length}</b><span>épisodes</span></div><div><b>${themes.length}</b><span>thèmes</span></div><div><b>${Math.round(EP.reduce((a,e)=>a+e.d,0)/60)} min</b><span>de savoir</span></div>`;
+$('#kpi').innerHTML=`<span><b>3</b> nouveaux épisodes par semaine</span><span><b>10+</b> thèmes</span><span><b>&lt; 1 min</b> par épisode</span><span><b>100 %</b> des chiffres sourcés</span>`;$('#hi').onclick=()=>open(F.id,false);
+$('#st').innerHTML=`<div><b>3</b><span>nouveaux épisodes par semaine</span></div><div><b>10+</b><span>thèmes différents</span></div><div><b>&lt; 1 min</b><span>par épisode, un point clé</span></div><div><b>100 %</b><span>des chiffres sourcés</span></div>`;
 $('#mo').innerHTML=['064','061','054','060','055','062'].map(i=>`<img src="${M[i].p}" alt="">`).join('');
 const MOB=matchMedia('(max-width:860px)');let fmt=MOB.matches?'m':'v';
 function open(id,play){
