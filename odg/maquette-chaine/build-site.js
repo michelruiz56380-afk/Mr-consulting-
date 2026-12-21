@@ -23,7 +23,7 @@ for(const f of F){M[f.id]={p:`/media/poster-${f.id}.jpg`,v:`/media/ODG-${f.id}-1
  const og=`${SCR}/og/og-${f.id}.jpg`;fs.mkdirSync(SCR+'/og',{recursive:true});
  if(!fs.existsSync(og))execFileSync('ffmpeg',['-v','error','-y','-ss',String(Math.round(f.duree*0.4)),'-i',path.join(MED,`ODG-${f.id}-16x9.mp4`),'-frames:v','1','-vf','scale=1200:-2,crop=1200:630','-q:v','4',og]);
  fs.copyFileSync(og,OUT+M[f.id].og);}
-for(const x of ['logo-odg.webp','logo-odg-96.png','logo-odg-180.png','og-accueil.jpg'])fs.copyFileSync(SCR+'/seo/'+x,OUT+'/media/'+x);
+for(const x of ['logo-odg.webp','logo-odg-96.png','logo-odg-180.png','og-accueil.jpg','manifeste-couverture.jpg'])fs.copyFileSync(SCR+'/seo/'+x,OUT+'/media/'+x);
 
 const desc="Des vidéos de moins d’une minute pour comprendre les chiffres qui nous dépassent en changeant d’échelle, avec Oscar l’explorateur du réel. Chiffres sourcés.";
 const titleHome="Ordres de grandeur : comprendre les chiffres en changeant d’échelle";
