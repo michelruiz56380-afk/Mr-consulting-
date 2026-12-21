@@ -59,17 +59,16 @@ t=t.replace(/<img src="\/media\/logo-odg-96.png" alt="">/,'<img src="/media/logo
 t=t.replace(/\s*<div class="note">[^<]*<\/div>/,'');
 // index statique de tous les épisodes (liens explorables par les moteurs)
 const themes=[...new Set(EP.map(e=>e.th))];
-const index=`<section class="all" id="tous-les-episodes" aria-labelledby="all-h">
- <h2 id="all-h">Tous les épisodes, par thème</h2>
- <div class="allg">${themes.map(th=>`<div><h3>${esc(th)}</h3><ul>${EP.filter(e=>e.th===th).map(e=>`<li><a href="${URLP(e)}">${esc(e.t)}</a> <span>${e.d} s</span></li>`).join('')}</ul></div>`).join('')}</div>
-</section>
+const index=`<div class="all" id="tous-les-episodes" role="navigation" aria-label="Tous les épisodes">
+ <h2>Tous les épisodes</h2>
+ ${themes.map(th=>`<p><b>${esc(th)}</b> ${EP.filter(e=>e.th===th).map(e=>`<a href="${URLP(e)}">${esc(e.t)}</a>`).join(' · ')}</p>`).join('')}
+</div>
 `;
-t=t.replace(' <section class="oscar" id="oscar">',index+' <section class="oscar" id="oscar">');
+t=t.replace('<div class="fb">',index+'<div class="fb">');
 t=t.replace('<div class="more">','<a class="pl" id="dpl" href="/">Ouvrir la page de l’épisode</a>\n  <div class="more">');
 t=t.replace("$('#dk').textContent=e.k;","$('#dk').textContent=e.k;$('#dpl').href=P[id];");
-t=t.replace('</style>',`.all{padding:clamp(28px,5vw,56px) var(--gr) 8px var(--g)}.all h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 18px}
-.allg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px 32px}.allg h3{font-size:15px;color:var(--ac);margin:0 0 8px}
-.allg ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.allg a{color:var(--ink);text-decoration:none}.allg a:hover{text-decoration:underline}.allg span{color:var(--mu);font-size:13px}
+t=t.replace('</style>',`.all{position:relative;max-width:1220px;margin:40px auto 0;padding-top:20px;border-top:1px solid #ffffff14;font-size:12.5px;line-height:1.7;color:#77746d}
+.all h2{font:600 13px Geist,Inter,sans-serif;color:#a6a39b;margin:0 0 6px}.all p{margin:0 0 4px}.all b{color:#a6a39b;font-weight:600;margin-right:4px}.all a{color:#8d8a83;text-decoration:none}.all a:hover{color:#f3f1ec;text-decoration:underline}
 .pl{display:inline-block;margin-top:14px;color:var(--ac2);font-size:14.5px}
 </style>`);
 if(/_blob/.test(t))throw new Error('reste un /_blob');
