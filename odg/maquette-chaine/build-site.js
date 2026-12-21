@@ -7,6 +7,7 @@ const MED='/home/user/Mr-consulting-/public/odg-media';
 const SITE='https://oscar-odg.fr';
 const F=JSON.parse(fs.readFileSync(SCR+'/films.json'));
 const DATES=JSON.parse(fs.readFileSync(SCR+'/dates.json'));
+const SRC=JSON.parse(fs.readFileSync(__dirname+'/sources.json'));
 const EP=JSON.parse(fs.readFileSync(SCR+'/data.js','utf8').replace(/^const EP=/,'').replace(/;\s*$/,''));
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'-').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -27,7 +28,7 @@ for(const x of ['logo-odg.webp','logo-odg-96.png','logo-odg-180.png','og-accueil
 const desc="Des vidéos de moins d’une minute pour comprendre les chiffres qui nous dépassent en changeant d’échelle, avec Oscar l’explorateur du réel. Chiffres sourcés.";
 const titleHome="Ordres de grandeur : comprendre les chiffres en changeant d’échelle";
 const ORG={"@type":"Organization","@id":SITE+"/#org","name":"Ordres de grandeur","alternateName":"ODG","url":SITE+"/","logo":SITE+"/media/logo-odg.webp","founder":{"@type":"Person","name":"Michel Ruiz","url":"https://michelruiz.fr/mr-consulting"}};
-const videoLD=e=>({"@type":"VideoObject","@id":SITE+URLP(e)+"#video","name":e.t,"description":e.o,"thumbnailUrl":[SITE+M[e.id].og,SITE+M[e.id].p],"uploadDate":DATES[e.id],"duration":iso(e.d),"contentUrl":SITE+M[e.id].v,"inLanguage":"fr","isFamilyFriendly":true,"genre":e.th,"publisher":{"@id":SITE+"/#org"},"url":SITE+URLP(e)});
+const videoLD=e=>({"@type":"VideoObject","@id":SITE+URLP(e)+"#video","name":e.t,"description":e.o,"thumbnailUrl":[SITE+M[e.id].og,SITE+M[e.id].p],"uploadDate":DATES[e.id],"duration":iso(e.d),"contentUrl":SITE+M[e.id].v,"inLanguage":"fr","isFamilyFriendly":true,"genre":e.th,"publisher":{"@id":SITE+"/#org"},"url":SITE+URLP(e),...(SRC[e.id]?{"citation":SRC[e.id].s.map(x=>({"@type":"CreativeWork","name":x[0],"url":x[1]}))}:{})});
 const head=({title,description,canonical,image,type,ld})=>`<!doctype html>
 <html lang="fr">
 <head>
@@ -65,11 +66,11 @@ const index=`<div class="all" id="tous-les-episodes" role="navigation" aria-labe
 </div>
 `;
 t=t.replace('<div class="fb">',index+'<div class="fb">');
-t=t.replace('<div class="more">','<a class="pl" id="dpl" href="/">Ouvrir la page de l’épisode</a>\n  <div class="more">');
+t=t.replace('<div class="key" id="dk"></div>','<div class="key" id="dk"></div>\n  <div class="pla"><a class="b1" id="dpl" href="/">Accéder à la page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span>Le calcul pas à pas et les sources scientifiques</span></div>');
 t=t.replace("$('#dk').textContent=e.k;","$('#dk').textContent=e.k;$('#dpl').href=P[id];");
 t=t.replace('</style>',`.all{position:relative;max-width:1220px;margin:40px auto 0;padding-top:20px;border-top:1px solid #ffffff14;font-size:12.5px;line-height:1.7;color:#77746d}
 .all h2{font:600 13px Geist,Inter,sans-serif;color:#a6a39b;margin:0 0 6px}.all p{margin:0 0 4px}.all b{color:#a6a39b;font-weight:600;margin-right:4px}.all a{color:#8d8a83;text-decoration:none}.all a:hover{color:#f3f1ec;text-decoration:underline}
-.pl{display:inline-block;margin-top:14px;color:var(--ac2);font-size:14.5px}
+.pla{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:20px}.pla .b1{height:46px;padding:0 20px}.pla span{color:#a3abbf;font-size:14px}
 </style>`);
 if(/_blob/.test(t))throw new Error('reste un /_blob');
 const P={};EP.forEach(e=>P[e.id]=URLP(e));
@@ -97,6 +98,8 @@ main{max-width:980px;margin:0 auto;padding:22px var(--g) 40px}
 h1{font-size:clamp(28px,4.2vw,42px);line-height:1.1;margin:10px 0 6px}.meta{color:var(--mu);font-size:15px}
 .obj{font-size:17px;color:#dbe0ee;margin:16px 0}.key{border-left:3px solid var(--ac);padding:4px 0 4px 14px;color:var(--ac2);font-weight:600;font-size:17px}
 h2{font-size:21px;margin:36px 0 12px}ul.rel{list-style:none;margin:0;padding:0;display:grid;gap:8px}ul.rel a{text-decoration:none}ul.rel a:hover{text-decoration:underline}ul.rel span{color:var(--mu);font-size:13px}
+.calc ol{margin:0;padding-left:22px;display:grid;gap:10px;color:#dbe0ee}.calc li::marker{color:var(--ac);font-weight:700}
+.src ul{margin:0;padding-left:20px;display:grid;gap:10px}.src a{color:var(--ac2);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.src a:hover{color:#fff}.note{color:var(--mu);font-size:14px;margin:14px 0 0}
 .back{display:inline-flex;margin-top:28px;height:48px;align-items:center;padding:0 22px;border-radius:999px;background:#f3f1ec;color:#0b0c0f;text-decoration:none;font-weight:600}
 footer{border-top:1px solid #ffffff14;padding:26px var(--g);color:var(--mu);font-size:14px;text-align:center}footer a{color:var(--ink)}`;
 fs.mkdirSync(OUT+'/assets',{recursive:true});fs.writeFileSync(OUT+'/assets/episode.css',css);
@@ -118,6 +121,8 @@ for(const e of EP){
 <div class="meta">${esc(e.th)} · ${e.d} secondes · Tous publics</div>
 <p class="obj">${esc(e.o)}</p>
 <p class="key">${esc(e.k)}</p>
+${SRC[e.id]?`<section class="calc"><h2>Le calcul, pas à pas</h2><ol>${SRC[e.id].x.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></section>
+<section class="src"><h2>Sources scientifiques</h2><ul>${SRC[e.id].s.map(x=>`<li><a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a></li>`).join('')}</ul>${SRC[e.id].n?`<p class="note">${esc(SRC[e.id].n)}</p>`:''}<p class="note">Chaque chiffre du film vient de ces références. Les calculs sont arrondis ; en cas de doute, la série retient la valeur la plus prudente.</p></section>`:''}
 <h2>${rel.length?'Dans le même thème':'À voir aussi'}</h2>
 <ul class="rel">${more.map(x=>`<li><a href="${URLP(x)}">${esc(x.t)}</a> <span>${x.d} s</span></li>`).join('')}</ul>
 <a class="back" href="/">Découvrir toute la chaîne</a>
