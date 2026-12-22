@@ -5,7 +5,7 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Catalogue : https://michelruiz.fr/mr-consulting/odg
 - Lien direct d'un épisode : https://michelruiz.fr/mr-consulting/odg#film-XXX
 - Formats : 9:16 (Reels, Stories, Shorts) et 16:9 (vidéo classique)
-- 31 épisodes. Liste mise à jour à chaque nouvel épisode.
+- 32 épisodes. Liste mise à jour à chaque nouvel épisode.
 
 ## 001 — Un million, un milliard
 
@@ -316,3 +316,13 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-064-16x9.mp4
 - Affiche : https://mrconsulting.netlify.app/odg-media/poster-064.jpg
 - Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-064
+
+## 065 — La mémoire du monde dans une tablette
+
+- Thème : Technologie et IA · Durée : 44 s
+- Chiffre clé : 100 g d’ADN ≈ 45 Zo en théorie, plus de 3 fois les 13 Zo stockés dans le monde en 2026
+- Résumé : Imaginer toute la mémoire numérique du monde dans une tablette de chocolat : l’ADN peut stocker des données en traduisant les 0 et les 1 en quatre lettres, A, C, G et T. En théorie, 1 g d’ADN pourrait contenir 450 millions de To (CNRS), donc 100 g environ 45 milliards de To, soit 45 Zo : plus de trois fois la capacité de stockage installée dans le monde en 2026 (environ 13 Zo, IDC). En France, deux textes historiques sont archivés dans de l’ADN depuis 2021. C’est une capacité théorique : la technologie n’atteint pas encore cette échelle.
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-065-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-065-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-065.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-065
