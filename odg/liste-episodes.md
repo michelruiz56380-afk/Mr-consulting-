@@ -5,7 +5,7 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Catalogue : https://michelruiz.fr/mr-consulting/odg
 - Lien direct d'un épisode : https://michelruiz.fr/mr-consulting/odg#film-XXX
 - Formats : 9:16 (Reels, Stories, Shorts) et 16:9 (vidéo classique)
-- 32 épisodes. Liste mise à jour à chaque nouvel épisode.
+- 33 épisodes. Liste mise à jour à chaque nouvel épisode.
 
 ## 001 — Un million, un milliard
 
@@ -326,3 +326,13 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-065-16x9.mp4
 - Affiche : https://mrconsulting.netlify.app/odg-media/poster-065.jpg
 - Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-065
+
+## 067 — Le lac qui pourrait recouvrir la France
+
+- Thème : Terre et océans · Durée : 28 s
+- Chiffre clé : 23 600 km³ ÷ 544 000 km² ≈ 43 m d’eau sur toute la France
+- Résumé : Prendre la mesure du lac Baïkal, en Sibérie : le plus grand lac d’eau douce du monde par son volume contient environ 23 600 km³ d’eau. Répartie sur une France métropolitaine imaginée parfaitement plate (environ 544 000 km², Insee), cette eau formerait une couche de plus de 43 mètres d’épaisseur, la hauteur d’un immeuble d’environ 14 étages.
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-067-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-067-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-067.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-067

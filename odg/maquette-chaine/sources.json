@@ -467,5 +467,31 @@
 "https://www.idc.com/resource-center/blog/beyond-the-prompt-the-hidden-data-and-storage-implications-of-generative-ai/"
 ]
 ]
+},
+"067": {
+"x": [
+"Le lac Baïkal, en Sibérie, est le plus grand lac d’eau douce du monde par son volume : environ 23 615 km³ d’eau, selon la carte bathymétrique établie par le projet international INTAS (2002, publiée en 2006). C’est aussi le lac le plus profond du monde, avec 1 642 m.",
+"La France métropolitaine couvre environ 543 940 km² (superficie cadastrale publiée par l’Insee). On imagine ce territoire parfaitement plat et on y étale toute l’eau du lac de façon uniforme.",
+"Épaisseur = volume ÷ surface : 23 615 km³ ÷ 543 940 km² ≈ 0,0434 km, soit environ 43,4 m. Avec environ 3 m par étage, cela correspond à un immeuble d’environ 14 étages. Avec la superficie de l’IGN, un peu plus grande (551 695 km²), on obtiendrait environ 42,8 m : l’ordre de grandeur ne change pas."
+],
+"s": [
+[
+"Guinness World Records, « Largest freshwater lake by volume » (Baïkal, 23 615 km³)",
+"https://www.guinnessworldrecords.com/world-records/largest-freshwater-lake-by-volume"
+],
+[
+"Guinness World Records, « Deepest lake » (1 642 m)",
+"https://www.guinnessworldrecords.com/world-records/deepest-lake"
+],
+[
+"GFZ Potsdam, « A new bathymetric map of Lake Baikal » (projet INTAS 99-1669)",
+"https://datapub.gfz-potsdam.de/download/10.1594.GFZ.SDDB.1100/description.html"
+],
+[
+"Observatoire des territoires, superficie cadastrale (Insee)",
+"https://www.observatoire-des-territoires.gouv.fr/superficie-cadastrale"
+]
+],
+"n": "La superficie de l’Insee est cadastrale (elle exclut les grands lacs et estuaires). Avec celle de l’IGN, on obtient 42,8 m : le « plus de 43 m » dépend donc de la surface choisie, l’ordre de grandeur reste le même."
 }
 }
