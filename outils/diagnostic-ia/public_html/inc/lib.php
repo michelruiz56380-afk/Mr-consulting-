@@ -115,11 +115,11 @@ function page_head(string $title, string $robots = 'noindex, nofollow'): void { 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="<?= h($robots) ?>">
 <title><?= h($title) ?></title>
-<link rel="stylesheet" href="/assets/style.css?v=3">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <span class="brand">Efrei <i>/</i> Diagnostic IA</span>
+  <span class="brand"><img class="logo" src="/assets/logo-ugei-blanc.png" width="168" height="44" alt="UGEI, l’Union des Grandes Écoles privées"><span class="sep" aria-hidden="true"></span><span class="bt2">Efrei <i>/</i> Diagnostic IA</span></span>
   <span class="tag">Formation à l’intelligence artificielle</span>
 </div></header>
 <?php }
