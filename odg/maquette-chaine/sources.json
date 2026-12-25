@@ -493,5 +493,27 @@
 ]
 ],
 "n": "La superficie de l’Insee est cadastrale (elle exclut les grands lacs et estuaires). Avec celle de l’IGN, on obtient 42,8 m : le « plus de 43 m » dépend donc de la surface choisie, l’ordre de grandeur reste le même."
+},
+"068": {
+"x": [
+"L’expédition commandée par Fernand de Magellan quitte le port de Sanlúcar de Barrameda le 20 septembre 1519. Magellan meurt aux Philippines en 1521 ; c’est Juan Sebastián Elcano qui ramène la nef Victoria, avec 18 hommes à bord, au point de départ le 6 septembre 1522 : c’est le premier tour du monde. Entre ces deux dates, il s’écoule 1 082 jours.",
+"La Station spatiale internationale fait le tour de la Terre en 90 à 93 minutes selon son altitude, soit environ 15,5 à 15,9 orbites par jour (NASA). Le « 90 minutes, le temps d’un match de football » est donc un arrondi.",
+"Calcul : 1 082 jours × 15,5 orbites par jour ≈ 16 800 orbites ; avec 15,9 orbites par jour, on atteindrait environ 17 200. « Près de 17 000 orbites » reste dans cette fourchette."
+],
+"s": [
+[
+"Ministère espagnol de la Défense, « V Centenario de la primera vuelta al mundo » (départ le 20 septembre 1519, retour le 6 septembre 1522)",
+"https://www.defensa.gob.es/agredwas/en/novedades/2019/09/listado/V_CENTENARIO_DE_LA_PRIMERA_VUELTA_AL_MUNDO.html"
+],
+[
+"NASA, Earth Observatory / JSC, « Space Station Orbit Tutorial » (orbite de 90 à 93 minutes, 15,5 à 15,9 orbites par jour)",
+"https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm"
+],
+[
+"NASA, « Space Station Facts and Figures »",
+"https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+]
+],
+"n": "Le nombre exact d’orbites dépend de l’altitude de la station, qui varie. Le film retient l’estimation basse de 15,5 orbites par jour, soit environ 16 800 orbites."
 }
 }

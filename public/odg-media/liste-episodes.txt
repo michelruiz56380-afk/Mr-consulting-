@@ -1,4 +1,4 @@
-ODG — Ordres de grandeur : liste des épisodes (33)
+ODG — Ordres de grandeur : liste des épisodes (34)
 Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorateur du réel.
 Catalogue : https://michelruiz.fr/mr-consulting/odg
 
@@ -298,3 +298,12 @@ Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-067-9x16.mp4
 Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-067-16x9.mp4
 Affiche : https://mrconsulting.netlify.app/odg-media/poster-067.jpg
 Page : https://michelruiz.fr/mr-consulting/odg#film-067
+
+=== 068 — Le tour du monde : 3 ans contre 90 minutes
+Thème : Temps et histoire | Durée : 27 s
+Chiffre clé : 1 082 jours × 15,5 orbites par jour ≈ 16 800 orbites
+Résumé : Comparer deux tours du monde : parti de Sanlúcar de Barrameda le 20 septembre 1519 sous les ordres de Magellan, l’expédition boucle le premier tour du monde de l’histoire le 6 septembre 1522, quand Elcano ramène la Victoria, soit 1 082 jours de navigation. Aujourd’hui, la Station spatiale internationale fait le tour de la Terre en 90 à 93 minutes, environ 15,5 fois par jour (NASA). Pendant ces trois années, elle aurait effectué près de 17 000 orbites, environ 16 800.
+Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-068-9x16.mp4
+Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-068-16x9.mp4
+Affiche : https://mrconsulting.netlify.app/odg-media/poster-068.jpg
+Page : https://michelruiz.fr/mr-consulting/odg#film-068
