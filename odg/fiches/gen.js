@@ -17,7 +17,7 @@ h3{font-size:10.5pt;margin:9px 0 3px;color:#7a5200;break-after:avoid}p{margin:0 
 ul,ol{margin:0 0 6px;padding-left:18px}li{margin:2px 0}
 .rep{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.rep div{border:1px solid #e3e6ee;border-radius:8px;padding:6px 8px;break-inside:avoid}
 .rep b{display:block;font-size:12.5pt;color:#0b0f1a}.rep span{font-size:8.8pt;color:#4a5263}
-.lim{background:#f2f4f8;border-radius:8px;padding:8px 11px;margin-top:6px;break-inside:avoid}
+.kp{break-inside:avoid}.lim{background:#f2f4f8;border-radius:8px;padding:8px 11px;margin-top:6px;break-inside:avoid}
 .act li{margin-bottom:6px;break-inside:avoid}
 table{border-collapse:collapse;width:100%;font-size:9.3pt}td{border-top:1px solid #e3e6ee;padding:4px 6px;vertical-align:top}td:first-child{font-weight:700;width:30%}
 .cor{break-before:page}.cor li{margin-bottom:5px}
@@ -30,14 +30,14 @@ table{border-collapse:collapse;width:100%;font-size:9.3pt}td{border-top:1px soli
 <p class="acc">${esc(d.accroche)}</p>
 <h2>Objectifs</h2><ul>${d.objectifs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
 <h2>Le cours</h2>${d.cours.map(c=>`<h3>${esc(c.t)}</h3><p>${esc(c.p)}</p>`).join('')}
-<h2>Les repères à retenir</h2><div class="rep">${d.reperes.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}</div>
+<section class="kp"><h2>Les repères à retenir</h2><div class="rep">${d.reperes.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}</div></section>
 <h2>Le calcul de l’épisode, pas à pas</h2><ol>${d.calcul.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
 <div class="lim"><b>Les limites du calcul.</b> ${esc(d.limites)}</div>
 <h2>Activités</h2><ol class="act">${d.activites.map(a=>`<li>${esc(a.q)}</li>`).join('')}</ol>
 <h2>Vocabulaire</h2><table>${d.vocabulaire.map(v=>`<tr><td>${esc(v[0])}</td><td>${esc(v[1])}</td></tr>`).join('')}</table>
 <div class="cor"><h2>Corrigé des activités</h2><ol>${d.activites.map(a=>`<li>${esc(a.r)}</li>`).join('')}</ol>
 <h2>Sources</h2><ul class="src">${d.sources.map(s=>`<li>${esc(s[0])}<br><a href="${esc(s[1])}">${esc(s[1])}</a></li>`).join('')}</ul>
-<div class="foot">Regarder l’épisode : ${esc(url)}<br>ODG, Ordres de grandeur, est une série originale de Michel Ruiz, MR Consulting. Avec Oscar, l’explorateur du réel. Les chiffres sont arrondis ; quand les sources divergent, la fiche retient la valeur la plus prudente.</div></div>
+<div class="foot">Regarder l’épisode : ${esc(url)}<br>ODG, Ordres de grandeur, est une série originale de Michel Ruiz, MR Consulting. Avec Oscar, l’explorateur du réel. Les chiffres sont arrondis ; quand les sources divergent, la fiche retient la valeur la plus prudente.<br><b>Reproduction libre pour un usage pédagogique non commercial.</b></div></div>
 </body></html>`;}
 (async()=>{const b=await chromium.launch();
 for(const id of process.argv.slice(2)){const d=JSON.parse(fs.readFileSync(path.join(__dirname,id+'.json')));

@@ -1,0 +1,135 @@
+{
+ "id": "006",
+ "url": "https://oscar-odg.fr/episodes/006-une-galaxie-dans-notre-tete/",
+ "titre": "Une galaxie dans notre tête",
+ "theme": "Le corps humain",
+ "disciplines": "Sciences de la vie et de la Terre · Physique-chimie · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Cerveau : environ 86 milliards de neurones. Voie lactée : de l’ordre de 100 milliards d’étoiles. Deux nombres du même ordre de grandeur.",
+ "accroche": "On répète souvent que notre cerveau contient 100 milliards de neurones. Ce n’est pas tout à fait exact, et il a fallu attendre 2009 pour le savoir. Comment compte-t-on des cellules aussi petites et aussi nombreuses ?",
+ "objectifs": [
+  "Savoir ce qu’est un neurone et comment il transmet un message.",
+  "Connaître le nombre de neurones du cerveau humain et la façon dont on l’a mesuré.",
+  "Écrire de très grands nombres avec les puissances de 10.",
+  "Comprendre ce que veut dire « avoir le même ordre de grandeur ».",
+  "Savoir que le cerveau est un organe qui consomme beaucoup d’énergie."
+ ],
+ "cours": [
+  {
+   "t": "1. Le neurone, une cellule messagère",
+   "p": "Un neurone est une cellule spécialisée dans la transmission de messages. Il possède un corps cellulaire, des prolongements courts qui reçoivent les messages, les dendrites, et un long prolongement qui les envoie, l’axone. Le message circule le long de l’axone sous forme d’un signal électrique, l’influx nerveux. Pour passer à la cellule suivante, il est transmis par des messagers chimiques, les neurotransmetteurs, dans une petite zone de contact appelée synapse."
+  },
+  {
+   "t": "2. Compter 86 milliards de neurones",
+   "p": "On ne peut pas compter les neurones un par un. En 2009, une équipe brésilienne a utilisé une méthode appelée « fractionneur isotrope » : le tissu du cerveau est transformé en une suspension homogène de noyaux de cellules, dont on compte un échantillon, en repérant ceux qui appartiennent à des neurones. Résultat : environ 86 milliards de neurones et environ 85 milliards d’autres cellules. On croyait jusque-là qu’il y avait 100 milliards de neurones et dix fois plus d’autres cellules. Autre surprise : le cortex cérébral, qui représente 82 % de la masse du cerveau, ne contient que 19 % des neurones."
+  },
+  {
+   "t": "3. Une galaxie d’étoiles",
+   "p": "La Voie lactée est notre galaxie : un immense disque d’étoiles d’environ 100 000 années-lumière de diamètre. Le Soleil n’est qu’une de ses étoiles. Les astronomes estiment qu’elle en contient au moins 100 milliards. Ce nombre reste incertain, car on ne peut pas observer toutes les étoiles de la galaxie depuis l’intérieur de celle-ci."
+  },
+  {
+   "t": "4. Un organe très gourmand",
+   "p": "Chez l’adulte, le cerveau représente environ 2 % de la masse du corps, mais il consomme environ 20 % de toute l’énergie utilisée par l’organisme, soit dix fois plus que ce que sa masse laisserait prévoir. Une grande partie de cette énergie sert à faire circuler les signaux électriques entre les neurones."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 86 milliards",
+   "de neurones dans le cerveau humain adulte"
+  ],
+  [
+   "≈ 85 milliards",
+   "d’autres cellules, à peu près autant"
+  ],
+  [
+   "19 %",
+   "des neurones se trouvent dans le cortex cérébral"
+  ],
+  [
+   "≈ 100 milliards",
+   "d’étoiles au moins dans la Voie lactée"
+  ],
+  [
+   "≈ 100 000",
+   "années-lumière : le diamètre de la Voie lactée"
+  ],
+  [
+   "2 % et 20 %",
+   "de la masse du corps et de son énergie pour le cerveau"
+  ]
+ ],
+ "calcul": [
+  "Neurones : environ 86 milliards, soit 8,6 × 10¹⁰.",
+  "Étoiles de la Voie lactée : au moins 100 milliards, soit 10¹¹, et peut-être plusieurs fois plus.",
+  "Les deux nombres s’écrivent avec 10¹⁰ ou 10¹¹ : ils ont le même ordre de grandeur, la dizaine ou la centaine de milliards.",
+  "Pour se représenter 86 milliards : à un neurone par seconde, jour et nuit, il faudrait environ 2 700 ans pour les compter."
+ ],
+ "limites": "Le chiffre de 86 milliards est une moyenne mesurée sur des cerveaux d’hommes adultes, avec une marge d’environ 8 milliards : il varie d’une personne à l’autre. Le nombre d’étoiles de la Voie lactée est beaucoup plus incertain. La comparaison porte sur l’ordre de grandeur, pas sur une égalité, et un neurone ne ressemble évidemment pas à une étoile.",
+ "activites": [
+  {
+   "q": "Puissances de 10. Écris 86 milliards et 100 milliards en notation scientifique.",
+   "r": "86 milliards = 8,6 × 10¹⁰ ; 100 milliards = 10¹¹."
+  },
+  {
+   "q": "Calcul. À un neurone par seconde, combien de temps faudrait-il pour compter 86 milliards de neurones ? (Une année compte environ 31,6 millions de secondes.)",
+   "r": "86 000 000 000 ÷ 31 600 000 ≈ 2 700 ans."
+  },
+  {
+   "q": "Pourcentage. 19 % des neurones se trouvent dans le cortex cérébral. Combien cela représente-t-il ?",
+   "r": "0,19 × 86 milliards ≈ 16 milliards de neurones."
+  },
+  {
+   "q": "Énergie. Une personne a besoin d’environ 2 000 kilocalories par jour. Quelle part son cerveau utilise-t-il, s’il consomme 20 % de l’énergie ?",
+   "r": "0,20 × 2 000 = 400 kilocalories par jour, pour un organe qui ne pèse qu’environ 2 % du corps."
+  },
+  {
+   "q": "Vrai ou faux ? « Le cerveau contient 100 milliards de neurones et dix fois plus de cellules gliales. »",
+   "r": "Faux. Il contient environ 86 milliards de neurones et à peu près autant d’autres cellules (environ 85 milliards)."
+  },
+  {
+   "q": "Réflexion. Pourquoi peut-on dire que 86 milliards et 100 milliards ont « le même ordre de grandeur », alors qu’ils sont différents ?",
+   "r": "Parce qu’ils s’écrivent avec la même puissance de 10 ou presque : ils ne diffèrent que d’un facteur proche de 1, alors que 86 millions ou 86 000 milliards seraient mille fois plus petit ou plus grand."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Neurone",
+   "cellule du système nerveux spécialisée dans la transmission de messages."
+  ],
+  [
+   "Synapse",
+   "zone de contact où un neurone transmet son message à une autre cellule."
+  ],
+  [
+   "Neurotransmetteur",
+   "messager chimique libéré au niveau de la synapse."
+  ],
+  [
+   "Cortex cérébral",
+   "couche externe et plissée du cerveau."
+  ],
+  [
+   "Galaxie",
+   "immense ensemble d’étoiles, de gaz et de poussières, comme la Voie lactée."
+  ],
+  [
+   "Année-lumière",
+   "distance parcourue par la lumière en un an, environ 9 500 milliards de km."
+  ]
+ ],
+ "sources": [
+  [
+   "Azevedo et al., « Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain », Journal of Comparative Neurology (2009) : 86,1 milliards de neurones, 84,6 milliards d’autres cellules, 19 % des neurones dans le cortex",
+   "https://doi.org/10.1002/cne.21974"
+  ],
+  [
+   "M. E. Raichle, « The restless brain: how intrinsic activity organizes brain function », Philosophical Transactions of the Royal Society B (2015) : 2 % de la masse du corps, 20 % de l’énergie",
+   "https://doi.org/10.1098/rstb.2014.0172"
+  ],
+  [
+   "NASA, Imagine the Universe, « The Milky Way Galaxy » : environ 100 milliards d’étoiles, disque d’environ 100 000 années-lumière",
+   "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html"
+  ]
+ ]
+}

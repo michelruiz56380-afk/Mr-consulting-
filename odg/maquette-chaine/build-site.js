@@ -182,7 +182,7 @@ ${btn}
 <div class="lim"><b>Les limites du calcul.</b> ${esc(d.limites)}</div>
 <h2>Activités</h2><ol class="act">${d.activites.map(a=>`<li>${esc(a.q)}<details><summary>Voir le corrigé</summary><p>${esc(a.r)}</p></details></li>`).join('')}</ol>
 <h2>Vocabulaire</h2><table class="voc">${d.vocabulaire.map(v=>`<tr><td>${esc(v[0])}</td><td>${esc(v[1])}</td></tr>`).join('')}</table>
-<section class="src"><h2>Sources</h2><ul>${d.sources.map(x=>`<li><a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a></li>`).join('')}</ul><p class="note">Les chiffres sont arrondis ; quand les sources divergent, la fiche retient la valeur la plus prudente.</p></section>
+<section class="src"><h2>Sources</h2><ul>${d.sources.map(x=>`<li><a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a></li>`).join('')}</ul><p class="note">Les chiffres sont arrondis ; quand les sources divergent, la fiche retient la valeur la plus prudente.</p><p class="note"><b>Reproduction libre pour un usage pédagogique non commercial.</b></p></section>
 ${btn}
 <a class="back" href="${URLP(e)}">Revoir l’épisode</a>
 </main>
