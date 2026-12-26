@@ -1,0 +1,537 @@
+{
+"001": {
+"x": [
+"Une journée compte 86 400 secondes. Un million de secondes ÷ 86 400 ≈ 11,6 jours : environ 12 jours.",
+"Une année compte environ 31,56 millions de secondes. Un milliard de secondes ÷ 31,56 millions ≈ 31,7 ans : environ 32 ans.",
+"Un milliard, c’est donc mille fois un million : 12 jours d’un côté, toute une vie d’adulte de l’autre."
+],
+"s": [
+[
+"BIPM, définition de la seconde (unités de base du SI)",
+"https://www.bipm.org/fr/measurement-units/si-base-units"
+]
+]
+},
+"002": {
+"x": [
+"La Terre a environ 4,54 milliards d’années (Dalrymple, 2001). Les plus anciens fossiles connus d’Homo sapiens ont environ 300 000 ans (Jebel Irhoud, Maroc ; Hublin et al., 2017).",
+"On ramène toute l’histoire de la Terre aux 330 m de la tour Eiffel : 300 000 ÷ 4,54 milliards × 330 m ≈ 0,022 m.",
+"Toute l’histoire de notre espèce tient donc dans environ 2,2 cm au sommet de la tour : l’épaisseur d’un coup de pinceau."
+],
+"s": [
+[
+"Hublin et al., « New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens », Nature (2017)",
+"https://doi.org/10.1038/nature22336"
+],
+[
+"Dalrymple, « The age of the Earth in the twentieth century: a problem (mostly) solved », Geological Society, London, Special Publications (2001)",
+"https://doi.org/10.1144/GSL.SP.2001.190.01.14"
+]
+]
+},
+"003": {
+"x": [
+"Le Soleil mesure environ 1,39 million de km de diamètre, la Terre 12 742 km : le Soleil est environ 109 fois plus large.",
+"Si le Soleil était une orange de 10 cm, la Terre ferait 10 cm ÷ 109 ≈ 0,9 mm : une tête d’épingle.",
+"La Terre est à 149,6 millions de km du Soleil, soit environ 107 diamètres solaires. À l’échelle de l’orange : environ 10,7 m."
+],
+"s": [
+[
+"NASA, Sun Fact Sheet",
+"https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+],
+[
+"NASA, Earth Fact Sheet",
+"https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+]
+]
+},
+"005": {
+"x": [
+"Le forage superprofond de Kola, en Russie, a atteint environ 12,26 km de profondeur. Le rayon moyen de la Terre est de 6 371 km.",
+"On réduit la Terre à une pomme de 10 cm, donc 5 cm de rayon : 12,26 ÷ 6 371 × 50 mm ≈ 0,096 mm.",
+"Le trou le plus profond jamais creusé par l’humain ne traverserait même pas la peau de la pomme : c’est moins que l’épaisseur d’une feuille de papier (environ 0,1 mm)."
+],
+"s": [
+[
+"Guinness World Records, « Deepest penetration into the Earth’s crust » (forage de Kola)",
+"https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust"
+],
+[
+"Scientific American, « How deep is the deepest hole in the world? »",
+"https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+],
+[
+"NASA, Earth Fact Sheet (rayon moyen de la Terre)",
+"https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+]
+]
+},
+"006": {
+"x": [
+"En comptant les cellules de cerveaux humains, des chercheurs ont trouvé en moyenne environ 86 milliards de neurones (Azevedo et al., 2009).",
+"Les estimations du nombre d’étoiles de la Voie lactée vont d’environ 100 à 400 milliards : c’est une fourchette large, faute de pouvoir toutes les compter.",
+"Les deux nombres ne sont pas égaux, mais ils ont le même ordre de grandeur : la dizaine ou la centaine de milliards."
+],
+"s": [
+[
+"Azevedo et al., « Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain », Journal of Comparative Neurology (2009)",
+"https://doi.org/10.1002/cne.21974"
+]
+]
+},
+"007": {
+"x": [
+"Les fibres nerveuses myélinisées de la substance blanche d’un adulte de 20 ans mesurent, mises bout à bout, environ 149 000 km chez la femme et 176 000 km chez l’homme (Marner et al., 2003).",
+"Le tour de la Terre à l’équateur fait 40 075 km. 149 000 ÷ 40 075 ≈ 3,7 et 176 000 ÷ 40 075 ≈ 4,4.",
+"Le câblage de notre cerveau ferait donc environ quatre fois le tour de la Terre. Cette longueur diminue avec l’âge."
+],
+"s": [
+[
+"Marner et al., « Marked loss of myelinated nerve fibers in the human brain with age », Journal of Comparative Neurology (2003)",
+"https://doi.org/10.1002/cne.10714"
+],
+[
+"NASA, Earth Fact Sheet (circonférence équatoriale)",
+"https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+]
+]
+},
+"008": {
+"x": [
+"Le point le plus profond de l’océan, le Challenger Deep (fosse des Mariannes), est à environ 10 935 m, d’après des mesures faites en submersible (Greenaway et al., 2021).",
+"La tour Eiffel mesure 330 m. 33 tours empilées font 33 × 330 = 10 890 m.",
+"Il manque encore 10 935 − 10 890 = 45 m : la pointe de la 33ᵉ tour resterait à environ 45 m sous la surface."
+],
+"s": [
+[
+"Greenaway et al., « Revised depth of the Challenger Deep from submersible transects », Deep Sea Research Part I (2021)",
+"https://doi.org/10.1016/j.dsr.2021.103644"
+]
+]
+},
+"009": {
+"x": [
+"Selon le World Gold Council, environ 222 600 tonnes d’or ont été extraites dans toute l’histoire ; le stock total en surface est estimé à environ 224 000 tonnes. Le film retient environ 223 000 tonnes.",
+"L’or est très dense : 19,3 tonnes par mètre cube. 223 000 ÷ 19,3 ≈ 11 550 m³.",
+"Un cube de 11 550 m³ a un côté d’environ 22,6 m (22,6 × 22,6 × 22,6 ≈ 11 540). C’est à peine moins long qu’un court de tennis (23,77 m)."
+],
+"s": [
+[
+"World Gold Council, « How much gold has been mined? »",
+"https://www.gold.org/goldhub/data/how-much-gold"
+]
+]
+},
+"010": {
+"x": [
+"Un cumulus moyen occupe environ 1 km³, soit un milliard de mètres cubes d’air.",
+"Il contient environ 0,5 gramme d’eau liquide par mètre cube : 0,5 g × 1 milliard ≈ 500 000 kg, soit environ 500 tonnes (US Geological Survey).",
+"Avec un éléphant d’environ 5 tonnes, cela fait 500 ÷ 5 = 100 éléphants. Le nuage flotte parce que cette eau est répartie en gouttelettes minuscules que l’air en mouvement maintient en suspension."
+],
+"s": [
+[
+"US Geological Survey, « How much does a cloud weigh? »",
+"https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh"
+]
+]
+},
+"016": {
+"x": [
+"Le chercheur en intelligence artificielle Yann LeCun estime que le nerf optique transmet de l’ordre de 2 mégaoctets par seconde au cerveau.",
+"À 4 ans, un enfant a été éveillé environ 16 000 heures, soit environ 58 millions de secondes. 58 millions × 2 Mo ≈ 115 millions de Mo : de l’ordre de 100 téraoctets.",
+"C’est une estimation d’ordre de grandeur, pas une mesure. En revanche, il est démontré que les bébés apprennent mieux quand un objet se comporte de façon surprenante (Stahl et Feigenson, 2015)."
+],
+"s": [
+[
+"Stahl et Feigenson, « Observing the unexpected enhances infants’ learning and exploration », Science (2015)",
+"https://doi.org/10.1126/science.aaa3799"
+]
+],
+"n": "Le débit de 2 Mo/s est une estimation donnée oralement par Yann LeCun (interventions publiques, 2024), pas un résultat publié dans une revue scientifique."
+},
+"021": {
+"x": [
+"Un atome d’hydrogène mesure environ 0,1 nanomètre (un dix-milliardième de mètre). Son noyau, un proton, mesure environ 1,7 femtomètre de diamètre (valeurs CODATA, NIST).",
+"Le noyau est donc environ 60 000 fois plus petit que l’atome.",
+"Si l’atome avait la taille d’un terrain de foot de 100 m, le noyau ne ferait qu’environ 1,6 mm : un grain de sable au centre du stade. Tout le reste est presque vide."
+],
+"s": [
+[
+"NIST, constantes physiques fondamentales (CODATA)",
+"https://physics.nist.gov/cuu/Constants/"
+]
+]
+},
+"024": {
+"x": [
+"La grande pyramide de Khéops a été construite vers 2560 av. J.-C. Cléopâtre est née en 69 av. J.-C. : environ 2 500 ans plus tard.",
+"Les premiers pas sur la Lune (Apollo 11) datent de juillet 1969, environ 2 040 ans après la naissance de Cléopâtre.",
+"Cléopâtre est donc plus proche de nous, et de la Lune, que de la construction de la pyramide."
+],
+"s": [
+[
+"NASA, mission Apollo 11",
+"https://www.nasa.gov/mission/apollo-11/"
+],
+[
+"Encyclopædia Britannica, Cléopâtre",
+"https://www.britannica.com/biography/Cleopatra-queen-of-Egypt"
+],
+[
+"Encyclopædia Britannica, pyramides de Gizeh",
+"https://www.britannica.com/topic/Pyramids-of-Giza"
+]
+]
+},
+"033": {
+"x": [
+"Mistral AI indique que Mistral Small 4 a été entraîné sur plus de 10 000 milliards de tokens (un token correspond à un morceau de mot). Le film prend cette borne basse.",
+"Une personne lit environ 200 tokens par minute. Sans jamais s’arrêter : 200 × 60 × 24 × 365 ≈ 105 millions de tokens par an.",
+"10 000 milliards ÷ 105 millions ≈ 95 000 ans de lecture, jour et nuit."
+],
+"s": [
+[
+"Mistral AI, « Introducing Mistral Small 4 »",
+"https://mistral.ai/news/mistral-small-4/"
+]
+]
+},
+"034": {
+"x": [
+"Selon l’Agence internationale de l’énergie (AIE), tous les centres de données du monde ont consommé environ 485 TWh d’électricité en 2025. Cela couvre tous leurs usages, pas seulement l’IA.",
+"Selon RTE, la consommation d’électricité de la France métropolitaine a atteint 446,2 TWh en 2025.",
+"485 ÷ 446 ≈ 1,09 : les centres de données du monde consomment environ 9 % de plus que toute la France."
+],
+"s": [
+[
+"AIE, « Data centre electricity use surged in 2025… »",
+"https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions"
+],
+[
+"RTE, Bilan électrique 2025, principaux résultats (PDF)",
+"https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf"
+]
+]
+},
+"037": {
+"x": [
+"En 9 heures d’entraînement, le programme AlphaZero de DeepMind a joué 44 millions de parties d’échecs contre lui-même (Silver et al., 2018).",
+"Sur un seul échiquier, à une partie par heure, jour et nuit, il faudrait 44 millions d’heures.",
+"Une année compte environ 8 766 heures : 44 millions ÷ 8 766 ≈ 5 000 ans. C’est la puissance du calcul en parallèle."
+],
+"s": [
+[
+"Silver et al., « A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play », Science (2018)",
+"https://doi.org/10.1126/science.aar6404"
+],
+[
+"Version libre de l’article (arXiv)",
+"https://arxiv.org/abs/1712.01815"
+]
+]
+},
+"041": {
+"x": [
+"En 2025, au Japon, l’institut NICT a fait passer 1,02 pétabit par seconde dans une fibre optique à 19 cœurs, sur l’équivalent de 1 808 km. C’est un record de laboratoire.",
+"1,02 pétabit = 1,02 million de milliards de bits, soit 127,5 téraoctets par seconde. Divisé par 4 Go par film : environ 32 000 films en une seconde.",
+"Avec une connexion à 1 Gbit/s, transférer la même quantité prendrait environ 1 million de secondes, soit près de 12 jours."
+],
+"s": [
+[
+"NICT, communiqué du 29 mai 2025",
+"https://www.nict.go.jp/en/press/2025/05/29-1.html"
+]
+]
+},
+"043": {
+"x": [
+"À 4 heures par jour, 5 jours par semaine et 50 semaines par an : 4 × 5 × 50 = 1 000 heures par an.",
+"10 000 heures, c’est donc dix ans à ce rythme.",
+"Le chiffre de 10 000 heures vient d’études sur la pratique délibérée des experts (Ericsson et al., 1993). C’est un ordre de grandeur, pas un seuil universel : le temps nécessaire varie selon les domaines et les personnes."
+],
+"s": [
+[
+"Ericsson, Krampe et Tesch-Römer, « The role of deliberate practice in the acquisition of expert performance », Psychological Review (1993)",
+"https://doi.org/10.1037/0033-295X.100.3.363"
+]
+]
+},
+"045": {
+"x": [
+"Au repos, un adulte respire environ 15 fois par minute. Par jour : 15 × 1 440 minutes = 21 600 respirations.",
+"Sur 80 ans : 21 600 × 365 × 80 ≈ 630 millions de respirations. C’est un calcul à rythme constant ; le rythme réel varie selon l’âge et l’effort.",
+"À un clic par seconde, jour et nuit, il faudrait environ 20 ans pour les compter. Le rythme est donné par le tronc cérébral, qui l’ajuste au taux de CO₂ dans le sang (Del Negro et al., 2018)."
+],
+"s": [
+[
+"Del Negro, Funk et Feldman, « Breathing matters », Nature Reviews Neuroscience (2018)",
+"https://doi.org/10.1038/s41583-018-0003-6"
+]
+]
+},
+"046": {
+"x": [
+"Le 22 octobre 2017, un seul éclair s’est étendu de l’est du Texas jusque près de Kansas City. L’Organisation météorologique mondiale (OMM) a certifié ce record en 2025 : 829 ± 8 km, mesuré par satellite.",
+"La mesure correspond à la distance entre les deux points les plus éloignés de l’éclair, pas à la longueur de toutes ses branches.",
+"C’est presque la distance Lille–Marseille à vol d’oiseau, environ 835 km."
+],
+"s": [
+[
+"OMM, « WMO certifies megaflash lightning record in USA »",
+"https://wmo.int/media/news/wmo-certifies-megaflash-lightning-record-usa"
+]
+]
+},
+"048": {
+"x": [
+"En Utah, Pando est un clone de peuplier faux-tremble : environ 47 000 troncs qui partagent les mêmes racines et le même ADN. C’est un seul être vivant.",
+"Il couvre 42,6 hectares, soit 426 000 m². Un terrain de foot de 105 × 68 m fait 7 140 m².",
+"426 000 ÷ 7 140 ≈ 60 terrains de foot."
+],
+"s": [
+[
+"DeWoody et al., « “Pando” Lives: Molecular Genetic Evidence of a Giant Aspen Clone in Central Utah », Western North American Naturalist (2008)",
+"https://doi.org/10.3398/1527-0904-68.4.493"
+],
+[
+"Pineau et al., « Mosaic of somatic mutations in one of Earth’s largest organisms, Pando » (prépublication, 2025)",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC11526904/"
+]
+]
+},
+"049": {
+"x": [
+"En IRM, des chercheurs ont repéré des transitions de l’activité cérébrale liées aux changements de pensée : de l’ordre de 6 par minute (Tseng et Poppenk, 2020).",
+"Sur 16 heures d’éveil, soit 960 minutes : 6 × 960 ≈ 5 760, presque 6 000 « coupes » par jour. C’est une extrapolation, pas une mesure sur une journée entière.",
+"Une autre étude, auprès de plus de 11 000 personnes, montre que dans environ 9 relevés sur 10, les participants ressentaient au moins une émotion (Trampe et al., 2015)."
+],
+"s": [
+[
+"Tseng et Poppenk, « Brain meta-state transitions demarcate thoughts across task contexts exposing the mental noise of trait neuroticism », Nature Communications (2020)",
+"https://doi.org/10.1038/s41467-020-17255-9"
+],
+[
+"Trampe, Quoidbach et Taquet, « Emotions in Everyday Life », PLOS ONE (2015)",
+"https://doi.org/10.1371/journal.pone.0145450"
+]
+]
+},
+"051": {
+"x": [
+"Des chercheurs ont posé un capteur à ventouse sur une baleine bleue, le plus grand animal du monde (Goldbogen et al., 2019).",
+"En plongée, son cœur bat 4 à 8 fois par minute, avec un minimum de 2 battements par minute : 60 secondes ÷ 2 = un battement toutes les 30 secondes.",
+"À la surface, il remonte à 25 à 37 battements par minute."
+],
+"s": [
+[
+"Goldbogen et al., « Extreme bradycardia and tachycardia in the world’s largest animal », PNAS (2019)",
+"https://doi.org/10.1073/pnas.1914273116"
+]
+]
+},
+"053": {
+"x": [
+"Le 21 juin 2001, en Australie-Occidentale, la société minière BHP a fait rouler un train de minerai de fer de 682 wagons et 8 locomotives. Il mesurait 7,353 km (Guinness World Records).",
+"On marche à environ 5 km/h : 7,353 ÷ 5 ≈ 1,47 heure.",
+"Il faudrait donc environ 1 h 28 min pour aller de la première locomotive au dernier wagon."
+],
+"s": [
+[
+"Guinness World Records, « Longest freight train »",
+"https://www.guinnessworldrecords.com/world-records/62961-longest-freight-train"
+]
+]
+},
+"054": {
+"x": [
+"Des chercheurs ont daté au carbone 14 le cœur du cristallin de l’œil de 28 requins du Groenland : cette partie de l’œil se forme avant la naissance et ne change plus.",
+"Le plus grand (5,02 m) aurait environ 392 ans, avec une fourchette de 272 à 512 ans (Nielsen et al., 2016). Ce n’est pas une date de naissance exacte.",
+"À cette échelle, une seule vie peut couvrir les travaux de Versailles sous Louis XIV, la Révolution et le premier pas sur la Lune."
+],
+"s": [
+[
+"Nielsen et al., « Eye lens radiocarbon reveals centuries of longevity in the Greenland shark », Science (2016)",
+"https://doi.org/10.1126/science.aaf1703"
+]
+]
+},
+"055": {
+"x": [
+"Le satellite CALIPSO mesure la poussière transportée par le vent. Entre 2007 et 2013, environ 27,7 millions de tonnes de poussière du Sahara sont retombées chaque année sur le bassin amazonien (Yu et al., 2015).",
+"Par jour : 27,7 millions ÷ 365 ≈ 76 000 tonnes. Avec des camions de 20 tonnes : environ 3 800 camions par jour.",
+"Cette poussière apporte du phosphore, un nutriment rare dans les sols de la forêt amazonienne."
+],
+"s": [
+[
+"Yu et al., « The fertilizing role of African dust in the Amazon rainforest », Geophysical Research Letters (2015)",
+"https://doi.org/10.1002/2015GL063040"
+]
+]
+},
+"059": {
+"x": [
+"L’entrée de la grotte Cosquer, près de Marseille, s’ouvre aujourd’hui à 37 m sous la mer (ministère de la Culture).",
+"Avec des étages d’environ 3 m : 37 ÷ 3 ≈ 12 étages sous la mer.",
+"Quand les humains de la préhistoire y ont laissé leurs mains sur la roche, pendant la période glaciaire, la mer était environ 120 à 130 m plus bas qu’aujourd’hui. La grotte n’a pas bougé : c’est la mer qui est montée."
+],
+"s": [
+[
+"Ministère de la Culture, « La grotte Cosquer, 30 années de recherches »",
+"https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/la-direction-regionale-des-affaires-culturelles-drac-provence-alpes-cote-d-azur/service-regional-de-l-archeologie/la-grotte-cosquer-30-annees-de-recherches"
+]
+]
+},
+"060": {
+"x": [
+"Équipées de petits géolocalisateurs, des sternes arctiques ont parcouru en moyenne 70 900 km par an entre le Groenland et l’Antarctique (Egevang et al., 2010).",
+"Comme elles peuvent vivre plus de 30 ans, les auteurs estiment qu’une sterne peut parcourir environ 2,4 millions de km dans sa vie.",
+"Un aller-retour Terre–Lune fait 2 × 384 400 = 768 800 km. 2,4 millions ÷ 768 800 ≈ 3 allers-retours."
+],
+"s": [
+[
+"Egevang et al., « Tracking of Arctic terns Sterna paradisaea reveals longest animal migration », PNAS (2010)",
+"https://doi.org/10.1073/pnas.0909493107"
+]
+]
+},
+"061": {
+"x": [
+"À près de 1 400 m de fond, dans le canyon de Monterey (Californie), une pieuvre Graneledone boreopacifica a été filmée en train de couver ses œufs sans les quitter (Robison et al., 2014).",
+"La couvaison a duré 53 mois, soit 4 ans et 5 mois : la plus longue connue de tout le règne animal.",
+"Un enfant entré en petite section serait déjà en CE1 à l’éclosion."
+],
+"s": [
+[
+"Robison et al., « Deep-Sea Octopus (Graneledone boreopacifica) Conducts the Longest-Known Egg-Brooding Period of Any Animal », PLOS ONE (2014)",
+"https://doi.org/10.1371/journal.pone.0103437"
+]
+]
+},
+"062": {
+"x": [
+"Le cercope des prés (Philaenus spumarius) mesure environ 6 mm et peut sauter jusqu’à 70 cm de haut (Burrows, 2003).",
+"70 cm ÷ 6 mm ≈ 115 fois la longueur de son corps.",
+"À la même échelle, Oscar (1,80 m) s’élèverait à 1,80 × 115 ≈ 207 m : à 3 m du toit de la tour Montparnasse (210 m)."
+],
+"s": [
+[
+"Burrows, « Froghopper insects leap to new heights », Nature (2003)",
+"https://doi.org/10.1038/424509a"
+]
+]
+},
+"063": {
+"x": [
+"L’araignée de Darwin (Caerostris darwini), à Madagascar, tisse la soie la plus résistante connue : environ 1,65 GPa à la rupture (Agnarsson et al., 2010).",
+"Un fil plein de 5 mm de diamètre a une section d’environ 19,6 mm². 19,6 mm² × 1,65 GPa ≈ 32 000 newtons, soit le poids d’environ 3,3 tonnes.",
+"Le film retient volontairement une valeur plus prudente, « plus de 2,7 tonnes ». C’est un calcul théorique, pas un essai de levage."
+],
+"s": [
+[
+"Agnarsson, Kuntner et Blackledge, « Bioprospecting Finds the Toughest Biological Material: Extraordinary Silk from a Giant Riverine Orb Spider », PLOS ONE (2010)",
+"https://doi.org/10.1371/journal.pone.0011234"
+]
+]
+},
+"064": {
+"x": [
+"Avec une paille, on ne peut pas aspirer l’eau à plus d’environ 10 m de haut : au-delà, la pression de l’air ne suffit plus à pousser l’eau.",
+"Les séquoias de Californie (Sequoia sempervirens) dépassent pourtant 110 m. Avec des étages de 3 m : 110 ÷ 3 ≈ 37 étages.",
+"Ils ne poussent pas l’eau : l’évaporation dans les aiguilles la tire vers le haut, en colonnes continues dans le bois (Koch et al., 2004)."
+],
+"s": [
+[
+"Koch et al., « The limits to tree height », Nature (2004)",
+"https://doi.org/10.1038/nature02417"
+]
+]
+},
+"065": {
+"x": [
+"L’ADN, qui porte l’information génétique du vivant, peut aussi servir de mémoire numérique : les 0 et les 1 des fichiers sont traduits dans son alphabet de quatre lettres, A, C, G et T.",
+"En théorie, la densité maximale est d’environ 450 millions de To par gramme d’ADN (CNRS). Pour 100 g, le poids d’une tablette de chocolat : 450 millions × 100 = 45 milliards de To, soit 45 zettaoctets (1 Zo = 1 milliard de To).",
+"IDC estime la capacité de stockage installée dans le monde à environ 13 Zo en 2026. 45 ÷ 13 ≈ 3,5 : la tablette contiendrait plus de trois fois tout ce que le monde peut stocker. C’est une capacité théorique : écrire dans l’ADN reste aujourd’hui lent et coûteux. En France, deux textes historiques, la Déclaration des droits de l’homme et du citoyen (1789) et la Déclaration des droits de la femme et de la citoyenne d’Olympe de Gouges (1791), ont été encodés dans de l’ADN et déposés aux Archives nationales en novembre 2021."
+],
+"s": [
+[
+"Ministère de la Culture, CNRS et Sorbonne Université, livret « Stockage de données sur ADN » (2021)",
+"https://www.culture.gouv.fr/Media/Medias-creation-rapide/Livret-ADN-DDHC.pdf"
+],
+[
+"Archives nationales, « Encoded in DNA »",
+"https://www.archives-nationales.culture.gouv.fr/en/encoded-dna"
+],
+[
+"IDC, « Beyond the Prompt: The Hidden Data and Storage Implications of Generative AI »",
+"https://www.idc.com/resource-center/blog/beyond-the-prompt-the-hidden-data-and-storage-implications-of-generative-ai/"
+]
+]
+},
+"067": {
+"x": [
+"Le lac Baïkal, en Sibérie, est le plus grand lac d’eau douce du monde par son volume : environ 23 615 km³ d’eau, selon la carte bathymétrique établie par le projet international INTAS (2002, publiée en 2006). C’est aussi le lac le plus profond du monde, avec 1 642 m.",
+"La France métropolitaine couvre environ 543 940 km² (superficie cadastrale publiée par l’Insee). On imagine ce territoire parfaitement plat et on y étale toute l’eau du lac de façon uniforme.",
+"Épaisseur = volume ÷ surface : 23 615 km³ ÷ 543 940 km² ≈ 0,0434 km, soit environ 43,4 m. Avec environ 3 m par étage, cela correspond à un immeuble d’environ 14 étages. Avec la superficie de l’IGN, un peu plus grande (551 695 km²), on obtiendrait environ 42,8 m : l’ordre de grandeur ne change pas."
+],
+"s": [
+[
+"Guinness World Records, « Largest freshwater lake by volume » (Baïkal, 23 615 km³)",
+"https://www.guinnessworldrecords.com/world-records/largest-freshwater-lake-by-volume"
+],
+[
+"Guinness World Records, « Deepest lake » (1 642 m)",
+"https://www.guinnessworldrecords.com/world-records/deepest-lake"
+],
+[
+"GFZ Potsdam, « A new bathymetric map of Lake Baikal » (projet INTAS 99-1669)",
+"https://datapub.gfz-potsdam.de/download/10.1594.GFZ.SDDB.1100/description.html"
+],
+[
+"Observatoire des territoires, superficie cadastrale (Insee)",
+"https://www.observatoire-des-territoires.gouv.fr/superficie-cadastrale"
+]
+],
+"n": "La superficie de l’Insee est cadastrale (elle exclut les grands lacs et estuaires). Avec celle de l’IGN, on obtient 42,8 m : le « plus de 43 m » dépend donc de la surface choisie, l’ordre de grandeur reste le même."
+},
+"068": {
+"x": [
+"L’expédition commandée par Fernand de Magellan quitte le port de Sanlúcar de Barrameda le 20 septembre 1519. Magellan meurt aux Philippines en 1521 ; c’est Juan Sebastián Elcano qui ramène la nef Victoria, avec 18 hommes à bord, au point de départ le 6 septembre 1522 : c’est le premier tour du monde. Entre ces deux dates, il s’écoule 1 082 jours.",
+"La Station spatiale internationale fait le tour de la Terre en 90 à 93 minutes selon son altitude, soit environ 15,5 à 15,9 orbites par jour (NASA). Le « 90 minutes, le temps d’un match de football » est donc un arrondi.",
+"Calcul : 1 082 jours × 15,5 orbites par jour ≈ 16 800 orbites ; avec 15,9 orbites par jour, on atteindrait environ 17 200. « Près de 17 000 orbites » reste dans cette fourchette."
+],
+"s": [
+[
+"Ministère espagnol de la Défense, « V Centenario de la primera vuelta al mundo » (départ le 20 septembre 1519, retour le 6 septembre 1522)",
+"https://www.defensa.gob.es/agredwas/en/novedades/2019/09/listado/V_CENTENARIO_DE_LA_PRIMERA_VUELTA_AL_MUNDO.html"
+],
+[
+"NASA, Earth Observatory / JSC, « Space Station Orbit Tutorial » (orbite de 90 à 93 minutes, 15,5 à 15,9 orbites par jour)",
+"https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm"
+],
+[
+"NASA, « Space Station Facts and Figures »",
+"https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+]
+],
+"n": "Le nombre exact d’orbites dépend de l’altitude de la station, qui varie. Le film retient l’estimation basse de 15,5 orbites par jour, soit environ 16 800 orbites."
+},
+"069": {
+"x": [
+"Une étude publiée en 2022 a rassemblé 489 travaux menés sur tous les continents pour estimer le nombre de fourmis sur Terre : environ 19,8 × 10¹⁵, à 5 × 10¹⁵ près, soit près de 20 millions de milliards (Schultheiss et al., PNAS). Les auteurs qualifient eux-mêmes cette estimation de prudente.",
+"On suppose, pour l’image, que chaque fourmi mesure 5 mm. Bout à bout : 19,8 × 10¹⁵ × 5 mm = 9,9 × 10¹⁶ mm, soit 9,9 × 10¹³ m, ou environ 99 milliards de km : près de 100 milliards de km.",
+"Le tour de la Terre à l’équateur fait 40 075 km (NASA). 99 milliards ÷ 40 075 ≈ 2,47 millions : environ 2,5 millions de tours."
+],
+"s": [
+[
+"Schultheiss et al., « The abundance, biomass, and distribution of ants on Earth », PNAS (2022)",
+"https://doi.org/10.1073/pnas.2201550119"
+],
+[
+"NASA, Earth Fact Sheet (circonférence équatoriale)",
+"https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+]
+],
+"n": "La longueur de 5 mm est une hypothèse illustrative : la taille des fourmis varie beaucoup d’une espèce à l’autre. Avec la marge de l’estimation (± 5 × 10¹⁵ fourmis), la file irait d’environ 74 à 124 milliards de km."
+}
+}

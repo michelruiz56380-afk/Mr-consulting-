@@ -1,0 +1,126 @@
+{
+ "id": "001",
+ "url": "https://oscar-odg.fr/episodes/001-un-million-un-milliard/",
+ "titre": "Un million, un milliard",
+ "theme": "Nombres et argent",
+ "disciplines": "Mathématiques · Physique-chimie",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Un million de secondes ≈ 12 jours. Un milliard de secondes ≈ 32 ans. Le milliard est mille fois plus grand que le million.",
+ "accroche": "« Million » et « milliard » ne diffèrent que d’une lettre, et on les confond souvent dans les conversations. Pourtant, entre les deux, il y a la même distance qu’entre douze jours de vacances et toute une vie d’adulte. Comment se représenter des nombres aussi grands ?",
+ "objectifs": [
+  "Écrire un million, un milliard et mille milliards en chiffres et avec les puissances de 10.",
+  "Convertir des secondes en jours et en années.",
+  "Comprendre ce que signifie « mille fois plus grand ».",
+  "Connaître les préfixes kilo, méga et giga.",
+  "Savoir comment est définie la seconde aujourd’hui."
+ ],
+ "cours": [
+  {
+   "t": "1. Des nombres qui se ressemblent",
+   "p": "Un million s’écrit 1 000 000 : six zéros, soit 10⁶. Un milliard s’écrit 1 000 000 000 : neuf zéros, soit 10⁹. Il faut donc mille millions pour faire un milliard. Et mille milliards, 10¹², c’est encore mille fois plus. À chaque fois qu’on ajoute trois zéros, on multiplie par mille."
+  },
+  {
+   "t": "2. Le temps comme règle graduée",
+   "p": "Il est difficile d’imaginer un million d’objets. Le temps aide : on sait ce que représente un jour ou une année. Une journée compte 24 × 60 × 60 = 86 400 secondes, une année environ 31,56 millions de secondes. En comptant une seconde à la fois, un million de secondes passe en moins de 12 jours, un milliard en près de 32 ans."
+  },
+  {
+   "t": "3. Les préfixes des grands nombres",
+   "p": "Les scientifiques utilisent des préfixes pour ne pas écrire tous les zéros : kilo (k) signifie mille, 10³ ; méga (M), un million, 10⁶ ; giga (G), un milliard, 10⁹ ; téra (T), mille milliards, 10¹². Un kilomètre fait mille mètres, un gigaoctet un milliard d’octets. Ces préfixes sont fixés par le Système international d’unités."
+  },
+  {
+   "t": "4. Qu’est-ce qu’une seconde ?",
+   "p": "Pendant longtemps, la seconde était définie comme une fraction du jour. Aujourd’hui, elle est définie grâce aux atomes : une seconde correspond exactement à 9 192 631 770 oscillations d’un rayonnement émis par l’atome de césium 133. Les horloges atomiques qui utilisent cette définition sont d’une précision extrême."
+  }
+ ],
+ "reperes": [
+  [
+   "10⁶",
+   "un million : 1 000 000"
+  ],
+  [
+   "10⁹",
+   "un milliard : 1 000 000 000"
+  ],
+  [
+   "86 400",
+   "secondes dans une journée"
+  ],
+  [
+   "≈ 31,56 millions",
+   "de secondes dans une année"
+  ],
+  [
+   "≈ 12 jours",
+   "pour un million de secondes"
+  ],
+  [
+   "≈ 32 ans",
+   "pour un milliard de secondes"
+  ]
+ ],
+ "calcul": [
+  "Une journée compte 86 400 secondes. Un million de secondes ÷ 86 400 ≈ 11,6 jours : environ 12 jours.",
+  "Une année compte environ 31,56 millions de secondes. Un milliard de secondes ÷ 31,56 millions ≈ 31,7 ans : environ 32 ans.",
+  "Un milliard, c’est donc mille fois un million : 12 jours d’un côté, toute une vie d’adulte de l’autre."
+ ],
+ "limites": "Le calcul compte une année moyenne de 365,25 jours, années bissextiles comprises. Les résultats sont arrondis : un million de secondes font exactement 11 jours, 13 heures, 46 minutes et 40 secondes.",
+ "activites": [
+  {
+   "q": "Écriture. Écris un million, un milliard et mille milliards avec des puissances de 10.",
+   "r": "10⁶, 10⁹ et 10¹²."
+  },
+  {
+   "q": "Conversion. Combien d’heures représente un million de secondes ?",
+   "r": "1 000 000 ÷ 3 600 ≈ 278 heures."
+  },
+  {
+   "q": "Calcul. Combien de temps faudrait-il pour compter jusqu’à mille milliards, à un nombre par seconde ?",
+   "r": "1 000 000 000 000 ÷ 31 560 000 ≈ 31 700 ans."
+  },
+  {
+   "q": "Comparaison. Une personne gagne 2 000 € par mois. Combien d’années lui faudrait-il pour gagner un milliard d’euros, sans rien dépenser ?",
+   "r": "Par an : 24 000 €. 1 000 000 000 ÷ 24 000 ≈ 41 700 ans."
+  },
+  {
+   "q": "Préfixes. Un disque dur affiche 2 To. Combien d’octets cela fait-il ?",
+   "r": "2 × 10¹² octets, soit 2 000 milliards d’octets."
+  },
+  {
+   "q": "Vrai ou faux ? « Un milliard, c’est environ deux fois un million, puisqu’il n’y a qu’une lettre de différence. »",
+   "r": "Faux. Un milliard vaut mille millions."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Million",
+   "1 000 000, soit 10⁶."
+  ],
+  [
+   "Milliard",
+   "1 000 000 000, soit mille millions, ou 10⁹."
+  ],
+  [
+   "Puissance de 10",
+   "notation qui indique le nombre de zéros : 10⁶ = un 1 suivi de six zéros."
+  ],
+  [
+   "Préfixe",
+   "élément placé devant une unité pour la multiplier : kilo, méga, giga, téra."
+  ],
+  [
+   "Horloge atomique",
+   "horloge qui mesure le temps à partir des oscillations d’atomes."
+  ]
+ ],
+ "sources": [
+  [
+   "BIPM, « Second » : définition de la seconde par la fréquence du césium 133",
+   "https://www.bipm.org/en/si-base-units/second"
+  ],
+  [
+   "BIPM, préfixes du Système international d’unités",
+   "https://www.bipm.org/en/measurement-units/si-prefixes"
+  ]
+ ]
+}

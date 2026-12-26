@@ -1,0 +1,138 @@
+{
+ "id": "067",
+ "url": "https://oscar-odg.fr/episodes/067-le-lac-qui-pourrait-recouvrir-la-france/",
+ "titre": "Le lac qui pourrait recouvrir la France",
+ "theme": "Terre et océans",
+ "disciplines": "Géographie · Sciences de la vie et de la Terre · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "23 615 km³ d’eau ÷ 543 940 km² ≈ 43 m : le lac Baïkal recouvrirait toute la France d’une couche d’eau de 43 m.",
+ "accroche": "Sur une carte, le lac Baïkal ressemble à un long croissant bleu au cœur de la Sibérie. Sa surface ne dit rien de ce qu’il cache : une profondeur et un volume d’eau douce hors du commun. Comment mesurer un lac, et que représente vraiment son volume ?",
+ "objectifs": [
+  "Distinguer surface, profondeur et volume.",
+  "Convertir des volumes : kilomètres cubes, mètres cubes et litres.",
+  "Calculer une épaisseur à partir d’un volume et d’une surface.",
+  "Connaître les records du lac Baïkal.",
+  "Comprendre pourquoi l’eau douce liquide est une ressource précieuse."
+ ],
+ "cours": [
+  {
+   "t": "1. Le lac des records",
+   "p": "Le lac Baïkal se trouve en Sibérie, en Russie. C’est le lac le plus profond du monde, avec 1 642 m, et celui qui contient le plus d’eau douce : environ 23 615 km³. Il est aussi très ancien, environ 25 millions d’années, et abrite une extraordinaire diversité d’espèces endémiques, c’est-à-dire qu’on ne trouve nulle part ailleurs. Il est inscrit au patrimoine mondial de l’UNESCO depuis 1996."
+  },
+  {
+   "t": "2. Surface, profondeur, volume",
+   "p": "La surface d’un lac se mesure en kilomètres carrés (km²), sa profondeur en mètres, son volume en kilomètres cubes (km³). Un kilomètre cube, c’est un cube de 1 km de côté : 1 milliard de mètres cubes, ou 1 000 milliards de litres. Le Baïkal contient donc environ 23 615 milliards de mètres cubes d’eau. Un lac peut avoir une surface modeste et un volume énorme s’il est très profond : c’est le cas du Baïkal."
+  },
+  {
+   "t": "3. Comment mesure-t-on un lac ?",
+   "p": "On ne peut pas vider un lac pour le mesurer. On relève sa profondeur en un très grand nombre de points afin de dresser une carte du fond, appelée carte bathymétrique. À partir de cette carte, on calcule le volume d’eau. La valeur de 23 615 km³ vient de la carte bathymétrique établie par un projet scientifique international, publiée en 2006."
+  },
+  {
+   "t": "4. Un cinquième de l’eau douce liquide de la planète",
+   "p": "La plus grande partie de l’eau de la Terre est salée, et une grande partie de l’eau douce est gelée dans les glaces. Le Baïkal contient à lui seul environ 20 % de l’eau douce non gelée de la planète. C’est une réserve d’une importance mondiale, ce qui explique sa protection par l’UNESCO."
+  }
+ ],
+ "reperes": [
+  [
+   "23 615 km³",
+   "d’eau douce dans le lac Baïkal"
+  ],
+  [
+   "1 642 m",
+   "profondeur maximale, record du monde"
+  ],
+  [
+   "≈ 20 %",
+   "de l’eau douce non gelée de la planète"
+  ],
+  [
+   "≈ 25 millions",
+   "d’années : l’âge du lac"
+  ],
+  [
+   "1996",
+   "inscription au patrimoine mondial de l’UNESCO"
+  ],
+  [
+   "≈ 43 m",
+   "d’eau sur toute la France métropolitaine"
+  ]
+ ],
+ "calcul": [
+  "Le lac Baïkal, en Sibérie, est le plus grand lac d’eau douce du monde par son volume : environ 23 615 km³ d’eau, selon la carte bathymétrique établie par le projet international INTAS (2002, publiée en 2006). C’est aussi le lac le plus profond du monde, avec 1 642 m.",
+  "La France métropolitaine couvre environ 543 940 km² (superficie cadastrale publiée par l’Insee). On imagine ce territoire parfaitement plat et on y étale toute l’eau du lac de façon uniforme.",
+  "Épaisseur = volume ÷ surface : 23 615 km³ ÷ 543 940 km² ≈ 0,0434 km, soit environ 43,4 m. Avec environ 3 m par étage, cela correspond à un immeuble d’environ 14 étages. Avec la superficie de l’IGN, un peu plus grande (551 695 km²), on obtiendrait environ 42,8 m : l’ordre de grandeur ne change pas."
+ ],
+ "limites": "Le calcul imagine une France parfaitement plate, sans relief ni écoulement, et étale l’eau de façon uniforme. La superficie de l’Insee est cadastrale (elle exclut les grands lacs et estuaires). Avec celle de l’IGN, on obtient 42,8 m : le « plus de 43 m » dépend donc de la surface choisie, l’ordre de grandeur reste le même.",
+ "activites": [
+  {
+   "q": "Conversion. Exprime le volume du lac Baïkal, 23 615 km³, en mètres cubes puis en litres.",
+   "r": "1 km³ = 10⁹ m³, donc 23 615 km³ ≈ 2,36 × 10¹³ m³. 1 m³ = 1 000 L, donc environ 2,36 × 10¹⁶ litres."
+  },
+  {
+   "q": "Calcul. Vérifie l’épaisseur d’eau sur la France : 23 615 km³ répartis sur 543 940 km².",
+   "r": "23 615 ÷ 543 940 ≈ 0,0434 km, soit environ 43,4 m."
+  },
+  {
+   "q": "Représentation. Avec environ 3 m par étage, combien d’étages représente cette hauteur d’eau ?",
+   "r": "43,4 ÷ 3 ≈ 14 étages."
+  },
+  {
+   "q": "Sensibilité. Avec la superficie de l’IGN, 551 695 km², quelle épaisseur obtient-on ?",
+   "r": "23 615 ÷ 551 695 ≈ 0,0428 km, soit environ 42,8 m : l’ordre de grandeur ne change pas."
+  },
+  {
+   "q": "Pour aller plus loin. Combien de temps faudrait-il pour vider le lac avec un débit de 1 000 m³ par seconde ?",
+   "r": "2,36 × 10¹³ m³ ÷ 1 000 m³/s ≈ 2,36 × 10¹⁰ s. Une année compte environ 3,16 × 10⁷ s : il faudrait environ 750 ans."
+  },
+  {
+   "q": "Vrai ou faux ? « Le lac Baïkal est le lac le plus étendu du monde. »",
+   "r": "Faux. Ses records sont sa profondeur et son volume d’eau douce, pas sa surface."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Volume",
+   "place occupée par un objet ; pour un lac, la quantité d’eau qu’il contient."
+  ],
+  [
+   "Kilomètre cube (km³)",
+   "volume d’un cube de 1 km de côté, soit 1 milliard de m³."
+  ],
+  [
+   "Carte bathymétrique",
+   "carte qui représente les profondeurs d’un lac ou d’un océan."
+  ],
+  [
+   "Eau douce",
+   "eau peu salée, comme celle des lacs, des rivières et des glaces."
+  ],
+  [
+   "Espèce endémique",
+   "espèce vivante qu’on ne trouve que dans une région précise."
+  ]
+ ],
+ "sources": [
+  [
+   "Guinness World Records, « Largest freshwater lake by volume » (Baïkal, 23 615 km³)",
+   "https://www.guinnessworldrecords.com/world-records/largest-freshwater-lake-by-volume"
+  ],
+  [
+   "Guinness World Records, « Deepest lake » (1 642 m)",
+   "https://www.guinnessworldrecords.com/world-records/deepest-lake"
+  ],
+  [
+   "GFZ Potsdam, « A new bathymetric map of Lake Baikal » (projet INTAS 99-1669)",
+   "https://datapub.gfz-potsdam.de/download/10.1594.GFZ.SDDB.1100/description.html"
+  ],
+  [
+   "Observatoire des territoires, superficie cadastrale (Insee)",
+   "https://www.observatoire-des-territoires.gouv.fr/superficie-cadastrale"
+  ],
+  [
+   "IUCN, « Lake Baikal marks 30 years of World Heritage status » : inscription en 1996, environ 25 millions d’années, environ 20 % de l’eau douce non gelée, espèces endémiques",
+   "https://iucn.org/news/202612/lake-baikal-marks-30-years-world-heritage-status-foundation-celebrates-decade"
+  ]
+ ]
+}

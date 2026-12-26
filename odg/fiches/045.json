@@ -1,0 +1,140 @@
+{
+ "id": "045",
+ "titre": "630 millions de respirations",
+ "theme": "Le corps humain",
+ "disciplines": "Sciences de la vie et de la Terre · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "15 respirations par minute × 1 440 minutes × 365 jours × 80 ans ≈ 630 millions de respirations",
+ "accroche": "Nous respirons sans y penser, jour et nuit, depuis notre premier cri. En une vie, cela représente des centaines de millions de mouvements. Comment fonctionne cette machine qui ne s’arrête jamais ?",
+ "objectifs": [
+  "Décrire le trajet de l’air, du nez jusqu’aux alvéoles pulmonaires.",
+  "Expliquer comment le diaphragme fait entrer l’air dans les poumons.",
+  "Comprendre que le sang reçoit le dioxygène et rejette le dioxyde de carbone dans les poumons.",
+  "Savoir que c’est surtout le taux de dioxyde de carbone dans le sang qui règle notre rythme respiratoire.",
+  "Faire un calcul d’ordre de grandeur et en connaître les limites."
+ ],
+ "cours": [
+  {
+   "t": "1. Le trajet de l’air",
+   "p": "L’air entre par le nez ou la bouche, passe par le pharynx puis le larynx, et descend dans la trachée. Celle-ci se divise en deux bronches, une pour chaque poumon. Les bronches se ramifient comme les branches d’un arbre, en bronchioles de plus en plus fines, qui se terminent par de minuscules sacs : les alvéoles pulmonaires. Les deux poumons d’un adulte en comptent plusieurs centaines de millions."
+  },
+  {
+   "t": "2. Inspirer et expirer",
+   "p": "Les poumons n’ont pas de muscle pour se gonfler eux-mêmes. Le muscle principal de l’inspiration est le diaphragme, une grande lame musculaire en forme de dôme sous les poumons. Quand il se contracte, il s’abaisse : le volume de la cage thoracique augmente et l’air entre. Au repos, l’expiration est passive : le diaphragme se relâche, remonte, et l’air ressort. Pendant un effort, d’autres muscles aident à expirer plus vite."
+  },
+  {
+   "t": "3. Les échanges gazeux",
+   "p": "L’air que nous inspirons contient environ 21 % de dioxygène (O₂) et environ 0,04 % de dioxyde de carbone (CO₂). Dans les alvéoles, la paroi qui sépare l’air du sang est extrêmement fine. Le dioxygène passe de l’air vers le sang, et le dioxyde de carbone produit par nos cellules passe du sang vers l’air. L’air expiré est donc appauvri en dioxygène et enrichi en dioxyde de carbone. Toutes les alvéoles réunies offrent une surface d’échange de plus de 100 m², celle d’un grand appartement, repliée dans notre thorax."
+  },
+  {
+   "t": "4. Qui décide du rythme ?",
+   "p": "Nous ne pensons pas à respirer : c’est un centre respiratoire situé à la base du cerveau, dans le tronc cérébral, qui commande le diaphragme en permanence. Contrairement à une idée répandue, le signal le plus puissant n’est pas le manque de dioxygène mais l’excès de dioxyde de carbone dans le sang : quand il augmente, par exemple pendant un effort, nous respirons plus vite et plus profondément."
+  }
+ ],
+ "reperes": [
+  [
+   "12 à 20",
+   "respirations par minute pour un adulte au repos"
+  ],
+  [
+   "≈ 21 600",
+   "respirations par jour à 15 par minute"
+  ],
+  [
+   "≈ 630 millions",
+   "respirations en 80 ans, à rythme constant"
+  ],
+  [
+   "> 100 m²",
+   "de surface d’échange dans les alvéoles"
+  ],
+  [
+   "≈ 21 %",
+   "de dioxygène dans l’air que nous inspirons"
+  ],
+  [
+   "≈ 0,04 %",
+   "de dioxyde de carbone dans l’air ambiant (environ 420 ppm)"
+  ]
+ ],
+ "calcul": [
+  "Par minute : environ 15 respirations au repos (la fourchette normale va de 12 à 20).",
+  "Par jour : 15 × 60 minutes × 24 heures = 15 × 1 440 = 21 600 respirations.",
+  "Par an : 21 600 × 365 ≈ 7,9 millions de respirations.",
+  "En 80 ans : 7,9 millions × 80 ≈ 630 millions de respirations.",
+  "Pour se représenter ce nombre : à un clic par seconde, jour et nuit, il faudrait environ 20 ans pour compter jusqu’à 630 millions."
+ ],
+ "limites": "Ce calcul suppose un rythme constant pendant toute une vie. En réalité, le rythme change : il est plus rapide chez le nourrisson et l’enfant, et il augmente pendant l’effort. Le résultat est donc un ordre de grandeur : quelques centaines de millions, pas un nombre exact.",
+ "activites": [
+  {
+   "q": "Expérience. Assis au calme, compte tes respirations pendant une minute (une inspiration + une expiration = une respiration). Compare ton résultat à la fourchette de 12 à 20.",
+   "r": "Le résultat varie d’une personne à l’autre. Il est souvent un peu plus élevé chez les plus jeunes. Si l’on compte juste après un effort, le rythme est plus rapide : c’est l’effet du CO₂ produit par les muscles."
+  },
+  {
+   "q": "Calcul. Une personne respire 18 fois par minute. Combien de respirations fait-elle en une journée ? Et en une année ?",
+   "r": "18 × 1 440 = 25 920 respirations par jour. 25 920 × 365 ≈ 9,5 millions par an."
+  },
+  {
+   "q": "Ordre de grandeur. Refais le calcul de l’épisode pour ton âge actuel, avec ton propre rythme mesuré.",
+   "r": "Exemple pour 12 ans à 18 respirations par minute : 25 920 × 365 × 12 ≈ 113,5 millions, soit plus de 110 millions de respirations."
+  },
+  {
+   "q": "Vrai ou faux ? « Au repos, on expire en contractant le diaphragme. »",
+   "r": "Faux. Au repos, l’expiration est passive : le diaphragme se relâche et l’air ressort. C’est l’inspiration qui demande une contraction."
+  },
+  {
+   "q": "Vrai ou faux ? « C’est surtout le manque de dioxygène qui nous pousse à respirer. »",
+   "r": "Faux. Le stimulus le plus fort est l’augmentation du dioxyde de carbone dans le sang."
+  },
+  {
+   "q": "Réflexion. Pourquoi le chiffre de 630 millions n’est-il pas le nombre exact de respirations d’une vie ?",
+   "r": "Parce que le rythme n’est pas constant : il dépend de l’âge, de l’effort, du sommeil, de la santé. Le calcul donne un ordre de grandeur."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Alvéole pulmonaire",
+   "minuscule sac au bout des bronchioles, où se font les échanges entre l’air et le sang."
+  ],
+  [
+   "Diaphragme",
+   "muscle en forme de dôme situé sous les poumons, principal muscle de l’inspiration."
+  ],
+  [
+   "Échanges gazeux",
+   "passage du dioxygène de l’air vers le sang et du dioxyde de carbone du sang vers l’air."
+  ],
+  [
+   "Tronc cérébral",
+   "partie du système nerveux à la base du cerveau, qui commande la respiration automatique."
+  ],
+  [
+   "Ordre de grandeur",
+   "valeur approchée qui donne une idée de la taille d’un nombre, à une puissance de 10 près."
+  ]
+ ],
+ "sources": [
+  [
+   "MSD Manual (version grand public), « Control of Breathing » : rythme de 12 à 20 respirations par minute, rôle du diaphragme, expiration passive au repos, rôle du CO₂",
+   "https://www.msdmanuals.com/home/lung-and-airway-disorders/biology-of-the-lungs-and-airways/control-of-breathing"
+  ],
+  [
+   "MSD Manual (version grand public), « Overview of the Respiratory System » : surface des alvéoles supérieure à 100 m²",
+   "https://www.msdmanuals.com/home/lung-and-airway-disorders/biology-of-the-lungs-and-airways/overview-of-the-respiratory-system"
+  ],
+  [
+   "Del Negro, Funk et Feldman, « Breathing matters », Nature Reviews Neuroscience (2018) : commande de la respiration par le tronc cérébral",
+   "https://doi.org/10.1038/s41583-018-0003-6"
+  ],
+  [
+   "Ochs et al., « The number of alveoli in the human lung », American Journal of Respiratory and Critical Care Medicine (2004) : plusieurs centaines de millions d’alvéoles",
+   "https://doi.org/10.1164/rccm.200308-1107OC"
+  ],
+  [
+   "NOAA Global Monitoring Laboratory, concentration mondiale de CO₂ dans l’atmosphère (environ 420 ppm)",
+   "https://gml.noaa.gov/ccgg/trends/global.html"
+  ]
+ ],
+ "url": "https://oscar-odg.fr/episodes/045-630-millions-de-respirations/"
+}

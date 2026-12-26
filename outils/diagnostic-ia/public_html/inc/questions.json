@@ -1,0 +1,683 @@
+{
+ "enseignants": {
+  "titre": "Enseignants, enseignants-chercheurs et doctorants",
+  "meta": "20 questions • Durée estimée : 12 à 15 minutes",
+  "intro": "Dans le cadre du futur dispositif de formation à l’intelligence artificielle de l’Efrei, nous souhaitons mieux connaître vos pratiques, votre niveau de maîtrise, vos difficultés et vos attentes. Ce questionnaire n’est pas un test de connaissances. Il permettra de construire des formations adaptées à votre activité.",
+  "items": [
+   {
+    "sec": "A. Profil et usages de l’intelligence artificielle"
+   },
+   {
+    "id": "q01",
+    "n": "01",
+    "t": "Dans quelle discipline exercez-vous principalement votre activité ?",
+    "type": "multi",
+    "req": true,
+    "o": [
+     "Intelligence artificielle et machine learning",
+     "Informatique et développement logiciel",
+     "Data science",
+     "Cybersécurité",
+     "Réseaux et infrastructures",
+     "Cloud computing",
+     "Mathématiques",
+     "Physique",
+     "Électronique",
+     "Automatique et automatisme",
+     "Robotique et systèmes embarqués",
+     "Sciences de l’ingénieur",
+     "Management et gestion",
+     "Marketing et communication",
+     "Sciences humaines et sociales",
+     "Langues",
+     "Autre"
+    ]
+   },
+   {
+    "id": "q02",
+    "n": "02",
+    "t": "À quelle fréquence utilisez-vous l’intelligence artificielle générative ?",
+    "type": "single",
+    "o": [
+     "Jamais",
+     "Occasionnellement",
+     "Plusieurs fois par semaine",
+     "Quotidiennement, moins de 30 minutes",
+     "Quotidiennement, entre 30 minutes et 1 heure",
+     "Quotidiennement, entre 1 et 2 heures",
+     "Quotidiennement, entre 2 et 4 heures",
+     "Quotidiennement, plus de 4 heures"
+    ],
+    "req": true
+   },
+   {
+    "id": "q03",
+    "n": "03",
+    "t": "Comment évaluez-vous votre niveau de maîtrise de l’intelligence artificielle ?",
+    "type": "single",
+    "o": [
+     "Novice : je n’ai aucune pratique.",
+     "Débutant : je réalise des demandes simples.",
+     "Intermédiaire : je suis autonome dans mes usages courants.",
+     "Avancé : je maîtrise plusieurs outils et fonctionnalités avancées.",
+     "Expert : je conçois des solutions, des agents ou des automatisations."
+    ],
+    "req": true
+   },
+   {
+    "id": "q04",
+    "n": "04",
+    "t": "Quels outils d’intelligence artificielle utilisez-vous à titre personnel et professionnel ?",
+    "type": "matrix_multi",
+    "rows": [
+     "ChatGPT",
+     "Microsoft Copilot",
+     "Claude",
+     "Google Gemini",
+     "NotebookLM",
+     "Le Chat – Mistral AI",
+     "Perplexity",
+     "DeepSeek",
+     "Grok",
+     "Mammouth AI",
+     "Autres"
+    ],
+    "cols": [
+     "Personnel",
+     "Professionnel",
+     "Aucun usage"
+    ],
+    "h": "Cochez les réponses correspondantes."
+   },
+   {
+    "id": "q05",
+    "n": "05",
+    "t": "De quels types d’accès aux outils d’intelligence artificielle disposez-vous ?",
+    "type": "multi",
+    "o": [
+     "Versions gratuites",
+     "Abonnements payants à titre personnel",
+     "Licences fournies par l’Efrei",
+     "Accès à des modèles via une API",
+     "Modèles installés localement ou sur un serveur privé",
+     "Je ne connais pas le type de licence dont je dispose.",
+     "Aucun"
+    ]
+   },
+   {
+    "sec": "B. Perception, difficultés et limites"
+   },
+   {
+    "id": "q06",
+    "n": "06",
+    "t": "Si vous n’utilisez pas ou très peu l’intelligence artificielle, quelles en sont les raisons ?",
+    "type": "multi",
+    "o": [
+     "Je ne sais pas par où commencer.",
+     "Je manque de compétences.",
+     "Je manque de temps.",
+     "Je ne vois pas l’intérêt pour mon activité.",
+     "Je ne fais pas confiance aux résultats.",
+     "Je ne dispose pas des outils ou licences nécessaires.",
+     "Je crains pour la sécurité et la confidentialité des données.",
+     "Je ne connais pas les règles d’utilisation.",
+     "J’ai des réserves éthiques ou environnementales.",
+     "Mes premières expériences ont été décevantes.",
+     "Autre",
+     "Non concerné"
+    ]
+   },
+   {
+    "id": "q07",
+    "n": "07",
+    "t": "Qu’est-ce qui vous agace, vous frustre ou vous semble limité dans l’utilisation de l’intelligence artificielle ? Pourquoi ?",
+    "type": "text"
+   },
+   {
+    "id": "q08",
+    "n": "08",
+    "t": "À l’inverse, qu’est-ce que vous trouvez particulièrement utile, impressionnant ou enthousiasmant dans l’intelligence artificielle ?",
+    "type": "text"
+   },
+   {
+    "sec": "C. Sécurité, RGPD et confidentialité"
+   },
+   {
+    "id": "q09",
+    "n": "09",
+    "t": "Comment évaluez-vous votre connaissance des sujets suivants ?",
+    "type": "matrix_single",
+    "rows": [
+     "RGPD",
+     "AI Act",
+     "Charte IA de l’Efrei",
+     "Confidentialité des données",
+     "Anonymisation des données",
+     "Propriété intellectuelle",
+     "Hébergement et souveraineté des données"
+    ],
+    "cols": [
+     "Aucune",
+     "Notions",
+     "Autonome",
+     "Avancé"
+    ],
+    "h": "Une réponse par ligne."
+   },
+   {
+    "id": "q10",
+    "n": "10",
+    "t": "Comment gérez-vous la sécurité et la confidentialité des données lorsque vous utilisez l’intelligence artificielle ?",
+    "type": "multi",
+    "o": [
+     "J’utilise les outils autorisés par l’Efrei.",
+     "J’anonymise les données avant de les transmettre.",
+     "Je supprime les informations sensibles ou confidentielles.",
+     "Je vérifie les paramètres de confidentialité.",
+     "Je vérifie où sont hébergées et traitées mes données.",
+     "Je vérifie si mes données peuvent servir à entraîner les modèles.",
+     "Je vérifie les garanties associées à mon abonnement.",
+     "Je vérifie la fiabilité des réponses et des sources.",
+     "Je consulte la DSI ou le DPO en cas de doute.",
+     "Je n’applique pas de précautions particulières.",
+     "Je ne sais pas quelles précautions prendre.",
+     "Je n’utilise pas l’IA.",
+     "Autre"
+    ]
+   },
+   {
+    "sec": "D. Formation et compétences"
+   },
+   {
+    "id": "q11",
+    "n": "11",
+    "t": "Avez-vous déjà suivi une formation à l’intelligence artificielle ?",
+    "type": "multi",
+    "o": [
+     "Aucune",
+     "Formation interne à l’Efrei",
+     "Badge IA de l’Efrei",
+     "Formation externe",
+     "Formation en ligne ou MOOC",
+     "Formation technique spécialisée",
+     "Apprentissage en autodidacte"
+    ]
+   },
+   {
+    "id": "q12",
+    "n": "12",
+    "t": "Quelles compétences souhaiteriez-vous développer en priorité ?",
+    "type": "multi",
+    "o": [
+     "Comprendre le fonctionnement de l’intelligence artificielle",
+     "Maîtriser les techniques de prompting",
+     "Choisir les outils et modèles adaptés à mes besoins",
+     "Exploiter et analyser des documents",
+     "Analyser des données",
+     "Générer des présentations",
+     "Créer des images, vidéos et podcasts",
+     "Créer des assistants et agents IA",
+     "Connecter l’IA à mes outils professionnels",
+     "Automatiser des tâches répétitives",
+     "Créer des sites web et des applications",
+     "Maîtriser la sécurité, le RGPD et la confidentialité",
+     "Vérifier la fiabilité des productions de l’IA",
+     "Autre"
+    ],
+    "max": 5,
+    "h": "5 réponses maximum."
+   },
+   {
+    "sec": "E. Recherche scientifique et maîtrise des modèles"
+   },
+   {
+    "id": "q13",
+    "n": "13",
+    "t": "Quels types de modèles et de technologies d’intelligence artificielle utilisez-vous ?",
+    "type": "matrix_single",
+    "rows": [
+     "Modèles frontières (frontier models)",
+     "Modèles open source ou à poids ouverts",
+     "Modèles installés localement",
+     "API de modèles d’IA",
+     "RAG (recherche documentaire augmentée)",
+     "Fine-tuning de modèles",
+     "Connecteurs et protocoles MCP",
+     "Agents IA et orchestration d’agents"
+    ],
+    "cols": [
+     "Oui",
+     "Non",
+     "Je ne connais pas"
+    ],
+    "h": "Une réponse par ligne."
+   },
+   {
+    "id": "q14",
+    "n": "14",
+    "t": "Pour quelles activités scientifiques et de recherche utilisez-vous ou souhaiteriez-vous utiliser l’intelligence artificielle ?",
+    "type": "matrix_multi",
+    "rows": [
+     "Recherche bibliographique",
+     "Veille scientifique et technologique",
+     "Analyse de publications scientifiques",
+     "Formulation d’hypothèses",
+     "Analyse de données expérimentales",
+     "Analyse statistique",
+     "Modélisation et simulation",
+     "Génération et optimisation de code",
+     "Rédaction de publications scientifiques",
+     "Recherche de financements et appels à projets"
+    ],
+    "cols": [
+     "Déjà utilisé",
+     "Souhaite apprendre ou approfondir"
+    ],
+    "nc": "Non concerné par les activités de recherche.",
+    "h": "Cochez les réponses correspondantes."
+   },
+   {
+    "sec": "F. Création de contenus et ingénierie pédagogique"
+   },
+   {
+    "id": "q15",
+    "n": "15",
+    "t": "Quels types de ressources pédagogiques avez-vous déjà créés ou souhaiteriez-vous créer grâce à l’intelligence artificielle ?",
+    "type": "matrix_multi",
+    "rows": [
+     "Supports de cours",
+     "Présentations PowerPoint",
+     "Génération automatique de présentations respectant un template",
+     "Exercices, TD et TP",
+     "QCM et corrigés",
+     "Études de cas",
+     "Images et illustrations",
+     "Schémas et infographies",
+     "Animations pédagogiques",
+     "Vidéos pédagogiques",
+     "Podcasts pédagogiques",
+     "Simulations interactives",
+     "Parcours de micro-learning"
+    ],
+    "cols": [
+     "Déjà créé",
+     "Souhaite apprendre ou approfondir"
+    ],
+    "h": "Cochez les réponses correspondantes."
+   },
+   {
+    "id": "q16",
+    "n": "16",
+    "t": "L’intelligence artificielle vous a-t-elle déjà permis de faire évoluer vos supports de cours et vos pratiques pédagogiques ?",
+    "type": "single",
+    "o": [
+     "Oui, j’ai entièrement repensé certains cours.",
+     "Oui, j’ai enrichi et amélioré mes supports.",
+     "Oui, mais de manière limitée.",
+     "J’ai expérimenté sans résultat satisfaisant.",
+     "Non, je n’ai pas encore commencé.",
+     "Non, je n’en ressens pas le besoin.",
+     "Non concerné"
+    ]
+   },
+   {
+    "sec": "G. Vibe coding, automatisation et développement"
+   },
+   {
+    "id": "q17",
+    "n": "17",
+    "t": "Quelles solutions avez-vous déjà développées ou souhaiteriez-vous développer avec l’aide de l’intelligence artificielle, notamment par le vibe coding (développement assisté par des instructions en langage naturel) ?",
+    "type": "matrix_multi",
+    "rows": [
+     "Sites web",
+     "Mini-applications web",
+     "Applications pédagogiques",
+     "Calculateurs scientifiques",
+     "Tableaux de bord interactifs",
+     "Simulateurs scientifiques ou techniques",
+     "Jeux pédagogiques",
+     "Agents IA et automatisations",
+     "Scripts Python, MATLAB ou équivalents",
+     "Programmes d’automates",
+     "Applications robotiques ou embarquées",
+     "Jumeaux numériques"
+    ],
+    "cols": [
+     "Déjà réalisé",
+     "Souhaite apprendre ou approfondir"
+    ],
+    "h": "Cochez les réponses correspondantes."
+   },
+   {
+    "sec": "H. Accompagnement et évaluation des étudiants"
+   },
+   {
+    "id": "q18",
+    "n": "18",
+    "t": "Avez-vous déjà intégré ou souhaiteriez-vous intégrer l’intelligence artificielle dans les dispositifs d’accompagnement de vos étudiants ?",
+    "type": "matrix_multi",
+    "rows": [
+     "Agent IA alimenté par mes supports de cours",
+     "Tuteur pédagogique conversationnel",
+     "Assistant de révision personnalisé",
+     "Modules de micro-learning",
+     "Parcours d’apprentissage personnalisés",
+     "Exercices interactifs",
+     "Outils d’autoévaluation",
+     "Assistance à la correction des travaux",
+     "Identification des difficultés d’apprentissage"
+    ],
+    "cols": [
+     "Déjà réalisé",
+     "Souhaite apprendre ou approfondir"
+    ],
+    "h": "Cochez les réponses correspondantes."
+   },
+   {
+    "id": "q19",
+    "n": "19",
+    "t": "Comment prenez-vous en compte les risques liés à l’intelligence artificielle dans vos activités pédagogiques et scientifiques ?",
+    "type": "multi",
+    "o": [
+     "J’anonymise les copies et travaux étudiants avant leur traitement.",
+     "Je protège mes données de recherche non publiées.",
+     "Je protège mes supports pédagogiques non publics.",
+     "Je vérifie systématiquement les références scientifiques générées.",
+     "Je vérifie les droits d’utilisation des contenus.",
+     "Je sensibilise les étudiants aux risques liés à l’IA.",
+     "J’encadre l’utilisation de l’IA dans les travaux demandés.",
+     "J’adapte mes méthodes d’évaluation des étudiants.",
+     "Je veille à préserver l’acquisition des compétences fondamentales.",
+     "Je n’ai pas encore défini de méthode particulière.",
+     "Non concerné",
+     "Autre"
+    ]
+   },
+   {
+    "id": "q20",
+    "n": "20",
+    "t": "Si vous pouviez bénéficier d’un accompagnement pour développer un projet pédagogique, scientifique ou technique intégrant l’intelligence artificielle, quel serait ce projet ?",
+    "type": "text"
+   }
+  ]
+ },
+ "support": {
+  "titre": "Fonctions support et personnels administratifs",
+  "meta": "15 questions • Durée estimée : 8 à 10 minutes",
+  "intro": "Dans le cadre du futur dispositif de formation à l’intelligence artificielle de l’Efrei, nous souhaitons mieux connaître vos pratiques, votre niveau de maîtrise, vos difficultés et vos attentes. Ce questionnaire n’est pas un test de connaissances. Il permettra de construire des formations adaptées à votre activité.",
+  "items": [
+   {
+    "sec": "A. Profil et usages de l’intelligence artificielle"
+   },
+   {
+    "id": "q01",
+    "n": "01",
+    "t": "Dans quel service exercez-vous votre activité ?",
+    "type": "single",
+    "req": true,
+    "o": [
+     "Direction et management",
+     "Ressources humaines",
+     "Finance et comptabilité",
+     "Administration et secrétariat",
+     "Scolarité",
+     "Admissions",
+     "Marketing et communication",
+     "Relations entreprises et partenariats",
+     "Relations internationales",
+     "Planification et organisation",
+     "Informatique et systèmes d’information",
+     "Qualité",
+     "Autre"
+    ]
+   },
+   {
+    "id": "q02",
+    "n": "02",
+    "t": "À quelle fréquence utilisez-vous l’intelligence artificielle générative ?",
+    "type": "single",
+    "o": [
+     "Jamais",
+     "Occasionnellement",
+     "Plusieurs fois par semaine",
+     "Quotidiennement, moins de 30 minutes",
+     "Quotidiennement, entre 30 minutes et 1 heure",
+     "Quotidiennement, entre 1 et 2 heures",
+     "Quotidiennement, entre 2 et 4 heures",
+     "Quotidiennement, plus de 4 heures"
+    ],
+    "req": true
+   },
+   {
+    "id": "q03",
+    "n": "03",
+    "t": "Comment évaluez-vous votre niveau de maîtrise de l’intelligence artificielle ?",
+    "type": "single",
+    "o": [
+     "Novice : je n’ai aucune pratique.",
+     "Débutant : je réalise des demandes simples.",
+     "Intermédiaire : je suis autonome dans mes usages courants.",
+     "Avancé : je maîtrise plusieurs outils et fonctionnalités avancées.",
+     "Expert : je conçois des solutions, des agents ou des automatisations."
+    ],
+    "req": true
+   },
+   {
+    "id": "q04",
+    "n": "04",
+    "t": "Quels outils d’intelligence artificielle utilisez-vous à titre personnel et professionnel ?",
+    "type": "matrix_multi",
+    "rows": [
+     "ChatGPT",
+     "Microsoft Copilot",
+     "Claude",
+     "Google Gemini",
+     "NotebookLM",
+     "Le Chat – Mistral AI",
+     "Perplexity",
+     "DeepSeek",
+     "Grok",
+     "Mammouth AI",
+     "Autres"
+    ],
+    "cols": [
+     "Personnel",
+     "Professionnel",
+     "Aucun usage"
+    ],
+    "h": "Cochez les réponses correspondantes."
+   },
+   {
+    "id": "q05",
+    "n": "05",
+    "t": "De quels types d’accès aux outils d’intelligence artificielle disposez-vous ?",
+    "type": "multi",
+    "o": [
+     "Versions gratuites",
+     "Abonnements payants à titre personnel",
+     "Licences fournies par l’Efrei",
+     "Accès à des modèles via une API",
+     "Modèles installés localement ou sur un serveur privé",
+     "Je ne connais pas le type de licence dont je dispose.",
+     "Aucun"
+    ]
+   },
+   {
+    "sec": "B. Perception, difficultés et limites"
+   },
+   {
+    "id": "q06",
+    "n": "06",
+    "t": "Si vous n’utilisez pas ou très peu l’intelligence artificielle, quelles en sont les raisons ?",
+    "type": "multi",
+    "o": [
+     "Je ne sais pas par où commencer.",
+     "Je manque de compétences.",
+     "Je manque de temps.",
+     "Je ne vois pas l’intérêt pour mon activité.",
+     "Je ne fais pas confiance aux résultats.",
+     "Je ne dispose pas des outils ou licences nécessaires.",
+     "Je crains pour la sécurité et la confidentialité des données.",
+     "Je ne connais pas les règles d’utilisation.",
+     "J’ai des réserves éthiques ou environnementales.",
+     "Mes premières expériences ont été décevantes.",
+     "Autre",
+     "Non concerné"
+    ]
+   },
+   {
+    "id": "q07",
+    "n": "07",
+    "t": "Qu’est-ce qui vous agace, vous frustre ou vous semble limité dans l’utilisation de l’intelligence artificielle ? Pourquoi ?",
+    "type": "text"
+   },
+   {
+    "id": "q08",
+    "n": "08",
+    "t": "À l’inverse, qu’est-ce que vous trouvez particulièrement utile, impressionnant ou enthousiasmant dans l’intelligence artificielle ?",
+    "type": "text"
+   },
+   {
+    "sec": "C. Sécurité, RGPD et confidentialité"
+   },
+   {
+    "id": "q09",
+    "n": "09",
+    "t": "Comment évaluez-vous votre connaissance des sujets suivants ?",
+    "type": "matrix_single",
+    "rows": [
+     "RGPD",
+     "AI Act",
+     "Charte IA de l’Efrei",
+     "Confidentialité des données",
+     "Anonymisation des données",
+     "Propriété intellectuelle",
+     "Hébergement et souveraineté des données"
+    ],
+    "cols": [
+     "Aucune",
+     "Notions",
+     "Autonome",
+     "Avancé"
+    ],
+    "h": "Une réponse par ligne."
+   },
+   {
+    "id": "q10",
+    "n": "10",
+    "t": "Comment gérez-vous la sécurité et la confidentialité des données lorsque vous utilisez l’intelligence artificielle ?",
+    "type": "multi",
+    "o": [
+     "J’utilise les outils autorisés par l’Efrei.",
+     "J’anonymise les données avant de les transmettre.",
+     "Je supprime les informations sensibles ou confidentielles.",
+     "Je vérifie les paramètres de confidentialité.",
+     "Je vérifie où sont hébergées et traitées mes données.",
+     "Je vérifie si mes données peuvent servir à entraîner les modèles.",
+     "Je vérifie les garanties associées à mon abonnement.",
+     "Je vérifie la fiabilité des réponses et des sources.",
+     "Je consulte la DSI ou le DPO en cas de doute.",
+     "Je n’applique pas de précautions particulières.",
+     "Je ne sais pas quelles précautions prendre.",
+     "Je n’utilise pas l’IA.",
+     "Autre"
+    ]
+   },
+   {
+    "sec": "D. Formation et compétences"
+   },
+   {
+    "id": "q11",
+    "n": "11",
+    "t": "Avez-vous déjà suivi une formation à l’intelligence artificielle ?",
+    "type": "multi",
+    "o": [
+     "Aucune",
+     "Formation interne à l’Efrei",
+     "Badge IA de l’Efrei",
+     "Formation externe",
+     "Formation en ligne ou MOOC",
+     "Formation technique spécialisée",
+     "Apprentissage en autodidacte"
+    ]
+   },
+   {
+    "id": "q12",
+    "n": "12",
+    "t": "Quelles compétences souhaiteriez-vous développer en priorité ?",
+    "type": "multi",
+    "o": [
+     "Comprendre le fonctionnement de l’intelligence artificielle",
+     "Maîtriser les techniques de prompting",
+     "Choisir les outils et modèles adaptés à mes besoins",
+     "Exploiter et analyser des documents",
+     "Analyser des données",
+     "Générer des présentations",
+     "Créer des images, vidéos et podcasts",
+     "Créer des assistants et agents IA",
+     "Connecter l’IA à mes outils professionnels",
+     "Automatiser des tâches répétitives",
+     "Créer des sites web et des applications",
+     "Maîtriser la sécurité, le RGPD et la confidentialité",
+     "Vérifier la fiabilité des productions de l’IA",
+     "Autre"
+    ],
+    "max": 5,
+    "h": "5 réponses maximum."
+   },
+   {
+    "sec": "E. Usages professionnels spécifiques"
+   },
+   {
+    "id": "q13",
+    "n": "13",
+    "t": "Pour quelles activités professionnelles utilisez-vous ou souhaiteriez-vous utiliser l’intelligence artificielle ?",
+    "type": "matrix_multi",
+    "rows": [
+     "Rédaction de courriers et d’emails",
+     "Analyse et synthèse de documents",
+     "Comptes rendus et transcriptions de réunions",
+     "Création de procédures internes",
+     "Analyse de fichiers Excel",
+     "Reporting et tableaux de bord",
+     "Création de présentations",
+     "Communication et création de contenus",
+     "Recherche et veille documentaire",
+     "Organisation et planification",
+     "Création d’assistants métiers",
+     "Automatisation de processus",
+     "Création d’applications métiers"
+    ],
+    "cols": [
+     "Déjà utilisé",
+     "Souhaite apprendre ou approfondir"
+    ],
+    "h": "Cochez les réponses correspondantes."
+   },
+   {
+    "id": "q14",
+    "n": "14",
+    "t": "Quels bénéfices avez-vous déjà constatés dans votre activité professionnelle grâce à l’intelligence artificielle ?",
+    "type": "multi",
+    "o": [
+     "Gain de temps",
+     "Amélioration de la qualité du travail",
+     "Réduction des erreurs",
+     "Amélioration de mon organisation",
+     "Réduction de la charge mentale",
+     "Développement de nouvelles compétences",
+     "Capacité à réaliser de nouvelles tâches",
+     "Aucun bénéfice significatif",
+     "Non concerné",
+     "Autre"
+    ]
+   },
+   {
+    "id": "q15",
+    "n": "15",
+    "t": "Quelles tâches répétitives ou chronophages aimeriez-vous simplifier ou automatiser grâce à l’intelligence artificielle ? Décrivez, si possible, un cas concret que vous souhaiteriez traiter pendant la formation.",
+    "type": "text"
+   }
+  ]
+ }
+}
