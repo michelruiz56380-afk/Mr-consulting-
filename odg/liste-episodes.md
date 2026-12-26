@@ -5,7 +5,7 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Catalogue : https://michelruiz.fr/mr-consulting/odg
 - Lien direct d'un épisode : https://michelruiz.fr/mr-consulting/odg#film-XXX
 - Formats : 9:16 (Reels, Stories, Shorts) et 16:9 (vidéo classique)
-- 34 épisodes. Liste mise à jour à chaque nouvel épisode.
+- 35 épisodes. Liste mise à jour à chaque nouvel épisode.
 
 ## 001 — Un million, un milliard
 
@@ -346,3 +346,13 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-068-16x9.mp4
 - Affiche : https://mrconsulting.netlify.app/odg-media/poster-068.jpg
 - Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-068
+
+## 069 — La file de fourmis
+
+- Thème : Le vivant · Durée : 28 s
+- Chiffre clé : 19,8 × 10¹⁵ fourmis × 5 mm ≈ 100 milliards de km ≈ 2,5 millions de tours de la Terre
+- Résumé : Imaginer toutes les fourmis de la Terre en file indienne : une étude a estimé leur nombre à environ 20 millions de milliards, soit 19,8 × 10¹⁵ à 5 × 10¹⁵ près (Schultheiss et al., PNAS, 2022). Si chacune mesurait 5 mm, une hypothèse illustrative, et qu’on les plaçait bout à bout, la file mesurerait près de 100 milliards de km, soit environ 2,5 millions de fois le tour de la Terre (40 075 km à l’équateur).
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-069-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-069-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-069.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-069

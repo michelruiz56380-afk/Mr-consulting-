@@ -515,5 +515,23 @@
 ]
 ],
 "n": "Le nombre exact d’orbites dépend de l’altitude de la station, qui varie. Le film retient l’estimation basse de 15,5 orbites par jour, soit environ 16 800 orbites."
+},
+"069": {
+"x": [
+"Une étude publiée en 2022 a rassemblé 489 travaux menés sur tous les continents pour estimer le nombre de fourmis sur Terre : environ 19,8 × 10¹⁵, à 5 × 10¹⁵ près, soit près de 20 millions de milliards (Schultheiss et al., PNAS). Les auteurs qualifient eux-mêmes cette estimation de prudente.",
+"On suppose, pour l’image, que chaque fourmi mesure 5 mm. Bout à bout : 19,8 × 10¹⁵ × 5 mm = 9,9 × 10¹⁶ mm, soit 9,9 × 10¹³ m, ou environ 99 milliards de km : près de 100 milliards de km.",
+"Le tour de la Terre à l’équateur fait 40 075 km (NASA). 99 milliards ÷ 40 075 ≈ 2,47 millions : environ 2,5 millions de tours."
+],
+"s": [
+[
+"Schultheiss et al., « The abundance, biomass, and distribution of ants on Earth », PNAS (2022)",
+"https://doi.org/10.1073/pnas.2201550119"
+],
+[
+"NASA, Earth Fact Sheet (circonférence équatoriale)",
+"https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+]
+],
+"n": "La longueur de 5 mm est une hypothèse illustrative : la taille des fourmis varie beaucoup d’une espèce à l’autre. Avec la marge de l’estimation (± 5 × 10¹⁵ fourmis), la file irait d’environ 74 à 124 milliards de km."
 }
 }
