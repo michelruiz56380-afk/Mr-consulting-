@@ -1,0 +1,126 @@
+{
+ "id": "024",
+ "url": "https://oscar-odg.fr/episodes/024-cleopatre-de-kheops-a-apollo-11/",
+ "titre": "Cléopâtre, de Khéops à Apollo 11",
+ "theme": "Temps et histoire",
+ "disciplines": "Histoire · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Khéops vers 2560 av. J.-C. → Cléopâtre en 69 av. J.-C. : environ 2 500 ans. Cléopâtre → Apollo 11 en 1969 : environ 2 040 ans.",
+ "accroche": "On imagine souvent l’Égypte ancienne comme un seul bloc de temps : pyramides, pharaons et Cléopâtre. Pourtant, des siècles et des siècles séparent ces images. Où placer Cléopâtre sur la frise du temps ?",
+ "objectifs": [
+  "Placer des événements sur une frise chronologique.",
+  "Calculer une durée entre une date avant et une date après Jésus-Christ.",
+  "Comprendre qu’il n’y a pas d’année zéro.",
+  "Prendre conscience de la très longue durée de l’Égypte ancienne.",
+  "Relier histoire ancienne et histoire récente."
+ ],
+ "cours": [
+  {
+   "t": "1. La grande pyramide de Khéops",
+   "p": "La grande pyramide de Gizeh a été construite pour le pharaon Khéops, vers 2560 avant Jésus-Christ. C’est la plus grande des pyramides de Gizeh, près du Caire, et l’une des plus anciennes constructions monumentales encore debout."
+  },
+  {
+   "t": "2. Cléopâtre, la dernière reine",
+   "p": "Cléopâtre est née en 69 avant Jésus-Christ. Elle a régné sur l’Égypte au Ier siècle avant notre ère. Pour elle déjà, la grande pyramide était un monument très ancien, construit environ 2 500 ans avant sa naissance."
+  },
+  {
+   "t": "3. Les premiers pas sur la Lune",
+   "p": "Le 20 juillet 1969, lors de la mission Apollo 11, Neil Armstrong puis Buzz Aldrin ont été les premiers humains à marcher sur la Lune, pendant que Michael Collins pilotait le module de commande (NASA). Cet événement se situe environ 2 040 ans après la naissance de Cléopâtre."
+  },
+  {
+   "t": "4. Compter les années avant et après J.-C.",
+   "p": "Dans notre calendrier, on passe directement de l’an 1 avant J.-C. à l’an 1 après J.-C. : il n’y a pas d’année zéro. Pour calculer une durée entre une date avant et une date après J.-C., on additionne les deux nombres puis on retire 1. De 69 av. J.-C. à 1969, il s’écoule donc 69 + 1969 − 1 = 2 037 ans, soit environ 2 040 ans."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 2560 av. J.-C.",
+   "construction de la grande pyramide de Khéops"
+  ],
+  [
+   "69 av. J.-C.",
+   "naissance de Cléopâtre"
+  ],
+  [
+   "≈ 2 500 ans",
+   "entre la pyramide et Cléopâtre"
+  ],
+  [
+   "20 juillet 1969",
+   "premiers pas sur la Lune (Apollo 11)"
+  ],
+  [
+   "≈ 2 040 ans",
+   "entre Cléopâtre et Apollo 11"
+  ],
+  [
+   "0",
+   "année zéro : elle n’existe pas"
+  ]
+ ],
+ "calcul": [
+  "La grande pyramide de Khéops a été construite vers 2560 av. J.-C. Cléopâtre est née en 69 av. J.-C. : 2560 − 69 = 2 491, soit environ 2 500 ans.",
+  "Les premiers pas sur la Lune datent de juillet 1969. Sans année zéro : 69 + 1969 − 1 = 2 037, soit environ 2 040 ans.",
+  "Cléopâtre est donc plus proche de nous, et de la Lune, que de la construction de la grande pyramide."
+ ],
+ "limites": "La date de construction de la pyramide est approximative : les historiens la situent vers 2560 av. J.-C., avec une incertitude de quelques décennies. Les écarts de 2 500 et 2 040 ans sont des arrondis : la conclusion ne dépend pas de ces quelques années.",
+ "activites": [
+  {
+   "q": "Calcul. Combien d’années séparent la construction de la pyramide (vers 2560 av. J.-C.) de la naissance de Cléopâtre (69 av. J.-C.) ?",
+   "r": "2560 − 69 = 2 491 ans, soit environ 2 500 ans."
+  },
+  {
+   "q": "Calendrier. Combien d’années séparent la naissance de Cléopâtre des premiers pas sur la Lune en 1969 ?",
+   "r": "Il n’y a pas d’année zéro : 69 + 1969 − 1 = 2 037 ans, soit environ 2 040 ans."
+  },
+  {
+   "q": "Frise. Sur une frise où 1 cm représente 100 ans, à quelle distance places-tu la pyramide, Cléopâtre et Apollo 11 ?",
+   "r": "Pyramide → Cléopâtre : environ 25 cm. Cléopâtre → Apollo 11 : environ 20 cm."
+  },
+  {
+   "q": "Et toi ? Combien d’années te séparent des premiers pas sur la Lune ?",
+   "r": "Année en cours − 1969. En 2026 : 57 ans."
+  },
+  {
+   "q": "Esprit critique. Pourquoi la date de la pyramide est-elle donnée avec « vers » ?",
+   "r": "Parce que c’est une estimation des historiens : on ne connaît pas l’année exacte, seulement une date approchée."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Pharaon",
+   "roi de l’Égypte ancienne."
+  ],
+  [
+   "Av. J.-C.",
+   "avant Jésus-Christ : les années se comptent à rebours vers l’an 1."
+  ],
+  [
+   "Frise chronologique",
+   "ligne sur laquelle on place des événements dans l’ordre du temps."
+  ],
+  [
+   "Millénaire",
+   "période de 1 000 ans."
+  ],
+  [
+   "Apollo 11",
+   "mission spatiale américaine qui a posé les premiers humains sur la Lune."
+  ]
+ ],
+ "sources": [
+  [
+   "NASA, mission Apollo 11",
+   "https://www.nasa.gov/mission/apollo-11/"
+  ],
+  [
+   "Encyclopædia Britannica, Cléopâtre",
+   "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt"
+  ],
+  [
+   "Encyclopædia Britannica, pyramides de Gizeh",
+   "https://www.britannica.com/topic/Pyramids-of-Giza"
+  ]
+ ]
+}
