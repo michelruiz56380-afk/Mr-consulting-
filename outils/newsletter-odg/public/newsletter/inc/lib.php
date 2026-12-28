@@ -80,3 +80,43 @@ function page_foot(): void { ?>
 </body>
 </html>
 <?php }
+
+// --- Notifications de nouveaux inscrits (sans doublon) -----------------------
+function state_path(): string { return dirname(__DIR__, 3) . '/newsletter-state.json'; }
+
+function send_notification(string $email, string $prenom, string $nom): bool {
+    $c = cfg(); $to = (string)($c['notify_email'] ?? '');
+    if ($to === '') return false;
+    [, $l] = brevo('GET', '/contacts/lists/' . (int)$c['list_id']);
+    $total = (int)($l['uniqueSubscribers'] ?? $l['totalSubscribers'] ?? 0);
+    $qui = trim($prenom . ' ' . $nom);
+    $html = '<p>Nouvelle inscription confirmée à la newsletter <b>Ordres de grandeur</b> :</p><ul><li>Prénom : ' . h($prenom) . '</li><li>Nom : ' . h($nom) . '</li><li>E-mail : ' . h($email) . '</li></ul>'
+          . ($total ? '<p>Nombre d’inscrits dans la liste : ' . $total . '</p>' : '')
+          . '<p><a href="https://oscar-odg.fr/gestion-newsletter/">Ouvrir la gestion des inscrits</a></p>';
+    [$s] = brevo('POST', '/smtp/email', [
+        'sender' => ['name' => 'Ordres de grandeur', 'email' => (string)($c['sender_email'] ?? 'newsletter@oscar-odg.fr')],
+        'to' => [['email' => $to]],
+        'subject' => 'Nouvel inscrit à la newsletter ODG' . ($qui !== '' ? ' : ' . $qui : ''),
+        'htmlContent' => $html, 'tags' => ['notif-inscription'],
+    ]);
+    return $s >= 200 && $s < 300;
+}
+
+// Compare la liste Brevo aux inscrits déjà signalés et notifie les nouveaux.
+function notify_new(?string $only = null): int {
+    $c = cfg(); $f = state_path();
+    $fh = fopen($f, 'c+'); if (!$fh || !flock($fh, LOCK_EX)) return 0;
+    $st = json_decode((string)stream_get_contents($fh), true) ?: [];
+    $first = !isset($st['seen']); $seen = $st['seen'] ?? [];
+    [$code, $r] = brevo('GET', '/contacts/lists/' . (int)$c['list_id'] . '/contacts?limit=50&sort=desc');
+    $n = 0;
+    if ($code === 200) foreach ($r['contacts'] ?? [] as $x) {
+        $em = mb_strtolower((string)($x['email'] ?? '')); $k = hash('sha256', $em);
+        if ($em === '' || isset($seen[$k]) || ($only !== null && $em !== mb_strtolower($only))) continue;
+        $recent = (time() - strtotime((string)($x['createdAt'] ?? 'now'))) < 1800;
+        if (!$first || $recent) { if (send_notification((string)$x['email'], (string)($x['attributes']['PRENOM'] ?? ''), (string)($x['attributes']['NOM'] ?? ''))) $n++; else continue; }
+        $seen[$k] = time();
+    }
+    ftruncate($fh, 0); rewind($fh); fwrite($fh, json_encode(['seen' => $seen])); fflush($fh); flock($fh, LOCK_UN); fclose($fh); @chmod($f, 0600);
+    return $n;
+}

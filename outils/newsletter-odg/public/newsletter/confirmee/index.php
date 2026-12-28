@@ -1,6 +1,9 @@
 <?php
 declare(strict_types=1);
 require dirname(__DIR__) . '/inc/lib.php';
+// La confirmation Brevo vient d'avoir lieu : on laisse 2 s à Brevo puis on notifie les nouveaux inscrits.
+sleep(2);
+try { notify_new(); } catch (Throwable $e) { error_log('notify ' . $e->getMessage()); }
 page_head('Inscription confirmée | Ordres de grandeur', 'noindex, follow');
 ?>
 <main class="nl">
