@@ -62,6 +62,9 @@ t=t.replace(/^<title>[^<]*<\/title>\n?/,'').replace(/<meta name="claude:[^>]*>/g
 t=t.replace('/_blob/0fe067ee1110d5c5b5e675e572f748f4','/media/logo-odg-96.png').replace('/_blob/92e92294c7edffce426e66d0f92b56bc','/media/logo-odg.webp');
 t=t.replace(/<img src="\/media\/logo-odg-96.png" alt="">/,'<img src="/media/logo-odg-96.png" alt="" width="44" height="44">');
 t=t.replace(/\s*<div class="note">[^<]*<\/div>/,'');
+t=t.replace('<a href="#oscar">Qui est Oscar ?</a></nav>','<a href="#oscar">Qui est Oscar ?</a><a href="/newsletter/">Newsletter</a></nav>');
+t=t.replace(' </section>\n</main>',' </section>\n <section class="nlcta" id="newsletter"><div><h2>La newsletter</h2><p>Recevez les nouveaux épisodes d’Oscar et leurs fiches de cours par e-mail. Gratuit, désinscription en un clic.</p></div><a href="/newsletter/">Je m’inscris</a></section>\n</main>');
+t=t.replace('</style>','.nlcta{margin:0;padding:clamp(28px,4vw,48px) var(--g);display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between;border-top:1px solid #ffffff14}.nlcta h2{margin:0 0 6px;font-size:clamp(24px,3vw,34px)}.nlcta p{margin:0;color:#d3d9ea;max-width:60ch}.nlcta a{display:inline-flex;align-items:center;height:52px;padding:0 26px;border-radius:999px;background:#f2b33d;color:#1a1200;font-weight:700;text-decoration:none}.nlcta a:hover{background:#ffd27a}\n</style>');
 // index statique de tous les épisodes (liens explorables par les moteurs)
 const themes=[...new Set(EP.map(e=>e.th))];
 const index=`<div class="all" id="tous-les-episodes" role="navigation" aria-label="Tous les épisodes">
@@ -92,7 +95,7 @@ const css=`:root{color-scheme:dark;--bg:#06080e;--p:#10141f;--ink:#f3f5fb;--mu:#
 a{color:inherit}h1,h2,.logo{font-family:Sora,Inter,sans-serif}
 header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--g);border-bottom:1px solid #ffffff14}
 .logo{display:flex;align-items:center;gap:10px;white-space:nowrap;font-weight:700;font-size:18px;text-decoration:none}.logo img{width:40px;height:40px;border-radius:50%}
-header nav a{color:var(--mu);text-decoration:none;font-size:15px}header nav a:hover{color:var(--ink)}
+header nav{display:flex;gap:18px}header nav a{color:var(--mu);text-decoration:none;font-size:15px}header nav a:hover{color:var(--ink)}
 main{max-width:980px;margin:0 auto;padding:22px var(--g) 40px}
 .crumb{font-size:14px;color:var(--mu);margin:0 0 12px}.crumb a{color:var(--mu)}
 .vid{background:#000;border-radius:14px;overflow:hidden}.vid video{display:block;width:100%;aspect-ratio:16/9;background:#000;margin:0 auto}
@@ -125,7 +128,7 @@ for(const e of EP){
 <link rel="stylesheet" href="/assets/episode.css">
 </head>
 <body>
-<header><a class="logo" href="/"><img src="/media/logo-odg-96.png" alt="" width="40" height="40">Ordres de grandeur</a><nav><a href="/#tous-les-episodes">Épisodes</a></nav></header>
+<header><a class="logo" href="/"><img src="/media/logo-odg-96.png" alt="" width="40" height="40">Ordres de grandeur</a><nav><a href="/#tous-les-episodes">Épisodes</a><a href="/newsletter/">Newsletter</a></nav></header>
 <main>
 <p class="crumb"><a href="/">Accueil</a> › <a href="/#tous-les-episodes">${esc(e.th)}</a></p>
 <div class="vid" id="vb"><video id="v" controls playsinline preload="metadata" poster="${M[e.id].og}" src="${M[e.id].v}"></video></div>
@@ -166,7 +169,7 @@ for(const e of EP){const d=FICHE[e.id];if(!d)continue;const u=URLP(e)+'en-savoir
 <link rel="stylesheet" href="/assets/episode.css">
 </head>
 <body>
-<header><a class="logo" href="/"><img src="/media/logo-odg-96.png" alt="" width="40" height="40">Ordres de grandeur</a><nav><a href="/#tous-les-episodes">Épisodes</a></nav></header>
+<header><a class="logo" href="/"><img src="/media/logo-odg-96.png" alt="" width="40" height="40">Ordres de grandeur</a><nav><a href="/#tous-les-episodes">Épisodes</a><a href="/newsletter/">Newsletter</a></nav></header>
 <main>
 <p class="crumb"><a href="/">Accueil</a> › <a href="${URLP(e)}">${esc(e.t)}</a> › En savoir plus</p>
 <span class="tag">ODG-${e.id} · Fiche de cours</span>
@@ -194,18 +197,21 @@ ${btn}
 }
 
 // ---------- robots, sitemap, .htaccess ----------
-fs.writeFileSync(OUT+'/robots.txt',`User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+fs.writeFileSync(OUT+'/robots.txt',`User-agent: *\nAllow: /\nDisallow: /gestion-newsletter/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// ---------- newsletter (PHP) ----------
+fs.cpSync(path.join(__dirname,'..','..','outils','newsletter-odg','public'),OUT,{recursive:true});
 const last=Object.values(DATES).sort().pop().slice(0,10);
 const sm=`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url><loc>${SITE}/</loc><lastmod>${last}</lastmod></url>
+<url><loc>${SITE}/newsletter/</loc><lastmod>2026-12-28</lastmod></url>
 ${EP.map(e=>`<url><loc>${SITE}${URLP(e)}</loc><lastmod>${DATES[e.id].slice(0,10)}</lastmod><video:video><video:thumbnail_loc>${SITE}${M[e.id].og}</video:thumbnail_loc><video:title>${esc(e.t)}</video:title><video:description>${esc(e.o)}</video:description><video:content_loc>${SITE}${M[e.id].v}</video:content_loc><video:duration>${e.d}</video:duration><video:publication_date>${DATES[e.id]}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>`).join('\n')}
 ${EP.filter(e=>FICHE[e.id]).map(e=>`<url><loc>${SITE}${URLP(e)}en-savoir-plus/</loc><lastmod>${DATES[e.id].slice(0,10)}</lastmod></url>`).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(OUT+'/sitemap.xml',sm);
 fs.writeFileSync(OUT+'/.htaccess',`Options -Indexes
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\\.oscar-odg\\.fr$ [NC]
 RewriteRule ^ https://oscar-odg.fr%{REQUEST_URI} [L,R=301]

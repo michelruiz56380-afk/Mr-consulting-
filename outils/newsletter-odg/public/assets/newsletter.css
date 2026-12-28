@@ -1,0 +1,17 @@
+.nl{max-width:720px}
+.box{background:var(--p);border:1px solid #ffffff14;border-radius:14px;padding:20px;margin:18px 0;display:grid;gap:14px}
+.box.ok{border-color:#3fbf7f66}.box.err{border-color:#e0605a88;color:#ffd4d0}.box h2{margin:0;font-size:20px}.box p{margin:0}
+.nl label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.nl input[type=text],.nl input[type=email],.nl input[type=password],.nl input:not([type]),.nl input[type=search]{font:inherit;color:var(--ink);background:#0a0d16;border:1px solid #ffffff2e;border-radius:10px;height:48px;padding:0 14px;width:100%}
+.nl input:focus{outline:2px solid var(--ac);outline-offset:1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+.ck{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important;color:#dbe0ee}.ck input{width:20px;height:20px;margin-top:3px;accent-color:var(--ac);flex:none}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.nl button{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
+.nl .note a{color:var(--ac2)}
+header nav{display:flex;gap:16px}
+.ad{max-width:1100px}.ad table{width:100%;border-collapse:collapse;font-size:15px}.ad th,.ad td{text-align:left;padding:9px 8px;border-top:1px solid #ffffff14;vertical-align:middle}.ad th{color:var(--mu);font-weight:600}
+.ad .tw{overflow-x:auto}.ad h1{margin-bottom:16px}.ad .stat{display:flex;gap:12px;flex-wrap:wrap}.ad .stat div{background:var(--p);border:1px solid #ffffff14;border-radius:12px;padding:12px 16px}.ad .stat b{display:block;font-size:24px;color:var(--ac2);font-family:Sora,Inter,sans-serif}
+.ad .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.ad .sm{height:36px;padding:0 14px;font-size:14px;border-radius:999px;background:#ffffff14;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;border:0;cursor:pointer}
+.ad .del{background:#e0605a33;color:#ffd4d0}.ad .del:hover{background:#e0605a66}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px}.pill.on{background:#3fbf7f33;color:#9be8c0}.pill.off{background:#ffffff14;color:var(--mu)}
