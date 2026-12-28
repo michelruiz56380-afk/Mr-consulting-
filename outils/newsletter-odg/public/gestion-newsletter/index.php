@@ -53,6 +53,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($k !== '') $n['brevo_key'] = $k;
         $n['list_id'] = max(1, (int)($_POST['list_id'] ?? $c['list_id']));
         $n['doi_template_id'] = max(0, (int)($_POST['doi_template_id'] ?? $c['doi_template_id']));
+        if (isset($_POST['notify_email'])) { $ne = trim((string)$_POST['notify_email']); $n['notify_email'] = filter_var($ne, FILTER_VALIDATE_EMAIL) ? $ne : ''; }
+        $ht = trim((string)($_POST['hook_token'] ?? '')); if ($ht !== '') $n['hook_token'] = $ht;
+        if (($n['hook_token'] ?? '') === '') $n['hook_token'] = bin2hex(random_bytes(24));
         $p = (string)($_POST['newpass'] ?? '');
         if ($p !== '' && mb_strlen($p) < 12) $flash = 'Le mot de passe doit faire au moins 12 caractères. Rien n’a été modifié.';
         else {
@@ -102,6 +105,7 @@ if ($page === 'reglages') {
       <label>Clé API Brevo (v3, commence par « xkeysib- »)<input type="password" name="brevo_key" autocomplete="off" placeholder="Coller la clé ici"></label><p class="note">' . $kk . '</p>
       <div class="row"><label>Numéro de la liste Brevo<input name="list_id" inputmode="numeric" value="' . (int)$c['list_id'] . '"></label>
       <label>Numéro du modèle d’e-mail de confirmation<input name="doi_template_id" inputmode="numeric" value="' . (int)$c['doi_template_id'] . '"></label></div>
+      <label>Adresse qui reçoit une notification à chaque nouvel inscrit (vide = aucune notification)<input type="email" name="notify_email" autocomplete="email" value="' . h($c['notify_email'] ?? '') . '"></label>
       <label>Nouveau mot de passe de cet espace (facultatif, 12 caractères minimum)<input type="password" name="newpass" minlength="12" autocomplete="new-password"></label>
       <button class="bm" type="submit">Enregistrer</button></form></main>';
     page_foot(); exit;

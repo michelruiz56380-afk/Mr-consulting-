@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 // Configuration hors du dossier public : domains/oscar-odg.fr/newsletter-config.php (jamais versionnée).
-const CFG_DEFAULT = ['brevo_key' => '', 'list_id' => 3, 'doi_template_id' => 1, 'admin_hash' => ''];
+const CFG_DEFAULT = ['brevo_key' => '', 'list_id' => 3, 'doi_template_id' => 1, 'admin_hash' => '', 'notify_email' => '', 'hook_token' => '', 'sender_email' => 'newsletter@oscar-odg.fr'];
 
 function cfg_path(): string { return dirname(__DIR__, 3) . '/newsletter-config.php'; }
 
@@ -19,6 +19,7 @@ function cfg(): array {
 function cfg_save(array $c): bool {
     $ok = file_put_contents(cfg_path(), "<?php\nreturn " . var_export($c, true) . ";\n", LOCK_EX) !== false;
     if ($ok) @chmod(cfg_path(), 0600);
+    if ($ok && function_exists('opcache_invalidate')) @opcache_invalidate(cfg_path(), true);
     return $ok;
 }
 
