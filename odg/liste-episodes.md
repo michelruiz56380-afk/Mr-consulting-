@@ -5,7 +5,7 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Catalogue : https://michelruiz.fr/mr-consulting/odg
 - Lien direct d'un épisode : https://michelruiz.fr/mr-consulting/odg#film-XXX
 - Formats : 9:16 (Reels, Stories, Shorts) et 16:9 (vidéo classique)
-- 35 épisodes. Liste mise à jour à chaque nouvel épisode.
+- 36 épisodes. Liste mise à jour à chaque nouvel épisode.
 
 ## 001 — Un million, un milliard
 
@@ -356,3 +356,13 @@ Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorate
 - Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-069-16x9.mp4
 - Affiche : https://mrconsulting.netlify.app/odg-media/poster-069.jpg
 - Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-069
+
+## 070 — Le poisson qui fabrique les plages
+
+- Thème : Le vivant · Durée : 28 s
+- Chiffre clé : 685 t × ≈ 85 % ≈ 580 t de sédiments par an ≈ 29 camions de 20 t
+- Résumé : Découvrir d’où vient une partie du sable des plages tropicales : en broutant le récif, les poissons-perroquets broient du corail et le rejettent sous forme de sable. Autour de l’île de Vakkaru, aux Maldives, le récif produit environ 685 tonnes de sédiments par an, dont 86,3 % sur le platier externe et 81,6 % sur le platier interne sont dus aux poissons-perroquets (Perry et al., Geology, 2015). Notre extrapolation : environ 580 tonnes par an, l’équivalent de 29 camions de 20 tonnes. Une partie de ces grains nourrit les plages de l’île.
+- Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-070-9x16.mp4
+- Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-070-16x9.mp4
+- Affiche : https://mrconsulting.netlify.app/odg-media/poster-070.jpg
+- Page de l'épisode : https://michelruiz.fr/mr-consulting/odg#film-070

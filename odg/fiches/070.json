@@ -1,0 +1,126 @@
+{
+ "id": "070",
+ "url": "https://oscar-odg.fr/episodes/070-le-poisson-qui-fabrique-les-plages/",
+ "titre": "Le poisson qui fabrique les plages",
+ "theme": "Le vivant",
+ "disciplines": "Sciences de la vie et de la Terre · Géographie · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "685 t de sédiments par an × environ 85 % ≈ 580 t produites par les poissons-perroquets autour de Vakkaru, soit 29 camions de 20 t.",
+ "accroche": "Le sable blanc des plages des Maldives ne vient pas d’un continent voisin : les îles coralliennes sont faites de sédiments produits par le récif qui les entoure. Une partie de ce sable a une origine surprenante : il a traversé le tube digestif d’un poisson. Comment un poisson fabrique-t-il du sable, et combien ?",
+ "objectifs": [
+  "Comprendre qu’une île corallienne est faite de sédiments produits par le récif.",
+  "Décrire le rôle des poissons-perroquets dans la production de sable.",
+  "Calculer une moyenne pondérée à partir de pourcentages.",
+  "Convertir des kilogrammes en tonnes et comparer une masse à des camions.",
+  "Distinguer un chiffre mesuré d’une extrapolation."
+ ],
+ "cours": [
+  {
+   "t": "1. Une île faite de sédiments",
+   "p": "Les îles des récifs coralliens, comme Vakkaru aux Maldives, sont entièrement formées de sédiments : du sable et des graviers produits par les êtres vivants du récif qui les entoure. Si le récif cesse d’en produire, l’île n’est plus alimentée. Comprendre qui fabrique ce sable, c’est donc comprendre comment ces îles se maintiennent."
+  },
+  {
+   "t": "2. Le poisson-perroquet, un broyeur de corail",
+   "p": "Le poisson-perroquet doit son nom à son bec, formé de dents soudées. En broutant les algues qui poussent sur le corail, il arrache aussi des morceaux de squelette calcaire. Il les broie, digère la partie comestible et rejette le reste sous forme de sable fin. Certaines espèces, dites « excavatrices », creusent particulièrement le récif."
+  },
+  {
+   "t": "3. Mesurer la production d’un récif",
+   "p": "En 2015, une équipe de chercheurs a étudié le récif de Vakkaru. Elle a cartographié les habitats, compté les organismes qui produisent des sédiments et estimé leur rythme de production. Résultat : environ 685 000 kg de sédiments par an. Environ 75 % sont produits sur le platier externe, une bande étroite de récif qui ne représente que 21 % de la surface. Environ 65 % de la plateforme ne produit rien et sert seulement à accumuler les sédiments."
+  },
+  {
+   "t": "4. Des poissons-perroquets aux plages",
+   "p": "Les poissons-perroquets assurent 86,3 % de la production du platier externe et 81,6 % de celle du platier interne. Les algues calcaires Halimeda en produisent une autre partie, surtout sous forme de graviers. Une partie du sable produit est transportée par les vagues et les courants vers les rivages : elle nourrit les plages de l’île. Pour les chercheurs, le maintien de l’île dépend de populations de poissons-perroquets en bonne santé."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 685 t",
+   "de sédiments produits chaque année par le récif de Vakkaru"
+  ],
+  [
+   "≈ 75 %",
+   "de cette production sur le platier externe"
+  ],
+  [
+   "21 %",
+   "de la surface : la part du platier externe"
+  ],
+  [
+   "86,3 %",
+   "de la production du platier externe due aux poissons-perroquets"
+  ],
+  [
+   "≈ 580 t/an",
+   "part des poissons-perroquets (notre extrapolation)"
+  ],
+  [
+   "≈ 29",
+   "camions de 20 t chaque année"
+  ]
+ ],
+ "calcul": [
+  "Autour de Vakkaru, le récif produit environ 685 000 kg de sédiments par an, dont environ 75 % sur le platier externe (Perry et al., Geology, 2015).",
+  "Les poissons-perroquets assurent 86,3 % de la production du platier externe et 81,6 % de celle du platier interne. On applique ce second pourcentage aux 25 % restants : 0,75 × 0,863 + 0,25 × 0,816 ≈ 0,851, soit environ 85 %.",
+  "685 000 kg × 0,851 ≈ 583 000 kg, soit environ 580 tonnes par an. Avec 20 tonnes de charge utile par camion : 580 ÷ 20 = 29 camions."
+ ],
+ "limites": "Les 580 tonnes sont une extrapolation à partir des données de l’étude, pas un chiffre donné par les auteurs. Le calcul applique la part du platier interne à toute la production hors platier externe, alors que d’autres zones du récif y contribuent aussi : c’est un ordre de grandeur. Il concerne un seul récif, à une période donnée, et seule une partie de ce sable rejoint les plages.",
+ "activites": [
+  {
+   "q": "Conversion. Exprime 685 000 kg en tonnes.",
+   "r": "1 tonne = 1 000 kg, donc 685 000 kg = 685 tonnes."
+  },
+  {
+   "q": "Pourcentage. Quelle masse de sédiments est produite sur le platier externe, qui assure environ 75 % de la production ?",
+   "r": "685 × 0,75 ≈ 514 tonnes par an."
+  },
+  {
+   "q": "Moyenne pondérée. Vérifie que les poissons-perroquets produisent environ 85 % du total, avec 86,3 % sur 75 % de la production et 81,6 % sur les 25 % restants.",
+   "r": "0,75 × 86,3 + 0,25 × 81,6 = 64,7 + 20,4 = 85,1 %, soit environ 85 %."
+  },
+  {
+   "q": "Comparaison. À 20 tonnes par camion, combien de camions faudrait-il chaque année pour transporter 580 tonnes ? Et par mois ?",
+   "r": "580 ÷ 20 = 29 camions par an, soit environ 2,4 camions par mois."
+  },
+  {
+   "q": "Esprit critique. Pourquoi faut-il présenter les 580 tonnes comme une estimation et non comme une mesure ?",
+   "r": "Parce que ce chiffre est calculé à partir de pourcentages mesurés dans deux zones et appliqué à tout le récif : les auteurs ne le donnent pas directement. Il dépend d’une hypothèse."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Récif corallien",
+   "structure sous-marine construite par des coraux, dont le squelette est en calcaire."
+  ],
+  [
+   "Sédiment",
+   "ensemble de grains (sable, graviers) déposés par l’eau ou le vent."
+  ],
+  [
+   "Platier",
+   "partie plate et peu profonde d’un récif, souvent découverte à marée basse."
+  ],
+  [
+   "Atoll",
+   "anneau de récifs et d’îles coralliennes entourant un lagon."
+  ],
+  [
+   "Extrapolation",
+   "estimation obtenue en prolongeant des mesures au-delà de ce qui a été mesuré."
+  ]
+ ],
+ "sources": [
+  [
+   "Perry et al., « Linking reef ecology to island building: Parrotfish identified as major producers of island-building sediment in the Maldives », Geology 43(6), p. 503–506 (2015)",
+   "https://doi.org/10.1130/G36623.1"
+  ],
+  [
+   "Université d’Australie-Occidentale, fiche de la publication (résumé)",
+   "https://research-repository.uwa.edu.au/en/publications/linking-reef-ecology-to-island-building-parrotfish-identified-as-"
+  ],
+  [
+   "Université d’Exeter, communiqué de presse (2015)",
+   "https://news-archive.exeter.ac.uk/2015/april/title_448166_en.html"
+  ]
+ ]
+}
