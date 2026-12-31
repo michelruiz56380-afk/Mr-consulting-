@@ -1,4 +1,4 @@
-ODG — Ordres de grandeur : liste des épisodes (36)
+ODG — Ordres de grandeur : liste des épisodes (37)
 Série originale MR Consulting, créée par Michel Ruiz. Avec Oscar, l'explorateur du réel.
 Catalogue : https://michelruiz.fr/mr-consulting/odg
 
@@ -325,3 +325,12 @@ Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-070-9x16.mp4
 Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-070-16x9.mp4
 Affiche : https://mrconsulting.netlify.app/odg-media/poster-070.jpg
 Page : https://michelruiz.fr/mr-consulting/odg#film-070
+
+=== 071 — Le Nouvel An de 25 heures
+Thème : Temps et histoire | Durée : 36 s
+Chiffre clé : UTC+14 (Kiritimati) − UTC−11 (Samoa américaines, Niue) = 25 heures de Nouvel An
+Résumé : Comprendre pourquoi la Terre met 25 heures à fêter le Nouvel An. Le premier lieu habité à passer à minuit est Kiritimati, aux Kiribati (UTC+14), le 31 décembre à 11 h, heure de Paris. Les derniers sont les Samoa américaines et Niue (UTC−11), le 1er janvier à 12 h, heure de Paris. Entre les deux : 14 + 11 = 25 heures, d’après la base de données des fuseaux horaires IANA.
+Vidéo 9:16 : https://mrconsulting.netlify.app/odg-media/ODG-071-9x16.mp4
+Vidéo 16:9 : https://mrconsulting.netlify.app/odg-media/ODG-071-16x9.mp4
+Affiche : https://mrconsulting.netlify.app/odg-media/poster-071.jpg
+Page : https://michelruiz.fr/mr-consulting/odg#film-071

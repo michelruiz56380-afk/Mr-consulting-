@@ -555,5 +555,19 @@
    ]
   ],
   "n": "Les 580 tonnes sont une extrapolation à partir des données de l’étude, pas un chiffre cité par les auteurs : on applique la part du platier interne (81,6 %) aux 25 % de production hors platier externe, alors que d’autres zones du récif y contribuent aussi. C’est un ordre de grandeur. Seule une partie de ce sable rejoint les plages de l’île."
+ },
+ "071": {
+  "x": [
+   "Chaque pays règle son heure légale sur un fuseau horaire, défini par un décalage par rapport au temps universel (UTC). Le fuseau le plus en avance d’un lieu habité est UTC+14, celui de Kiritimati (île Christmas), aux Kiribati. Le plus en retard est UTC−11, celui des Samoa américaines et de Niue (base de données des fuseaux horaires IANA).",
+   "Minuit à Kiritimati, le 1er janvier, correspond au 31 décembre à 10 h UTC, soit 11 h à Paris (UTC+1 en hiver). Minuit aux Samoa américaines correspond au 1er janvier à 11 h UTC, soit 12 h à Paris. Entre les deux : 14 − (−11) = 25 heures.",
+   "Entre-temps, Sydney (UTC+11 en été austral) fête la nouvelle année à 14 h, heure de Paris, et New York (UTC−5) le 1er janvier à 6 h, heure de Paris."
+  ],
+  "s": [
+   [
+    "IANA, Time Zone Database (base de données des fuseaux horaires), version 2026e",
+    "https://www.iana.org/time-zones"
+   ]
+  ],
+  "n": "Il s’agit des lieux habités : la base IANA ne recense aucun fuseau de lieu habité en dehors de l’intervalle UTC−11 à UTC+14. Les Samoa (indépendantes), voisines des Samoa américaines, sont à UTC+13 : elles fêtent le Nouvel An parmi les premières. Les décalages d’été (Sydney) sont ceux en vigueur au 1er janvier 2027."
  }
 }
