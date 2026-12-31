@@ -1,0 +1,118 @@
+{
+ "id": "043",
+ "url": "https://oscar-odg.fr/episodes/043-les-10-000-heures-qu-on-ne-voit-pas/",
+ "titre": "Les 10 000 heures qu’on ne voit pas",
+ "theme": "Savoir-faire",
+ "disciplines": "Mathématiques · Éducation physique et sportive · Éducation musicale",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "4 h par jour × 5 jours × 50 semaines = 1 000 h par an : 10 000 heures, c’est dix ans à ce rythme.",
+ "accroche": "Quand on voit un musicien, une sportive ou un artisan réussir un geste parfait, on ne voit que quelques secondes. On ne voit pas les années d’entraînement derrière. Combien de temps faut-il pour devenir très bon ?",
+ "objectifs": [
+  "Calculer un volume horaire annuel à partir d’un rythme d’entraînement.",
+  "Convertir des heures en années selon différents rythmes.",
+  "Comprendre ce qu’est une pratique ciblée pour progresser.",
+  "Savoir qu’un ordre de grandeur n’est pas une règle universelle.",
+  "Réfléchir à son propre temps de pratique."
+ ],
+ "cours": [
+  {
+   "t": "1. D’où vient le chiffre de 10 000 heures ?",
+   "p": "Le chiffre de 10 000 heures vient d’études menées sur des experts, notamment des musiciens, par le psychologue Anders Ericsson et ses collègues (1993). Ils se sont intéressés au temps passé à s’entraîner de façon ciblée pour progresser, ce qu’ils appellent la « pratique délibérée »."
+  },
+  {
+   "t": "2. Que représentent 10 000 heures ?",
+   "p": "À raison de 4 heures par jour, 5 jours par semaine et 50 semaines par an, on cumule 4 × 5 × 50 = 1 000 heures par an. Il faut donc dix ans pour atteindre 10 000 heures. À 1 heure par jour, tous les jours, il en faudrait plus de 27."
+  },
+  {
+   "t": "3. S’entraîner, ce n’est pas seulement répéter",
+   "p": "Ce qui compte n’est pas seulement le nombre d’heures, mais la façon de s’entraîner : se fixer un objectif précis, travailler ce qu’on ne maîtrise pas encore, recevoir des retours et corriger ses erreurs. Répéter ce qu’on sait déjà faire fait moins progresser."
+  },
+  {
+   "t": "4. Un ordre de grandeur, pas un seuil magique",
+   "p": "Les 10 000 heures ne sont pas une règle : le temps nécessaire varie selon les domaines et les personnes. Ce chiffre rappelle surtout qu’un geste maîtrisé cache un très grand nombre d’heures de travail, que le spectateur ne voit pas."
+  }
+ ],
+ "reperes": [
+  [
+   "4 h",
+   "d’entraînement par jour (hypothèse)"
+  ],
+  [
+   "5 j × 50 sem.",
+   "rythme de travail retenu"
+  ],
+  [
+   "1 000 h",
+   "par an à ce rythme"
+  ],
+  [
+   "10 000 h",
+   "ordre de grandeur issu d’études sur les experts"
+  ],
+  [
+   "10 ans",
+   "pour cumuler 10 000 h à ce rythme"
+  ],
+  [
+   "≈ 27 ans",
+   "à 1 h par jour, tous les jours"
+  ]
+ ],
+ "calcul": [
+  "À 4 heures par jour, 5 jours par semaine et 50 semaines par an : 4 × 5 × 50 = 1 000 heures par an.",
+  "10 000 heures ÷ 1 000 heures par an = 10 ans.",
+  "Le chiffre de 10 000 heures vient d’études sur la pratique délibérée des experts (Ericsson et al., 1993). C’est un ordre de grandeur, pas un seuil universel."
+ ],
+ "limites": "Le rythme de 4 heures par jour est une hypothèse pour le calcul. Les 10 000 heures ne garantissent pas de devenir expert, et certains le deviennent avec moins : la qualité de l’entraînement, l’âge, le domaine et d’autres facteurs comptent aussi.",
+ "activites": [
+  {
+   "q": "Calcul. Vérifie le nombre d’heures par an à 4 h par jour, 5 jours par semaine, 50 semaines par an.",
+   "r": "4 × 5 × 50 = 1 000 heures par an."
+  },
+  {
+   "q": "Rythme. Combien d’années faut-il pour atteindre 10 000 heures à 1 heure par jour, 365 jours par an ?",
+   "r": "10 000 ÷ 365 ≈ 27,4 ans."
+  },
+  {
+   "q": "Rythme. Et à 2 heures par jour, 6 jours par semaine, 48 semaines par an ?",
+   "r": "2 × 6 × 48 = 576 h par an ; 10 000 ÷ 576 ≈ 17,4 ans."
+  },
+  {
+   "q": "Et toi ? Choisis une activité que tu pratiques. Estime ton nombre d’heures par semaine, puis par an.",
+   "r": "Réponse personnelle : heures par semaine × nombre de semaines de pratique dans l’année."
+  },
+  {
+   "q": "Esprit critique. Deux personnes ont chacune 10 000 heures de pratique. Seront-elles forcément au même niveau ? Pourquoi ?",
+   "r": "Non : la façon de s’entraîner, les retours reçus, l’âge de départ et le domaine comptent. Le nombre d’heures n’est qu’un des facteurs."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Pratique délibérée",
+   "entraînement ciblé, avec un objectif précis, pour améliorer ce qu’on ne maîtrise pas encore."
+  ],
+  [
+   "Expert",
+   "personne qui a atteint un très haut niveau dans un domaine."
+  ],
+  [
+   "Volume horaire",
+   "nombre total d’heures consacrées à une activité."
+  ],
+  [
+   "Hypothèse",
+   "supposition posée pour pouvoir faire un calcul."
+  ],
+  [
+   "Ordre de grandeur",
+   "valeur approchée qui donne une idée de la taille d’un nombre."
+  ]
+ ],
+ "sources": [
+  [
+   "Ericsson, Krampe et Tesch-Römer, « The role of deliberate practice in the acquisition of expert performance », Psychological Review (1993)",
+   "https://doi.org/10.1037/0033-295X.100.3.363"
+  ]
+ ]
+}

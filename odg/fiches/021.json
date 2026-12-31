@@ -1,0 +1,139 @@
+{
+ "id": "021",
+ "url": "https://oscar-odg.fr/episodes/021-un-atome-de-la-taille-d-un-stade/",
+ "titre": "Un atome de la taille d’un stade",
+ "theme": "L’infiniment petit",
+ "disciplines": "Physique-chimie · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Atome d’hydrogène : environ 0,1 nanomètre ; son noyau : environ 1,7 femtomètre. Si l’atome mesurait 100 m, le noyau ferait environ 1,6 mm.",
+ "accroche": "Tout ce qui nous entoure, l’air, l’eau, notre corps, est fait d’atomes. Pourtant, un atome est presque entièrement vide. Comment le sait-on, et pourquoi ne passons-nous pas à travers les murs ?",
+ "objectifs": [
+  "Décrire la structure d’un atome : un noyau et des électrons.",
+  "Comparer la taille d’un atome et celle de son noyau.",
+  "Utiliser les puissances de 10 et les préfixes nano et femto.",
+  "Savoir que presque toute la masse d’un atome est dans son noyau.",
+  "Connaître l’expérience qui a révélé le noyau atomique."
+ ],
+ "cours": [
+  {
+   "t": "1. De quoi est fait un atome ?",
+   "p": "Un atome est formé d’un noyau, au centre, et d’électrons autour. Le noyau contient des protons, de charge électrique positive, et généralement des neutrons, sans charge. Les électrons ont une charge négative. L’atome le plus simple est l’hydrogène : un seul proton pour noyau et un seul électron."
+  },
+  {
+   "t": "2. Des tailles vertigineuses",
+   "p": "Un atome d’hydrogène mesure environ 0,1 nanomètre, c’est-à-dire 0,000 000 000 1 m, ou 10⁻¹⁰ m. Son noyau, le proton, a un rayon d’environ 0,84 femtomètre, soit un diamètre d’environ 1,7 femtomètre (1 fm = 10⁻¹⁵ m). Le noyau est donc environ 60 000 fois plus petit que l’atome. Un atome n’a pas de bord net : les électrons ne sont pas de petites billes qui tournent comme des planètes, ils occupent une sorte de nuage autour du noyau. La taille de l’atome est donc un ordre de grandeur."
+  },
+  {
+   "t": "3. Toute la masse au centre",
+   "p": "Un proton est environ 1 836 fois plus lourd qu’un électron. Dans un atome d’hydrogène, le noyau représente donc plus de 99,9 % de la masse. Presque toute la matière est concentrée dans un point minuscule ; le reste de l’atome est occupé par les électrons, très légers, et par du vide."
+  },
+  {
+   "t": "4. Comment l’a-t-on découvert ?",
+   "p": "Au début du XXᵉ siècle, Hans Geiger et Ernest Marsden envoient des particules alpha sur une très fine feuille d’or. La plupart la traversent sans être déviées, mais quelques-unes rebondissent presque vers l’arrière. En 1911, Ernest Rutherford en tire la conclusion : la charge positive et presque toute la masse de l’atome sont concentrées dans un noyau minuscule. Le reste de l’atome est presque vide."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 0,1 nm",
+   "diamètre d’un atome d’hydrogène (10⁻¹⁰ m)"
+  ],
+  [
+   "≈ 1,7 fm",
+   "diamètre d’un proton (1,7 × 10⁻¹⁵ m)"
+  ],
+  [
+   "≈ 60 000",
+   "fois : l’atome est plus grand que son noyau"
+  ],
+  [
+   "1 836",
+   "fois : le proton est plus lourd que l’électron"
+  ],
+  [
+   "> 99,9 %",
+   "de la masse de l’atome d’hydrogène est dans le noyau"
+  ],
+  [
+   "1911",
+   "Rutherford démontre l’existence du noyau"
+  ]
+ ],
+ "calcul": [
+  "Atome d’hydrogène : environ 0,1 nanomètre de diamètre, soit 10⁻¹⁰ m.",
+  "Proton : environ 1,7 femtomètre de diamètre, soit 1,7 × 10⁻¹⁵ m.",
+  "Rapport : 10⁻¹⁰ ÷ (1,7 × 10⁻¹⁵) ≈ 60 000. Le noyau est environ 60 000 fois plus petit que l’atome.",
+  "Changement d’échelle : si l’atome mesurait 100 m, comme un terrain de football, le noyau mesurerait 100 m ÷ 60 000 ≈ 0,0016 m, soit environ 1,6 mm : un grain de sable au centre du stade."
+ ],
+ "limites": "Un atome n’a pas de frontière nette, et la taille d’un proton se mesure par son « rayon de charge ». Les valeurs sont donc des ordres de grandeur. La comparaison avec un stade montre le rapport des tailles, mais pas la réalité du mouvement des électrons, qui n’ont pas de trajectoire comme des planètes.",
+ "activites": [
+  {
+   "q": "Puissances de 10. Écris 0,1 nanomètre et 1,7 femtomètre en mètres, sous forme de puissances de 10.",
+   "r": "0,1 nm = 10⁻¹⁰ m ; 1,7 fm = 1,7 × 10⁻¹⁵ m."
+  },
+  {
+   "q": "Calcul. Vérifie que le noyau est environ 60 000 fois plus petit que l’atome.",
+   "r": "10⁻¹⁰ ÷ (1,7 × 10⁻¹⁵) = 10⁵ ÷ 1,7 ≈ 58 800, soit environ 60 000."
+  },
+  {
+   "q": "Changement d’échelle. Si l’atome avait 1 km de diamètre, quelle serait la taille de son noyau ?",
+   "r": "1 000 m ÷ 60 000 ≈ 0,017 m, soit environ 1,7 cm : une bille au milieu d’une ville."
+  },
+  {
+   "q": "Masse. Le proton est 1 836 fois plus lourd que l’électron. Quelle part de la masse de l’atome d’hydrogène se trouve dans le noyau ?",
+   "r": "1 836 ÷ (1 836 + 1) ≈ 0,9995, soit plus de 99,9 %."
+  },
+  {
+   "q": "Vrai ou faux ? « Les électrons tournent autour du noyau comme des planètes autour du Soleil. »",
+   "r": "Faux. C’est une image ancienne. Les électrons n’ont pas de trajectoire précise : on décrit leur présence par un nuage de probabilité autour du noyau."
+  },
+  {
+   "q": "Réflexion. Si les atomes sont presque vides, pourquoi ta main ne traverse-t-elle pas la table ?",
+   "r": "Parce que les électrons des atomes de ta main et ceux de la table se repoussent : ce sont des forces électriques qui nous empêchent de passer, pas de la matière « pleine »."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Atome",
+   "plus petite partie d’un élément chimique, formée d’un noyau et d’électrons."
+  ],
+  [
+   "Noyau",
+   "centre de l’atome, formé de protons et de neutrons ; il contient presque toute la masse."
+  ],
+  [
+   "Proton",
+   "particule du noyau, de charge positive."
+  ],
+  [
+   "Électron",
+   "particule très légère, de charge négative, présente autour du noyau."
+  ],
+  [
+   "Nanomètre (nm)",
+   "un milliardième de mètre, 10⁻⁹ m."
+  ],
+  [
+   "Femtomètre (fm)",
+   "un millionième de milliardième de mètre, 10⁻¹⁵ m."
+  ]
+ ],
+ "sources": [
+  [
+   "NIST (CODATA), rayon de Bohr : 5,29 × 10⁻¹¹ m, base de la taille de l’atome d’hydrogène (environ 0,1 nm de diamètre)",
+   "https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0"
+  ],
+  [
+   "NIST (CODATA 2022), rayon de charge du proton : 0,840 75 fm",
+   "https://physics.nist.gov/cgi-bin/cuu/Value?rp"
+  ],
+  [
+   "NIST (CODATA), rapport des masses du proton et de l’électron : 1 836,15",
+   "https://physics.nist.gov/cgi-bin/cuu/Value?mpsme"
+  ],
+  [
+   "E. Rutherford, « The scattering of α and β particles by matter and the structure of the atom », Philosophical Magazine (1911)",
+   "https://doi.org/10.1080/14786440508637080"
+  ]
+ ]
+}

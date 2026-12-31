@@ -1,0 +1,142 @@
+{
+ "id": "002",
+ "url": "https://oscar-odg.fr/episodes/002-l-humanite-dans-un-coup-de-pinceau/",
+ "titre": "L’humanité dans un coup de pinceau",
+ "theme": "Temps et histoire",
+ "disciplines": "Sciences de la vie et de la Terre · Histoire · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "4,54 milliards d’années ramenés aux 330 m de la tour Eiffel : Homo sapiens, environ 300 000 ans, n’en occupe que 2,2 cm au sommet.",
+ "accroche": "Notre espèce a construit des villes, écrit des livres et marché sur la Lune. Pourtant, à l’échelle de l’histoire de la Terre, elle vient tout juste d’arriver. Comment représenter des durées aussi immenses, et comment les a-t-on mesurées ?",
+ "objectifs": [
+  "Connaître l’âge de la Terre et l’ancienneté de notre espèce.",
+  "Utiliser une échelle pour représenter des durées très longues.",
+  "Calculer avec la proportionnalité.",
+  "Savoir que l’on date les roches et les fossiles grâce à des méthodes physiques.",
+  "Situer quelques grands événements de l’histoire de la vie."
+ ],
+ "cours": [
+  {
+   "t": "1. Une planète de 4,54 milliards d’années",
+   "p": "La Terre s’est formée il y a environ 4,54 milliards d’années. On le sait grâce à la radioactivité : certains atomes présents dans les roches et les météorites se transforment très lentement, à un rythme connu. En mesurant ce qu’il en reste, on calcule l’âge de la roche, comme avec un sablier."
+  },
+  {
+   "t": "2. L’arrivée de notre espèce",
+   "p": "Les plus anciens fossiles connus d’Homo sapiens ont été découverts à Jebel Irhoud, au Maroc. Ils ont été datés d’environ 315 000 ans, à 34 000 ans près, en mesurant la lumière emprisonnée dans des silex chauffés par le feu : c’est la thermoluminescence. On retient environ 300 000 ans. Ces fossiles montrent que l’apparition de notre espèce a concerné toute l’Afrique."
+  },
+  {
+   "t": "3. La tour Eiffel comme frise du temps",
+   "p": "Pour se représenter ces durées, on les place sur la tour Eiffel : sa base correspond à la formation de la Terre, son sommet à aujourd’hui. Chaque mètre représente alors environ 13,8 millions d’années, et chaque centimètre environ 138 000 ans. Les dinosaures non aviens, disparus il y a 66 millions d’années, s’éteignent à moins de 5 m du sommet."
+  },
+  {
+   "t": "4. Notre histoire tient en 2,2 cm",
+   "p": "Les 300 000 ans d’Homo sapiens ne représentent que 2,2 cm au sommet des 330 m : l’épaisseur d’un coup de pinceau. La grande pyramide de Khéops, construite il y a environ 4 500 ans, se trouve à un tiers de millimètre du sommet. Une vie humaine de 80 ans y occupe quelques millièmes de millimètre."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 4,54 milliards",
+   "d’années : l’âge de la Terre"
+  ],
+  [
+   "≈ 300 000 ans",
+   "les plus anciens fossiles d’Homo sapiens"
+  ],
+  [
+   "66 millions",
+   "d’années : la fin des dinosaures non aviens"
+  ],
+  [
+   "330 m",
+   "la hauteur de la tour Eiffel, notre frise"
+  ],
+  [
+   "≈ 13,8 millions",
+   "d’années par mètre de tour"
+  ],
+  [
+   "≈ 2,2 cm",
+   "la place de notre espèce au sommet"
+  ]
+ ],
+ "calcul": [
+  "La Terre a environ 4,54 milliards d’années (Dalrymple, 2001). Les plus anciens fossiles connus d’Homo sapiens ont environ 300 000 ans (Jebel Irhoud, Maroc ; Hublin et al., 2017).",
+  "On ramène toute l’histoire de la Terre aux 330 m de la tour Eiffel : 300 000 ÷ 4,54 milliards × 330 m ≈ 0,022 m.",
+  "Toute l’histoire de notre espèce tient donc dans environ 2,2 cm au sommet de la tour : l’épaisseur d’un coup de pinceau."
+ ],
+ "limites": "L’âge des plus anciens fossiles d’Homo sapiens comporte une marge d’incertitude (315 000 ans à 34 000 ans près) et pourrait changer avec de nouvelles découvertes. La frise ne montre que des durées : elle ne dit rien de la vitesse des changements biologiques.",
+ "activites": [
+  {
+   "q": "Échelle. Sur la tour Eiffel de 330 m, combien d’années représente un mètre ? Et un centimètre ?",
+   "r": "4 540 000 000 ÷ 330 ≈ 13,8 millions d’années par mètre, donc environ 138 000 ans par centimètre."
+  },
+  {
+   "q": "Dinosaures. Les dinosaures non aviens ont disparu il y a 66 millions d’années. À quelle distance du sommet se trouve cet événement ?",
+   "r": "66 000 000 ÷ 13 760 000 ≈ 4,8 m sous le sommet."
+  },
+  {
+   "q": "Pyramides. La grande pyramide de Khéops a environ 4 500 ans. À quelle distance du sommet se trouve-t-elle ?",
+   "r": "4 500 ÷ 13 760 000 ≈ 0,00033 m, soit environ un tiers de millimètre."
+  },
+  {
+   "q": "Une vie. Quelle longueur occupe une vie de 80 ans sur cette frise ?",
+   "r": "80 ÷ 13 760 000 ≈ 0,0000058 m, soit environ 6 millièmes de millimètre."
+  },
+  {
+   "q": "Proportion. Quelle fraction de l’histoire de la Terre notre espèce représente-t-elle ?",
+   "r": "300 000 ÷ 4 540 000 000 ≈ 0,000066, soit environ 0,007 %."
+  },
+  {
+   "q": "Vrai ou faux ? « Les humains et les dinosaures non aviens ont vécu à la même époque. »",
+   "r": "Faux. Plus de 65 millions d’années séparent la fin des dinosaures non aviens des premiers Homo sapiens."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Homo sapiens",
+   "nom scientifique de notre espèce."
+  ],
+  [
+   "Fossile",
+   "reste ou trace d’un être vivant conservé dans la roche."
+  ],
+  [
+   "Datation",
+   "méthode qui permet de connaître l’âge d’une roche, d’un fossile ou d’un objet."
+  ],
+  [
+   "Radioactivité",
+   "transformation lente et régulière de certains atomes, utilisée pour dater les roches."
+  ],
+  [
+   "Thermoluminescence",
+   "méthode de datation qui mesure la lumière libérée par un objet chauffé."
+  ],
+  [
+   "Frise chronologique",
+   "représentation des événements sur une ligne, à l’échelle du temps."
+  ]
+ ],
+ "sources": [
+  [
+   "Hublin et al., « New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens », Nature (2017)",
+   "https://doi.org/10.1038/nature22336"
+  ],
+  [
+   "Dalrymple, « The age of the Earth in the twentieth century: a problem (mostly) solved », Geological Society, London, Special Publications (2001)",
+   "https://doi.org/10.1144/GSL.SP.2001.190.01.14"
+  ],
+  [
+   "Richter et al., « The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age », Nature (2017) : 315 000 ± 34 000 ans, par thermoluminescence",
+   "https://doi.org/10.1038/nature22335"
+  ],
+  [
+   "Natural History Museum (Londres), « How an asteroid ended the age of the dinosaurs » : 66 millions d’années",
+   "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
+  ],
+  [
+   "Encyclopædia Britannica, pyramides de Gizeh",
+   "https://www.britannica.com/topic/Pyramids-of-Giza"
+  ]
+ ]
+}

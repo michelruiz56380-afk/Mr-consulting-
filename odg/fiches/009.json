@@ -1,0 +1,130 @@
+{
+ "id": "009",
+ "url": "https://oscar-odg.fr/episodes/009-tout-l-or-du-monde-dans-un-cube/",
+ "titre": "Tout l’or du monde dans un cube",
+ "theme": "Nombres et argent",
+ "disciplines": "Mathématiques · Physique-chimie · Géographie",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Environ 223 000 tonnes d’or extraites dans toute l’histoire tiendraient dans un cube de 22,6 m de côté : à peine moins long qu’un court de tennis (23,77 m).",
+ "accroche": "L’or fait rêver depuis des millénaires : bijoux, pièces, lingots, composants électroniques. On imagine des montagnes de métal précieux. Pourtant, tout l’or jamais extrait tiendrait sur un terrain de tennis. Comment est-ce possible ?",
+ "objectifs": [
+  "Comprendre la notion de masse volumique.",
+  "Passer d’une masse à un volume.",
+  "Calculer le côté d’un cube à partir de son volume, avec la racine cubique.",
+  "Savoir pourquoi presque tout l’or extrait existe encore.",
+  "Comparer un volume à des objets familiers."
+ ],
+ "cours": [
+  {
+   "t": "1. Combien d’or a-t-on extrait ?",
+   "p": "Selon le World Gold Council, environ 222 600 tonnes d’or ont été extraites des mines dans toute l’histoire de l’humanité. Environ les deux tiers l’ont été depuis 1950 : l’exploitation de l’or s’est beaucoup accélérée au cours des dernières décennies. Le stock d’or présent aujourd’hui à la surface de la Terre est estimé à environ 224 200 tonnes."
+  },
+  {
+   "t": "2. Un métal très dense",
+   "p": "La masse volumique indique la masse d’un matériau par unité de volume. Celle de l’or pur est de 19,3 tonnes par mètre cube : un cube d’or de 1 m de côté pèserait 19,3 tonnes, autant que plusieurs voitures. L’eau, elle, ne pèse qu’une tonne par mètre cube : l’or est 19,3 fois plus lourd que l’eau à volume égal."
+  },
+  {
+   "t": "3. Du poids au volume",
+   "p": "Pour connaître le volume occupé par tout cet or, on divise la masse par la masse volumique : 223 000 ÷ 19,3 ≈ 11 550 m³. Pour trouver le côté du cube correspondant, on cherche le nombre qui, multiplié trois fois par lui-même, donne ce volume : c’est la racine cubique. On trouve environ 22,6 m."
+  },
+  {
+   "t": "4. Un métal qui ne disparaît presque pas",
+   "p": "L’or ne rouille pas et s’abîme très peu avec le temps. Il est fondu, transformé, recyclé, mais rarement perdu : c’est pourquoi le stock actuel est proche de la quantité totale extraite. L’or des bijoux d’aujourd’hui a peut-être déjà servi, il y a des siècles, à frapper des pièces de monnaie."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 222 600 t",
+   "d’or extraites dans toute l’histoire"
+  ],
+  [
+   "≈ 2/3",
+   "extraites depuis 1950"
+  ],
+  [
+   "19,3 t/m³",
+   "masse volumique de l’or pur"
+  ],
+  [
+   "≈ 11 550 m³",
+   "volume de tout cet or"
+  ],
+  [
+   "≈ 22,6 m",
+   "côté du cube"
+  ],
+  [
+   "23,77 m",
+   "longueur d’un court de tennis"
+  ]
+ ],
+ "calcul": [
+  "Selon le World Gold Council, environ 222 600 tonnes d’or ont été extraites dans toute l’histoire ; le stock total en surface est estimé à environ 224 000 tonnes. Le film retient environ 223 000 tonnes.",
+  "L’or est très dense : 19,3 tonnes par mètre cube. 223 000 ÷ 19,3 ≈ 11 550 m³.",
+  "Un cube de 11 550 m³ a un côté d’environ 22,6 m (22,6 × 22,6 × 22,6 ≈ 11 540). C’est à peine moins long qu’un court de tennis (23,77 m)."
+ ],
+ "limites": "La quantité d’or extraite au cours de l’histoire est une estimation, surtout pour les périodes anciennes. Le calcul suppose de l’or pur, sans vide entre les morceaux : en réalité, une partie de l’or existe sous forme d’alliages, dans les bijoux par exemple.",
+ "activites": [
+  {
+   "q": "Masse volumique. Quelle est la masse d’un lingot d’or de 1 litre (0,001 m³) ?",
+   "r": "19,3 t/m³ × 0,001 m³ = 0,0193 t, soit 19,3 kg."
+  },
+  {
+   "q": "Volume. Vérifie le volume de 223 000 tonnes d’or.",
+   "r": "223 000 ÷ 19,3 ≈ 11 550 m³."
+  },
+  {
+   "q": "Racine cubique. Vérifie que 22,6 × 22,6 × 22,6 donne bien environ 11 550.",
+   "r": "22,6 × 22,6 = 510,76 ; 510,76 × 22,6 ≈ 11 543 m³. C’est très proche."
+  },
+  {
+   "q": "Comparaison. Une piscine de 50 m × 25 m × 2 m contient 2 500 m³. Combien de piscines remplirait tout cet or ?",
+   "r": "11 550 ÷ 2 500 ≈ 4,6 piscines."
+  },
+  {
+   "q": "Depuis 1950. Environ deux tiers de l’or ont été extraits depuis 1950. Combien de tonnes cela représente-t-il ?",
+   "r": "2/3 × 222 600 ≈ 148 400 tonnes."
+  },
+  {
+   "q": "Vrai ou faux ? « Si l’on doublait la masse d’or, le côté du cube doublerait aussi. »",
+   "r": "Faux. Le volume doublerait, mais le côté ne serait multiplié que par la racine cubique de 2, soit environ 1,26 : il passerait de 22,6 à environ 28,5 m."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Masse volumique",
+   "masse d’un matériau par unité de volume, en tonnes par mètre cube par exemple."
+  ],
+  [
+   "Volume",
+   "place occupée par un objet, en mètres cubes."
+  ],
+  [
+   "Racine cubique",
+   "nombre qui, multiplié trois fois par lui-même, donne le nombre de départ."
+  ],
+  [
+   "Stock",
+   "quantité totale de matière disponible à un moment donné."
+  ],
+  [
+   "Alliage",
+   "mélange d’un métal avec d’autres éléments, comme l’or des bijoux."
+  ]
+ ],
+ "sources": [
+  [
+   "World Gold Council, « How much gold has been mined? » : environ 222 600 tonnes extraites, deux tiers depuis 1950, stock de 224 200 tonnes fin du 3ᵉ trimestre 2026, cube d’environ 22,6 m",
+   "https://www.gold.org/goldhub/data/how-much-gold"
+  ],
+  [
+   "US Geological Survey, « Prospecting for Gold in the United States » : masse volumique de l’or pur, 19,3",
+   "https://pubs.usgs.gov/gip/prospect1/goldgip.html"
+  ],
+  [
+   "Fédération internationale de tennis (ITF), « Rules of Tennis 2026 » : court de 23,77 m de long",
+   "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf"
+  ]
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "005",
+ "url": "https://oscar-odg.fr/episodes/005-la-terre-est-une-pomme/",
+ "titre": "La Terre est une pomme",
+ "theme": "Terre et océans",
+ "disciplines": "Sciences de la vie et de la Terre · Physique-chimie · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Le forage de Kola, 12 262 m, le trou le plus profond jamais creusé, ne ferait que 0,096 mm sur une pomme de 10 cm : moins que l’épaisseur d’une feuille de papier.",
+ "accroche": "On envoie des sondes au-delà du système solaire, mais on n’a jamais réussi à percer la Terre au-delà de 12 km. Que cache l’intérieur de notre planète, et comment le connaît-on sans y être allé ?",
+ "objectifs": [
+  "Connaître la structure interne de la Terre : croûte, manteau, noyau.",
+  "Comparer la profondeur du forage le plus profond au rayon de la Terre.",
+  "Construire un modèle réduit avec un coefficient d’échelle.",
+  "Savoir pourquoi il est si difficile de forer très profond.",
+  "Distinguer croûte océanique et croûte continentale."
+ ],
+ "cours": [
+  {
+   "t": "1. Le trou le plus profond du monde",
+   "p": "En 1970, des scientifiques soviétiques ont commencé à forer un trou sur la presqu’île de Kola, au nord-ouest de la Russie. Leur but n’était pas de trouver du pétrole, mais d’étudier la croûte terrestre et d’atteindre si possible sa limite avec la couche suivante, le manteau. Il a fallu environ 20 ans pour atteindre 12 262 m de profondeur. Le forage a été arrêté en 1992."
+  },
+  {
+   "t": "2. Pourquoi s’arrêter là ?",
+   "p": "Plus on descend, plus il fait chaud. Au fond du forage de Kola, les roches, vieilles de 2,7 milliards d’années, étaient à environ 180 °C, bien plus que prévu. Avec une telle chaleur, le forage devenait trop difficile, et les ingénieurs ont dû abandonner."
+  },
+  {
+   "t": "3. Les couches de la Terre",
+   "p": "La Terre mesure environ 12 750 km de diamètre. Sa couche externe, la croûte, est très fine : environ 5 km sous les océans, environ 30 km en moyenne sous les continents, jusqu’à 100 km sous les grandes chaînes de montagnes. En dessous, le manteau, une roche dense et chaude, s’étend sur environ 2 900 km. Au centre se trouve le noyau : un noyau externe liquide d’environ 2 200 km d’épaisseur, puis une graine solide d’environ 1 250 km."
+  },
+  {
+   "t": "4. Connaître l’intérieur sans y aller",
+   "p": "Puisqu’on ne peut pas descendre au centre de la Terre, on l’étudie à distance. Les ondes produites par les séismes traversent la planète : leur vitesse et leur trajet changent selon les matériaux rencontrés. En les enregistrant partout dans le monde, les géologues ont pu dessiner les couches de la Terre."
+  }
+ ],
+ "reperes": [
+  [
+   "12 262 m",
+   "profondeur du forage de Kola, record du monde"
+  ],
+  [
+   "6 371 km",
+   "rayon moyen de la Terre"
+  ],
+  [
+   "≈ 30 km",
+   "épaisseur moyenne de la croûte sous les continents"
+  ],
+  [
+   "≈ 5 km",
+   "épaisseur de la croûte sous les océans"
+  ],
+  [
+   "≈ 2 900 km",
+   "épaisseur du manteau"
+  ],
+  [
+   "0,096 mm",
+   "le forage sur une pomme de 10 cm"
+  ]
+ ],
+ "calcul": [
+  "Le forage superprofond de Kola, en Russie, a atteint environ 12,26 km de profondeur. Le rayon moyen de la Terre est de 6 371 km.",
+  "On réduit la Terre à une pomme de 10 cm, donc 5 cm de rayon : 12,26 ÷ 6 371 × 50 mm ≈ 0,096 mm.",
+  "Le trou le plus profond jamais creusé par l’humain ne traverserait même pas la peau de la pomme : c’est moins que l’épaisseur d’une feuille de papier (environ 0,1 mm)."
+ ],
+ "limites": "Les sources donnent 12 261 ou 12 262 m selon les arrondis. La Terre n’est pas une sphère parfaite et l’épaisseur de la croûte varie beaucoup d’un endroit à l’autre. La pomme ne sert qu’à comparer des longueurs.",
+ "activites": [
+  {
+   "q": "Proportion. Quelle part du rayon de la Terre le forage de Kola représente-t-il ?",
+   "r": "12,262 ÷ 6 371 ≈ 0,0019, soit environ 0,2 %."
+  },
+  {
+   "q": "Échelle. Sur la pomme de 10 cm (5 cm de rayon), quelle épaisseur aurait la croûte continentale de 30 km ?",
+   "r": "30 ÷ 6 371 × 50 mm ≈ 0,24 mm."
+  },
+  {
+   "q": "Échelle. Et le manteau, épais d’environ 2 900 km ?",
+   "r": "2 900 ÷ 6 371 × 50 mm ≈ 22,8 mm, soit presque la moitié du rayon de la pomme."
+  },
+  {
+   "q": "Comparaison. Combien de forages de Kola faudrait-il mettre bout à bout pour traverser la croûte continentale moyenne ?",
+   "r": "30 ÷ 12,262 ≈ 2,4 forages."
+  },
+  {
+   "q": "Réflexion. Pourquoi est-il plus facile d’envoyer une sonde à des milliards de kilomètres que de forer à 15 km de profondeur ?",
+   "r": "Dans l’espace, la sonde avance presque sans obstacle. Sous terre, il faut briser la roche, résister à la chaleur et à la pression, qui augmentent avec la profondeur."
+  },
+  {
+   "q": "Vrai ou faux ? « Le forage de Kola a atteint le manteau terrestre. »",
+   "r": "Faux. Il est resté dans la croûte : c’était l’objectif, mais il n’a pas été atteint."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Croûte",
+   "couche externe et solide de la Terre, très fine par rapport au reste."
+  ],
+  [
+   "Manteau",
+   "épaisse couche de roche dense et chaude située sous la croûte."
+  ],
+  [
+   "Noyau",
+   "partie centrale de la Terre, faite d’un alliage de fer et de nickel, liquide à l’extérieur et solide au centre."
+  ],
+  [
+   "Forage",
+   "trou creusé dans le sol avec une machine."
+  ],
+  [
+   "Onde sismique",
+   "vibration produite par un séisme qui se propage à l’intérieur de la Terre."
+  ],
+  [
+   "Échelle",
+   "rapport entre une longueur sur un modèle et la longueur réelle."
+  ]
+ ],
+ "sources": [
+  [
+   "Guinness World Records, « Deepest penetration into the Earth’s crust » : forage de Kola, commencé le 24 mai 1970",
+   "https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust"
+  ],
+  [
+   "Scientific American, « How deep is the deepest hole in the world? » : 12 262 m, environ 20 ans de forage, roches de 2,7 milliards d’années à environ 180 °C, arrêt en 1992",
+   "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+  ],
+  [
+   "US Geological Survey, « Inside the Earth » : épaisseurs de la croûte, du manteau et du noyau",
+   "https://pubs.usgs.gov/gip/dynamic/inside.html"
+  ],
+  [
+   "NASA, Earth Fact Sheet : rayon moyen de 6 371 km, circonférence équatoriale de 40 075 km",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  ]
+ ]
+}

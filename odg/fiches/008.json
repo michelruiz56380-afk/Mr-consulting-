@@ -1,0 +1,147 @@
+{
+ "id": "008",
+ "url": "https://oscar-odg.fr/episodes/008-trente-trois-tours-eiffel-sous-l-ocean/",
+ "titre": "Trente-trois tours Eiffel sous l’océan",
+ "theme": "Terre et océans",
+ "disciplines": "Sciences de la vie et de la Terre · Physique-chimie · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Challenger Deep : environ 10 935 m de profondeur. 33 tours Eiffel de 330 m font 10 890 m : la dernière pointe resterait à 45 m sous la surface.",
+ "accroche": "Le point le plus profond de l’océan est plus loin sous la mer que le sommet de l’Everest n’est au-dessus. Il y règne une nuit totale et une pression écrasante. Comment l’homme a-t-il pu y descendre ?",
+ "objectifs": [
+  "Situer le point le plus profond de l’océan et comparer sa profondeur à la profondeur moyenne.",
+  "Comprendre comment se forment les fosses océaniques.",
+  "Savoir que la lumière du Soleil ne pénètre que les premières centaines de mètres de l’océan.",
+  "Calculer la pression de l’eau en profondeur.",
+  "Connaître la première descente humaine au fond de l’océan."
+ ],
+ "cours": [
+  {
+   "t": "1. La fosse des Mariannes",
+   "p": "Dans l’ouest de l’océan Pacifique, la fosse des Mariannes est une immense tranchée du fond marin. Son point le plus bas, le Challenger Deep, se trouve à environ 10 935 m sous la surface, d’après des mesures réalisées en submersible. Les fosses océaniques se forment là où une plaque tectonique plonge sous une autre : c’est la subduction."
+  },
+  {
+   "t": "2. Bien plus profond que la moyenne",
+   "p": "La profondeur moyenne de l’océan est d’environ 3 682 m. Le Challenger Deep est donc environ trois fois plus profond. Si l’on y posait le mont Everest, dont la hauteur officielle est de 8 848,86 m, son sommet resterait encore à plus de 2 000 m sous la surface."
+  },
+  {
+   "t": "3. Dans le noir complet",
+   "p": "La lumière du Soleil est vite absorbée par l’eau. Les 200 premiers mètres forment la zone éclairée, dite euphotique. Au-delà, il ne reste presque plus de lumière, et en dessous d’environ 1 000 m, c’est l’obscurité totale. Au fond du Challenger Deep, aucune lumière du Soleil n’arrive : les seules lueurs sont celles des êtres vivants ou des projecteurs."
+  },
+  {
+   "t": "4. Une pression écrasante",
+   "p": "Plus on descend, plus le poids de l’eau au-dessus de nous augmente. La pression augmente d’environ une atmosphère tous les 10 m. Au fond du Challenger Deep, elle dépasse donc 1 000 fois la pression au niveau de la mer : plus d’une tonne sur chaque centimètre carré. C’est pourquoi on n’y descend que dans des engins spécialement conçus. Le 23 janvier 1960, Don Walsh et Jacques Piccard l’ont atteint pour la première fois, à bord du bathyscaphe Trieste."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 10 935 m",
+   "profondeur du Challenger Deep"
+  ],
+  [
+   "≈ 3 682 m",
+   "profondeur moyenne de l’océan"
+  ],
+  [
+   "8 848,86 m",
+   "hauteur officielle de l’Everest"
+  ],
+  [
+   "200 m",
+   "limite de la zone éclairée de l’océan"
+  ],
+  [
+   "≈ 1 100",
+   "atmosphères au fond du Challenger Deep"
+  ],
+  [
+   "1960",
+   "première descente humaine, à bord du Trieste"
+  ]
+ ],
+ "calcul": [
+  "Profondeur du Challenger Deep : environ 10 935 m (mesures en submersible).",
+  "Hauteur de la tour Eiffel : 330 m. 33 tours empilées : 33 × 330 = 10 890 m.",
+  "Il manque 10 935 − 10 890 = 45 m : la pointe de la 33ᵉ tour resterait à environ 45 m sous la surface.",
+  "Avec l’Everest : 10 935 − 8 849 ≈ 2 086 m. Son sommet resterait à plus de 2 km sous l’eau."
+ ],
+ "limites": "La profondeur exacte du Challenger Deep varie de quelques mètres selon les mesures et les méthodes. La comparaison avec la tour Eiffel ne parle que de longueurs : à de telles profondeurs, aucune structure ordinaire ne résisterait à la pression.",
+ "activites": [
+  {
+   "q": "Calcul. Combien de tours Eiffel de 330 m faudrait-il empiler pour atteindre exactement 10 935 m ?",
+   "r": "10 935 ÷ 330 ≈ 33,1 tours : 33 tours ne suffisent pas tout à fait."
+  },
+  {
+   "q": "Comparaison. Combien de fois le Challenger Deep est-il plus profond que la profondeur moyenne de l’océan ?",
+   "r": "10 935 ÷ 3 682 ≈ 3 : environ trois fois."
+  },
+  {
+   "q": "Everest. Si l’on posait l’Everest (8 849 m) au fond du Challenger Deep, à quelle profondeur serait son sommet ?",
+   "r": "10 935 − 8 849 = 2 086 m sous la surface."
+  },
+  {
+   "q": "Pression. La pression augmente d’une atmosphère tous les 10,06 m. Combien d’atmosphères s’ajoutent au fond du Challenger Deep ?",
+   "r": "10 935 ÷ 10,06 ≈ 1 087 atmosphères, auxquelles s’ajoute celle de l’air à la surface : environ 1 088 au total."
+  },
+  {
+   "q": "Lumière. Quelle part de la profondeur du Challenger Deep est éclairée par le Soleil, si la lumière utile ne dépasse pas 200 m ?",
+   "r": "200 ÷ 10 935 ≈ 0,018, soit moins de 2 %. Plus de 98 % de la profondeur est dans le noir."
+  },
+  {
+   "q": "Vrai ou faux ? « Au fond de l’océan, la pression est la même qu’à la surface, car l’eau ne pèse rien. »",
+   "r": "Faux. L’eau a une masse : plus il y en a au-dessus de nous, plus la pression augmente, d’environ une atmosphère tous les 10 m."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Fosse océanique",
+   "longue et profonde dépression du fond marin, là où une plaque plonge sous une autre."
+  ],
+  [
+   "Plaque tectonique",
+   "grand morceau de la couche rigide qui forme la surface de la Terre."
+  ],
+  [
+   "Subduction",
+   "plongée d’une plaque tectonique sous une autre."
+  ],
+  [
+   "Pression",
+   "force exercée sur une surface ; dans l’eau, elle augmente avec la profondeur."
+  ],
+  [
+   "Atmosphère (unité)",
+   "pression de l’air au niveau de la mer, environ 1 kg par centimètre carré."
+  ],
+  [
+   "Bathyscaphe",
+   "engin de plongée conçu pour descendre à très grande profondeur."
+  ]
+ ],
+ "sources": [
+  [
+   "Greenaway et al., « Revised depth of the Challenger Deep from submersible transects », Deep Sea Research Part I (2021) : environ 10 935 m",
+   "https://doi.org/10.1016/j.dsr.2021.103644"
+  ],
+  [
+   "NOAA National Ocean Service, « How deep is the ocean? » : profondeur moyenne de 3 682 m",
+   "https://oceanservice.noaa.gov/facts/oceandepth.html"
+  ],
+  [
+   "NOAA National Ocean Service, « How far does light travel in the ocean? » : zone éclairée de 200 m, obscurité sous 1 000 m",
+   "https://oceanservice.noaa.gov/facts/light_travel.html"
+  ],
+  [
+   "NOAA National Ocean Service, « How does pressure change with ocean depth? » : une atmosphère de plus tous les 10,06 m",
+   "https://oceanservice.noaa.gov/facts/pressure.html"
+  ],
+  [
+   "Office of Naval Research (US Navy), « Lucky Day: Navy Celebrates 60th Anniversary of Deepest Ocean Dive » : descente du Trieste le 23 janvier 1960",
+   "https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive"
+  ],
+  [
+   "China Daily, « Qomolangma remeasured at 8,848.86 m » (annonce conjointe de la Chine et du Népal, 2020)",
+   "https://govt.chinadaily.com.cn/s/202012/09/WS5fd09fc4498eaba5051bd741/qomolangma-remeasured-at-8-848-86-m.html"
+  ]
+ ]
+}

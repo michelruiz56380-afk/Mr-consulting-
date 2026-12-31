@@ -1,0 +1,134 @@
+{
+ "id": "007",
+ "url": "https://oscar-odg.fr/episodes/007-quatre-tours-de-la-terre-dans-notre-cerveau/",
+ "titre": "Quatre tours de la Terre dans notre cerveau",
+ "theme": "Le corps humain",
+ "disciplines": "Sciences de la vie et de la Terre · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Mises bout à bout, les fibres nerveuses de la substance blanche d’un adulte de 20 ans mesurent 149 000 à 176 000 km : environ quatre fois le tour de la Terre.",
+ "accroche": "Notre cerveau tient dans nos deux mains. Il renferme pourtant un réseau de fils si long qu’il pourrait faire plusieurs fois le tour de la planète. Comment mesure-t-on une telle longueur, et à quoi servent ces fils ?",
+ "objectifs": [
+  "Distinguer la substance grise et la substance blanche du cerveau.",
+  "Comprendre le rôle des fibres nerveuses et de la myéline.",
+  "Comparer de grandes longueurs à la circonférence de la Terre.",
+  "Calculer un pourcentage de diminution.",
+  "Comprendre comment on mesure sans tout mesurer : l’échantillonnage."
+ ],
+ "cours": [
+  {
+   "t": "1. Substance grise, substance blanche",
+   "p": "Le cerveau contient deux grands types de tissus. La substance grise rassemble surtout les corps cellulaires des neurones. La substance blanche est faite de leurs longs prolongements, les fibres nerveuses, qui relient les différentes régions du cerveau entre elles. Elle doit sa couleur claire à la myéline, une gaine graisseuse qui entoure beaucoup de ces fibres et accélère la transmission des messages."
+  },
+  {
+   "t": "2. Mesurer 176 000 km de fibres",
+   "p": "En 2003, une équipe danoise a étudié le cerveau de 36 personnes âgées de 18 à 93 ans. Impossible de mesurer chaque fibre : les chercheurs ont prélevé de petits échantillons, choisis au hasard dans toute la substance blanche, puis compté les fibres au microscope, à un grossissement d’environ 10 000 fois. Une méthode statistique, la stéréologie, permet ensuite de calculer la longueur totale."
+  },
+  {
+   "t": "3. Quatre tours de la Terre",
+   "p": "Résultat : à 20 ans, la longueur totale des fibres myélinisées est d’environ 176 000 km chez l’homme et 149 000 km chez la femme. Le tour de la Terre à l’équateur mesure 40 075 km. Le câblage d’un seul cerveau ferait donc entre 3,7 et 4,4 fois le tour de la planète."
+  },
+  {
+   "t": "4. Un réseau qui s’use avec l’âge",
+   "p": "Cette longueur diminue avec l’âge : à 80 ans, elle n’est plus que d’environ 97 200 km chez l’homme et 82 000 km chez la femme. Cela correspond à une baisse d’environ 10 % par décennie, soit 45 % entre 20 et 80 ans. Ce sont surtout les fibres les plus fines qui disparaissent. Selon les auteurs, cette perte pourrait expliquer une partie du déclin de certaines capacités chez les personnes âgées."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 176 000 km",
+   "de fibres chez l’homme à 20 ans"
+  ],
+  [
+   "≈ 149 000 km",
+   "de fibres chez la femme à 20 ans"
+  ],
+  [
+   "40 075 km",
+   "le tour de la Terre à l’équateur"
+  ],
+  [
+   "≈ 4",
+   "tours de la Terre"
+  ],
+  [
+   "≈ 10 %",
+   "de perte par décennie"
+  ],
+  [
+   "− 45 %",
+   "entre 20 et 80 ans"
+  ]
+ ],
+ "calcul": [
+  "Les fibres nerveuses myélinisées de la substance blanche d’un adulte de 20 ans mesurent, mises bout à bout, environ 149 000 km chez la femme et 176 000 km chez l’homme (Marner et al., 2003).",
+  "Le tour de la Terre à l’équateur fait 40 075 km. 149 000 ÷ 40 075 ≈ 3,7 et 176 000 ÷ 40 075 ≈ 4,4.",
+  "Le câblage de notre cerveau ferait donc environ quatre fois le tour de la Terre. Cette longueur diminue avec l’âge."
+ ],
+ "limites": "Ces valeurs sont des moyennes obtenues sur 36 cerveaux danois : elles varient d’une personne à l’autre. L’étude mesure une longueur de fibres, pas des capacités intellectuelles : la différence entre hommes et femmes ne permet pas de comparer leur intelligence. L’étude compte seulement les fibres myélinisées de la substance blanche, pas toutes les connexions du cerveau.",
+ "activites": [
+  {
+   "q": "Calcul. Combien de fois 176 000 km font-ils le tour de la Terre (40 075 km) ? Et 149 000 km ?",
+   "r": "176 000 ÷ 40 075 ≈ 4,4 et 149 000 ÷ 40 075 ≈ 3,7."
+  },
+  {
+   "q": "Âge. À 80 ans, il reste environ 97 200 km de fibres chez l’homme. Combien de tours de la Terre cela fait-il ?",
+   "r": "97 200 ÷ 40 075 ≈ 2,4 tours."
+  },
+  {
+   "q": "Pourcentage. Vérifie la diminution entre 20 et 80 ans chez l’homme, de 176 000 à 97 200 km.",
+   "r": "(176 000 − 97 200) ÷ 176 000 ≈ 0,45, soit une baisse d’environ 45 %."
+  },
+  {
+   "q": "Distance. La Lune est à environ 384 400 km de la Terre. Quelle part de cette distance représentent 176 000 km ?",
+   "r": "176 000 ÷ 384 400 ≈ 0,46 : presque la moitié du chemin vers la Lune."
+  },
+  {
+   "q": "Méthode. Pourquoi les chercheurs ont-ils choisi leurs échantillons au hasard dans toute la substance blanche ?",
+   "r": "Pour que les échantillons soient représentatifs de l’ensemble et que le résultat ne dépende pas d’une seule région, plus ou moins riche en fibres."
+  },
+  {
+   "q": "Vrai ou faux ? « La substance blanche est blanche parce qu’elle ne contient aucune cellule. »",
+   "r": "Faux. Elle contient des fibres nerveuses ; sa couleur claire vient de la myéline qui les entoure."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Substance grise",
+   "partie du cerveau riche en corps cellulaires de neurones."
+  ],
+  [
+   "Substance blanche",
+   "partie du cerveau faite de fibres nerveuses qui relient les régions entre elles."
+  ],
+  [
+   "Fibre nerveuse",
+   "long prolongement d’un neurone qui transporte le message nerveux."
+  ],
+  [
+   "Myéline",
+   "gaine graisseuse autour de certaines fibres, qui accélère le message nerveux."
+  ],
+  [
+   "Échantillon",
+   "petite partie prélevée pour étudier l’ensemble."
+  ],
+  [
+   "Circonférence",
+   "longueur du tour d’un cercle ou d’une sphère."
+  ]
+ ],
+ "sources": [
+  [
+   "Marner et al., « Marked loss of myelinated nerve fibers in the human brain with age », Journal of Comparative Neurology (2003) : 176 000 et 149 000 km à 20 ans, 97 200 et 82 000 km à 80 ans, −10 % par décennie",
+   "https://doi.org/10.1002/cne.10714"
+  ],
+  [
+   "NASA, Earth Fact Sheet : rayon moyen de 6 371 km, circonférence équatoriale de 40 075 km",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  ],
+  [
+   "NASA, Moon Fact Sheet : distance moyenne Terre-Lune d’environ 384 400 km",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+  ]
+ ]
+}

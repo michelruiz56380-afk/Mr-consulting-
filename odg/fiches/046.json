@@ -1,0 +1,118 @@
+{
+ "id": "046",
+ "url": "https://oscar-odg.fr/episodes/046-un-eclair-de-829-kilometres/",
+ "titre": "Un éclair de 829 kilomètres",
+ "theme": "Ciel et climat",
+ "disciplines": "Physique-chimie · Géographie · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "829 ± 8 km : le plus long éclair jamais mesuré, presque la distance Lille–Marseille (environ 835 km).",
+ "accroche": "Un éclair dure une fraction de seconde et semble ne parcourir que quelques kilomètres. Pourtant, en 2017, au-dessus des États-Unis, un seul éclair s’est étendu sur des centaines de kilomètres. Comment a-t-on pu le mesurer ?",
+ "objectifs": [
+  "Comprendre ce qu’est un éclair et un « mégaéclair ».",
+  "Savoir comment les satellites mesurent la foudre.",
+  "Lire et interpréter une incertitude de mesure (± 8 km).",
+  "Comparer une distance à des trajets connus.",
+  "Connaître les bons réflexes face à l’orage."
+ ],
+ "cours": [
+  {
+   "t": "1. Qu’est-ce qu’un éclair ?",
+   "p": "Un éclair est une gigantesque étincelle électrique qui se produit dans un orage, à l’intérieur d’un nuage, entre deux nuages ou entre un nuage et le sol. La plupart s’étendent sur quelques kilomètres, mais certains, appelés « mégaéclairs », parcourent des centaines de kilomètres."
+  },
+  {
+   "t": "2. Le record de 2017",
+   "p": "Le 22 octobre 2017, un seul éclair s’est étendu de l’est du Texas jusque près de Kansas City, aux États-Unis. L’Organisation météorologique mondiale (OMM) l’a certifié en 2025 : 829 kilomètres, à 8 km près. Il bat le record précédent, de 768 ± 8 km, enregistré le 29 avril 2020 dans le sud des États-Unis."
+  },
+  {
+   "t": "3. Mesurer la foudre depuis l’espace",
+   "p": "Ce record a été mesuré grâce aux détecteurs de foudre installés sur les satellites météorologiques géostationnaires américains GOES. Ils repèrent les éclairs en continu sur de très grandes surfaces. La longueur retenue est la plus grande distance mesurée en ligne droite sur le globe entre deux points de l’éclair, pas la longueur de toutes ses branches."
+  },
+  {
+   "t": "4. Se protéger de l’orage",
+   "p": "L’OMM rappelle que les seuls abris sûrs sont les bâtiments en dur équipés d’électricité et de plomberie, ou un véhicule fermé à toit métallique. Un abri de plage ou un arrêt de bus ne protègent pas. Si la foudre est à moins de 10 km, il faut rejoindre un de ces abris : un éclair peut parcourir une longue distance en quelques secondes."
+  }
+ ],
+ "reperes": [
+  [
+   "829 ± 8 km",
+   "longueur du record, certifié par l’OMM en 2025"
+  ],
+  [
+   "22 octobre 2017",
+   "date de l’éclair record"
+  ],
+  [
+   "768 ± 8 km",
+   "record précédent, le 29 avril 2020"
+  ],
+  [
+   "≈ 835 km",
+   "Lille–Marseille à vol d’oiseau"
+  ],
+  [
+   "GOES",
+   "satellites qui ont mesuré l’éclair"
+  ],
+  [
+   "17,1 s",
+   "record de durée d’un éclair (2020, Uruguay et Argentine)"
+  ]
+ ],
+ "calcul": [
+  "Le 22 octobre 2017, un seul éclair s’est étendu de l’est du Texas jusque près de Kansas City. L’OMM a certifié ce record en 2025 : 829 ± 8 km, mesuré par satellite.",
+  "La mesure correspond à la plus grande distance en ligne droite sur le globe entre deux points de l’éclair, pas à la longueur de toutes ses branches.",
+  "C’est presque la distance Lille–Marseille à vol d’oiseau, environ 835 km."
+ ],
+ "limites": "Le « ± 8 km » signifie que la longueur réelle se situe entre 821 et 837 km. La distance Lille–Marseille dépend des points choisis dans chaque ville : environ 835 km est une valeur approchée. La longueur mesurée est une ligne droite : le trajet réel de l’éclair, avec ses ramifications, est bien plus long.",
+ "activites": [
+  {
+   "q": "Incertitude. Entre quelles valeurs se situe la longueur réelle de l’éclair record ?",
+   "r": "829 − 8 = 821 km et 829 + 8 = 837 km."
+  },
+  {
+   "q": "Comparaison. De combien de kilomètres le record de 2017 dépasse-t-il le précédent (768 km) ?",
+   "r": "829 − 768 = 61 km."
+  },
+  {
+   "q": "Carte. Sur une carte de France au 1/10 000 000 (1 cm = 100 km), quelle longueur aurait l’éclair ?",
+   "r": "829 ÷ 100 ≈ 8,3 cm."
+  },
+  {
+   "q": "Durée. Le record de durée est de 17,1 secondes. Compte jusqu’à 17 à voix haute : qu’en penses-tu ?",
+   "r": "Réponse libre : c’est très long pour un éclair, qui dure habituellement une fraction de seconde."
+  },
+  {
+   "q": "Sécurité. Pendant un orage, tu es à la plage. Où dois-tu te mettre à l’abri ?",
+   "r": "Dans un bâtiment en dur avec électricité et plomberie, ou dans une voiture fermée à toit métallique. Pas sous un parasol ni dans un abri ouvert."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Éclair",
+   "décharge électrique géante qui se produit pendant un orage."
+  ],
+  [
+   "Mégaéclair",
+   "éclair exceptionnellement long, qui s’étend sur des centaines de kilomètres."
+  ],
+  [
+   "Satellite géostationnaire",
+   "satellite qui reste toujours au-dessus du même point de la Terre."
+  ],
+  [
+   "Incertitude",
+   "marge d’erreur d’une mesure, notée ± (plus ou moins)."
+  ],
+  [
+   "OMM",
+   "Organisation météorologique mondiale, agence des Nations unies."
+  ]
+ ],
+ "sources": [
+  [
+   "Organisation météorologique mondiale, « WMO certifies megaflash lightning record in USA » (2025)",
+   "https://wmo.int/media/news/wmo-certifies-megaflash-lightning-record-usa"
+  ]
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "003",
+ "url": "https://oscar-odg.fr/episodes/003-le-soleil-de-la-taille-d-une-orange/",
+ "titre": "Le Soleil de la taille d’une orange",
+ "theme": "Espace",
+ "disciplines": "Physique-chimie · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "Soleil : environ 1,39 million de km de diamètre ; Terre : 12 742 km. Le Soleil est environ 109 fois plus large que la Terre.",
+ "accroche": "Dans le ciel, le Soleil n’a pas l’air beaucoup plus grand que la Lune. Pourtant, on pourrait y loger plus d’un million de Terres. Comment se représenter des tailles et des distances aussi démesurées ?",
+ "objectifs": [
+  "Savoir que le Soleil est une étoile et d’où vient son énergie.",
+  "Comparer les tailles du Soleil et de la Terre grâce à un rapport.",
+  "Construire une maquette à l’échelle du Soleil et de la Terre.",
+  "Comprendre qu’un objet 109 fois plus large est environ 1,3 million de fois plus volumineux.",
+  "Connaître la distance Terre-Soleil et le temps que met la lumière à la parcourir."
+ ],
+ "cours": [
+  {
+   "t": "1. Le Soleil est une étoile",
+   "p": "Le Soleil est l’étoile la plus proche de nous : une immense boule de gaz très chaud. Environ 91 % de ses atomes sont de l’hydrogène et près de 9 % de l’hélium. Dans son cœur, à environ 15 millions de degrés, des noyaux d’hydrogène fusionnent pour former de l’hélium : c’est la fusion nucléaire. Elle libère une énergie colossale, au prix d’environ 4 millions de tonnes de matière transformées en énergie chaque seconde. Sa surface est bien plus « froide » : environ 5 500 °C."
+  },
+  {
+   "t": "2. Deux tailles, un rapport",
+   "p": "Le diamètre du Soleil est d’environ 1,39 million de km, celui de la Terre de 12 742 km. En divisant l’un par l’autre, on trouve environ 109 : il faudrait aligner 109 Terres pour couvrir le diamètre du Soleil. Ce rapport permet de construire une maquette : si le Soleil était une orange de 10 cm, la Terre serait une tête d’épingle de moins d’un millimètre."
+  },
+  {
+   "t": "3. Longueur, surface, volume",
+   "p": "Attention au piège : quand un objet est 109 fois plus large, son volume n’est pas 109 fois plus grand, mais 109 × 109 × 109 fois, soit environ 1,3 million de fois. Le Soleil pourrait donc contenir environ 1,3 million de Terres. Sa masse, elle, ne vaut « que » 333 000 Terres environ, car le Soleil est en moyenne moins dense que notre planète rocheuse."
+  },
+  {
+   "t": "4. Une distance que la lumière met 8 minutes à parcourir",
+   "p": "La Terre tourne autour du Soleil à environ 149,6 millions de km en moyenne. Cette distance sert d’unité en astronomie : l’unité astronomique (UA). Elle varie un peu au cours de l’année, de 147 à 152 millions de km, car l’orbite de la Terre n’est pas un cercle parfait. La lumière, qui parcourt près de 300 000 km par seconde, met environ 8 minutes et 20 secondes pour venir du Soleil : nous le voyons donc tel qu’il était il y a 8 minutes. Rappel de sécurité : il ne faut jamais regarder le Soleil directement, même avec des lunettes de soleil."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 109",
+   "fois le diamètre de la Terre"
+  ],
+  [
+   "≈ 1,3 million",
+   "de Terres pourraient tenir dans le Soleil"
+  ],
+  [
+   "≈ 333 000",
+   "fois la masse de la Terre"
+  ],
+  [
+   "149,6 millions de km",
+   "distance moyenne Terre-Soleil (1 UA)"
+  ],
+  [
+   "≈ 8 min 20 s",
+   "le temps de trajet de la lumière du Soleil"
+  ],
+  [
+   "≈ 5 500 °C",
+   "à la surface, environ 15 millions de degrés au cœur"
+  ]
+ ],
+ "calcul": [
+  "Diamètre du Soleil : environ 1 391 400 km. Diamètre de la Terre : 12 742 km.",
+  "Rapport : 1 391 400 ÷ 12 742 ≈ 109. Le Soleil est environ 109 fois plus large.",
+  "Maquette : si le Soleil est une orange de 10 cm, la Terre mesure 10 cm ÷ 109 ≈ 0,09 cm, soit 0,9 mm.",
+  "Distance : 149,6 millions de km ÷ 1,39 million de km ≈ 107,5. La Terre est à environ 107 diamètres solaires du Soleil.",
+  "À l’échelle de l’orange : 107,5 × 10 cm ≈ 10,7 m entre l’orange et la tête d’épingle."
+ ],
+ "limites": "Les valeurs sont arrondies et la distance Terre-Soleil varie d’environ 3 % au cours de l’année. La maquette respecte les tailles et la distance, mais pas tout : le Soleil n’est pas solide comme une orange, et la Terre tourne autour de lui à près de 30 km par seconde.",
+ "activites": [
+  {
+   "q": "Maquette. Avec une orange et une épingle, construis le modèle de l’épisode dans un couloir ou une cour. À quelle distance places-tu l’épingle ?",
+   "r": "À environ 10,7 m de l’orange. On mesure alors à quel point l’espace entre les deux est vide."
+  },
+  {
+   "q": "Calcul. Si le Soleil était un ballon de 20 cm de diamètre, quelle serait la taille de la Terre, et à quelle distance serait-elle ?",
+   "r": "20 cm ÷ 109 ≈ 0,18 cm, soit environ 1,8 mm. Distance : 107,5 × 20 cm ≈ 21,5 m."
+  },
+  {
+   "q": "Volume. Explique pourquoi environ 1,3 million de Terres pourraient tenir dans le Soleil.",
+   "r": "Le volume dépend du cube du diamètre : 109 × 109 × 109 ≈ 1 295 000, soit environ 1,3 million."
+  },
+  {
+   "q": "Lumière. La lumière parcourt environ 300 000 km par seconde. Combien de temps met-elle à parcourir les 149,6 millions de km qui nous séparent du Soleil ?",
+   "r": "149 600 000 ÷ 300 000 ≈ 499 secondes, soit environ 8 minutes et 20 secondes."
+  },
+  {
+   "q": "Pour aller plus loin. Neptune, la planète la plus lointaine, est à environ 30 UA du Soleil. À quelle distance de l’orange faudrait-il la placer ?",
+   "r": "30 × 10,7 m ≈ 320 m : plus de trois terrains de football."
+  },
+  {
+   "q": "Vrai ou faux ? « Le Soleil brûle comme un énorme feu de bois. »",
+   "r": "Faux. Le Soleil ne brûle pas : son énergie vient de la fusion nucléaire de l’hydrogène en hélium, dans son cœur."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Étoile",
+   "boule de gaz très chaud qui produit sa propre lumière grâce à la fusion nucléaire."
+  ],
+  [
+   "Fusion nucléaire",
+   "réaction où des noyaux d’atomes légers s’assemblent en noyaux plus lourds en libérant de l’énergie."
+  ],
+  [
+   "Unité astronomique (UA)",
+   "distance moyenne entre la Terre et le Soleil, environ 149,6 millions de km."
+  ],
+  [
+   "Échelle",
+   "rapport entre une longueur sur la maquette et la longueur réelle."
+  ],
+  [
+   "Volume",
+   "place occupée par un objet dans l’espace ; il varie comme le cube des longueurs."
+  ]
+ ],
+ "sources": [
+  [
+   "NASA, Sun Fact Sheet : diamètre, volume et masse comparés à la Terre, composition, températures, masse convertie en énergie",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+  ],
+  [
+   "NASA, Earth Fact Sheet : rayon de la Terre, distance moyenne, périhélie et aphélie, vitesse orbitale",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  ],
+  [
+   "NASA, Neptune Fact Sheet : distance de Neptune (environ 30 UA)",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+  ],
+  [
+   "NIST, vitesse de la lumière dans le vide (299 792,458 km/s)",
+   "https://physics.nist.gov/cgi-bin/cuu/Value?c"
+  ]
+ ]
+}

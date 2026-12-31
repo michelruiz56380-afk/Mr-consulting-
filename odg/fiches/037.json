@@ -1,0 +1,122 @@
+{
+ "id": "037",
+ "url": "https://oscar-odg.fr/episodes/037-44-millions-de-parties-d-echecs/",
+ "titre": "44 millions de parties d’échecs",
+ "theme": "Technologie et IA",
+ "disciplines": "Technologie · Mathématiques · Sciences numériques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "44 millions de parties en 9 heures : sur un seul échiquier, à une partie par heure, il faudrait environ 5 000 ans.",
+ "accroche": "Un joueur d’échecs passionné joue peut-être quelques milliers de parties dans sa vie. En 2017, un programme a joué 44 millions de parties contre lui-même en une seule journée de travail. Comment est-ce possible, et qu’a-t-il appris ?",
+ "objectifs": [
+  "Comprendre le principe de l’apprentissage par la pratique (« auto-apprentissage »).",
+  "Distinguer calcul en série et calcul en parallèle.",
+  "Convertir des heures en années.",
+  "Calculer un débit : un nombre de parties par seconde.",
+  "Garder un regard critique sur une comparaison entre humain et machine."
+ ],
+ "cours": [
+  {
+   "t": "1. AlphaZero, un programme qui part de zéro",
+   "p": "AlphaZero est un programme créé par DeepMind, un laboratoire de recherche de Google. Au départ, il ne connaissait que les règles des échecs : aucune ouverture, aucune stratégie. Il a appris en jouant contre lui-même, en partant de coups au hasard, et en ajustant peu à peu sa façon de jouer selon les résultats."
+  },
+  {
+   "t": "2. 44 millions de parties en 9 heures",
+   "p": "Pour les échecs, son entraînement a duré 9 heures et compté 44 millions de parties contre lui-même (Silver et al., 2017-2018). Après seulement 4 heures, il jouait déjà mieux que Stockfish, l’un des meilleurs programmes d’échecs de l’époque."
+  },
+  {
+   "t": "3. Le secret : le calcul en parallèle",
+   "p": "Ces parties n’ont pas été jouées une par une. Les chercheurs ont utilisé 5 000 processeurs spécialisés (des TPU) pour générer les parties en même temps, et 64 autres pour entraîner le réseau de neurones. C’est le calcul en parallèle : beaucoup de machines travaillent simultanément."
+  },
+  {
+   "t": "4. Le résultat",
+   "p": "Lors d’un match de 100 parties contre Stockfish, décrit dans la version de 2017 de l’article, AlphaZero n’a perdu aucune partie : 28 victoires et 72 nulles. La même méthode lui a permis d’apprendre aussi le shogi (échecs japonais) et le go."
+  }
+ ],
+ "reperes": [
+  [
+   "44 millions",
+   "de parties jouées contre lui-même"
+  ],
+  [
+   "9 heures",
+   "d’entraînement aux échecs"
+  ],
+  [
+   "4 heures",
+   "pour dépasser Stockfish"
+  ],
+  [
+   "5 000",
+   "processeurs pour générer les parties"
+  ],
+  [
+   "≈ 1 360",
+   "parties par seconde en moyenne"
+  ],
+  [
+   "≈ 5 000 ans",
+   "sur un seul échiquier, à 1 partie par heure"
+  ]
+ ],
+ "calcul": [
+  "En 9 heures d’entraînement, AlphaZero a joué 44 millions de parties d’échecs contre lui-même (Silver et al.).",
+  "Sur un seul échiquier, à une partie par heure, jour et nuit, il faudrait 44 millions d’heures.",
+  "Une année compte environ 8 766 heures (365,25 × 24) : 44 000 000 ÷ 8 766 ≈ 5 000 ans."
+ ],
+ "limites": "Une partie par heure est une hypothèse pour l’image : une partie humaine peut durer de quelques minutes à plusieurs heures. Les parties d’AlphaZero étaient jouées par des machines, avec un temps de réflexion très court. La comparaison montre la puissance du calcul en parallèle, pas qu’une machine « réfléchit » comme un humain.",
+ "activites": [
+  {
+   "q": "Conversion. Combien d’heures compte une année de 365,25 jours ?",
+   "r": "365,25 × 24 = 8 766 heures."
+  },
+  {
+   "q": "Calcul. Vérifie : combien d’années faudrait-il pour jouer 44 millions de parties à une partie par heure ?",
+   "r": "44 000 000 ÷ 8 766 ≈ 5 019, soit environ 5 000 ans."
+  },
+  {
+   "q": "Débit. Combien de parties AlphaZero a-t-il jouées en moyenne par seconde pendant ses 9 heures d’entraînement ?",
+   "r": "9 h = 32 400 s ; 44 000 000 ÷ 32 400 ≈ 1 358 parties par seconde."
+  },
+  {
+   "q": "Parallèle. Si 5 000 machines se partagent les 44 millions de parties, combien chacune en joue-t-elle ?",
+   "r": "44 000 000 ÷ 5 000 = 8 800 parties par machine."
+  },
+  {
+   "q": "Esprit critique. Peut-on dire qu’AlphaZero a « réfléchi » 5 000 ans ? Pourquoi ?",
+   "r": "Non : les parties ont été jouées en même temps par des milliers de processeurs, très vite. Les 5 000 ans mesurent le temps qu’il faudrait sur un seul échiquier, à vitesse humaine."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Intelligence artificielle",
+   "programme capable de réaliser des tâches qui demandent habituellement de l’intelligence humaine."
+  ],
+  [
+   "Auto-apprentissage",
+   "apprentissage d’un programme qui s’entraîne en jouant contre lui-même."
+  ],
+  [
+   "Calcul en parallèle",
+   "plusieurs processeurs qui travaillent en même temps sur une même tâche."
+  ],
+  [
+   "Processeur (TPU)",
+   "puce électronique qui effectue des calculs ; les TPU sont spécialisés pour l’apprentissage automatique."
+  ],
+  [
+   "Réseau de neurones",
+   "programme inspiré du cerveau, qui ajuste ses réglages à partir d’exemples."
+  ]
+ ],
+ "sources": [
+  [
+   "Silver et al., « A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play », Science (2018)",
+   "https://doi.org/10.1126/science.aar6404"
+  ],
+  [
+   "Silver et al., version de 2017 en accès libre (arXiv), dont le tableau des 44 millions de parties",
+   "https://arxiv.org/abs/1712.01815"
+  ]
+ ]
+}

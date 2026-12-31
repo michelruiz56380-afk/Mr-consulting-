@@ -1,0 +1,118 @@
+{
+ "id": "010",
+ "url": "https://oscar-odg.fr/episodes/010-ce-nuage-pese-cent-elephants/",
+ "titre": "Ce nuage pèse cent éléphants",
+ "theme": "Ciel et climat",
+ "disciplines": "Physique-chimie · Sciences de la vie et de la Terre · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "1 km³ de nuage × 0,5 g d’eau par m³ ≈ 500 tonnes d’eau, le poids d’environ 100 éléphants de 5 tonnes.",
+ "accroche": "Un nuage paraît léger comme du coton. Pourtant, il contient de l’eau, et l’eau a une masse. Combien pèse un nuage, et pourquoi ne tombe-t-il pas ?",
+ "objectifs": [
+  "Comprendre qu’un nuage est fait de gouttelettes d’eau liquide.",
+  "Convertir des kilomètres cubes en mètres cubes, des grammes en tonnes.",
+  "Calculer une masse à partir d’un volume et d’une densité.",
+  "Expliquer pourquoi un nuage flotte malgré sa masse.",
+  "Distinguer une estimation moyenne d’une mesure précise."
+ ],
+ "cours": [
+  {
+   "t": "1. De quoi est fait un nuage ?",
+   "p": "Un nuage n’est pas de la vapeur, qui est invisible : c’est un ensemble de minuscules gouttelettes d’eau liquide, ou de cristaux de glace, en suspension dans l’air. Elles se forment quand l’air humide se refroidit et que la vapeur d’eau se condense."
+  },
+  {
+   "t": "2. Estimer le volume d’un nuage",
+   "p": "Un cumulus, ce gros nuage blanc de beau temps, peut occuper environ 1 kilomètre cube. Un kilomètre cube, c’est un cube de 1 km de côté : 1 000 m × 1 000 m × 1 000 m, soit 1 milliard de mètres cubes."
+  },
+  {
+   "t": "3. Combien d’eau contient-il ?",
+   "p": "Selon le Service géologique des États-Unis (USGS), un cumulus contient environ 0,5 gramme d’eau par mètre cube. Pour 1 milliard de mètres cubes : 0,5 × 1 000 000 000 = 500 000 000 grammes, soit 500 000 kg, ou environ 500 tonnes."
+  },
+  {
+   "t": "4. Pourquoi le nuage ne tombe-t-il pas ?",
+   "p": "Selon l’USGS, le nuage flotte parce que l’air humide du nuage est moins dense que l’air sec qui l’entoure : le même volume de nuage pèse moins que le même volume d’air sec. Le nuage est lourd, mais l’air situé en dessous est encore plus lourd."
+  }
+ ],
+ "reperes": [
+  [
+   "1 km³",
+   "volume d’un cumulus moyen"
+  ],
+  [
+   "1 milliard",
+   "de mètres cubes dans 1 km³"
+  ],
+  [
+   "≈ 0,5 g",
+   "d’eau liquide par mètre cube de cumulus"
+  ],
+  [
+   "≈ 500 t",
+   "d’eau dans un cumulus de 1 km³"
+  ],
+  [
+   "≈ 5 t",
+   "masse d’un éléphant (hypothèse de l’épisode)"
+  ],
+  [
+   "≈ 100",
+   "éléphants pour égaler le nuage"
+  ]
+ ],
+ "calcul": [
+  "Un cumulus moyen occupe environ 1 km³, soit 1 milliard de mètres cubes.",
+  "Il contient environ 0,5 g d’eau liquide par mètre cube (USGS) : 0,5 g × 1 000 000 000 = 500 000 000 g, soit 500 000 kg ou environ 500 tonnes.",
+  "Avec un éléphant de 5 tonnes : 500 ÷ 5 = 100 éléphants."
+ ],
+ "limites": "Le volume et la teneur en eau varient beaucoup d’un nuage à l’autre : 500 tonnes est un ordre de grandeur pour un cumulus moyen, pas une mesure. Le calcul ne compte que l’eau des gouttelettes, pas l’air. La masse de 5 tonnes par éléphant est une valeur arrondie choisie pour l’image.",
+ "activites": [
+  {
+   "q": "Conversion. Combien de mètres cubes y a-t-il dans 1 km³ ?",
+   "r": "1 km = 1 000 m, donc 1 km³ = 1 000 × 1 000 × 1 000 = 1 000 000 000 m³ (1 milliard)."
+  },
+  {
+   "q": "Calcul. Vérifie la masse d’eau d’un nuage de 1 km³ à 0,5 g d’eau par mètre cube.",
+   "r": "0,5 × 1 000 000 000 = 500 000 000 g = 500 000 kg = 500 tonnes."
+  },
+  {
+   "q": "Proportionnalité. Quelle serait la masse d’eau d’un nuage de 3 km³ ?",
+   "r": "3 × 500 = 1 500 tonnes."
+  },
+  {
+   "q": "Comparaison. Une voiture pèse environ 1,5 tonne. Combien de voitures pèsent autant que le nuage de 1 km³ ?",
+   "r": "500 ÷ 1,5 ≈ 333 voitures."
+  },
+  {
+   "q": "Explication. Pourquoi un nuage de 500 tonnes peut-il flotter ?",
+   "r": "Parce que l’air humide du nuage est moins dense que l’air sec qui l’entoure : il flotte sur un air plus lourd que lui."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Cumulus",
+   "nuage blanc et bombé, fréquent par beau temps."
+  ],
+  [
+   "Condensation",
+   "passage de l’eau de l’état de vapeur à l’état liquide."
+  ],
+  [
+   "Kilomètre cube (km³)",
+   "volume d’un cube de 1 km de côté, soit 1 milliard de m³."
+  ],
+  [
+   "Densité",
+   "masse d’un volume donné, comparée à celle d’un autre corps."
+  ],
+  [
+   "Ordre de grandeur",
+   "valeur approchée qui donne une idée de la taille d’un nombre."
+  ]
+ ],
+ "sources": [
+  [
+   "US Geological Survey, « How much does a cloud weigh? »",
+   "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh"
+  ]
+ ]
+}

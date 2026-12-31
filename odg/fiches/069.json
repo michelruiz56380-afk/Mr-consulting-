@@ -1,0 +1,122 @@
+{
+ "id": "069",
+ "url": "https://oscar-odg.fr/episodes/069-la-file-de-fourmis/",
+ "titre": "La file de fourmis",
+ "theme": "Le vivant",
+ "disciplines": "Sciences de la vie et de la Terre · Mathématiques",
+ "public": "À partir de 11 ans · collège, lycée et grand public curieux",
+ "duree": "Activité de 30 à 45 minutes",
+ "chiffre": "19,8 × 10¹⁵ fourmis × 5 mm ≈ 100 milliards de km : environ 2,5 millions de fois le tour de la Terre.",
+ "accroche": "On croise des fourmis partout : dans le jardin, en forêt, sur le trottoir. Mais combien sont-elles sur toute la planète ? Et si on les mettait toutes en file indienne, jusqu’où irait la file ?",
+ "objectifs": [
+  "Lire et écrire un très grand nombre en notation scientifique.",
+  "Comprendre comment on estime une population impossible à compter.",
+  "Convertir des millimètres en kilomètres.",
+  "Interpréter une marge d’incertitude.",
+  "Distinguer une donnée scientifique d’une hypothèse illustrative."
+ ],
+ "cours": [
+  {
+   "t": "1. Compter l’incomptable",
+   "p": "Personne ne peut compter toutes les fourmis de la Terre une par une. Les scientifiques font donc des estimations : ils comptent les fourmis sur des surfaces échantillons, dans différents milieux, puis ils extrapolent à toute la planète."
+  },
+  {
+   "t": "2. Une étude mondiale",
+   "p": "En 2022, une équipe de chercheurs a rassemblé 489 études menées sur tous les continents. Résultat : environ 19,8 × 10¹⁵ fourmis, à 5 × 10¹⁵ près, soit près de 20 millions de milliards (Schultheiss et al., PNAS). Les auteurs qualifient eux-mêmes cette estimation de prudente."
+  },
+  {
+   "t": "3. Écrire un très grand nombre",
+   "p": "10¹⁵, c’est 1 suivi de 15 zéros : un million de milliards. 19,8 × 10¹⁵ s’écrit donc 19 800 000 000 000 000. La notation scientifique permet d’écrire et de comparer facilement de tels nombres."
+  },
+  {
+   "t": "4. Une file de fourmis",
+   "p": "Pour se représenter ce nombre, on imagine que chaque fourmi mesure 5 mm, une hypothèse choisie pour l’image, car la taille varie beaucoup selon les espèces. Bout à bout, la file mesurerait près de 100 milliards de km, environ 2,5 millions de fois le tour de la Terre."
+  }
+ ],
+ "reperes": [
+  [
+   "≈ 19,8 × 10¹⁵",
+   "fourmis sur Terre (estimation prudente)"
+  ],
+  [
+   "± 5 × 10¹⁵",
+   "marge de l’estimation"
+  ],
+  [
+   "489",
+   "études rassemblées"
+  ],
+  [
+   "5 mm",
+   "longueur d’une fourmi (hypothèse)"
+  ],
+  [
+   "≈ 100 milliards de km",
+   "longueur de la file"
+  ],
+  [
+   "≈ 2,5 millions",
+   "de tours de la Terre (40 075 km)"
+  ]
+ ],
+ "calcul": [
+  "Une étude publiée en 2022 a rassemblé 489 travaux pour estimer le nombre de fourmis sur Terre : environ 19,8 × 10¹⁵, à 5 × 10¹⁵ près (Schultheiss et al., PNAS).",
+  "On suppose, pour l’image, que chaque fourmi mesure 5 mm. Bout à bout : 19,8 × 10¹⁵ × 5 mm = 9,9 × 10¹⁶ mm, soit 9,9 × 10¹³ m, ou environ 99 milliards de km.",
+  "Le tour de la Terre à l’équateur fait 40 075 km (NASA). 99 milliards ÷ 40 075 ≈ 2,47 millions : environ 2,5 millions de tours."
+ ],
+ "limites": "La longueur de 5 mm est une hypothèse illustrative : la taille des fourmis varie beaucoup d’une espèce à l’autre. Avec la marge de l’estimation (± 5 × 10¹⁵ fourmis), la file irait d’environ 74 à 124 milliards de km. Le nombre de fourmis est une estimation, que les auteurs jugent prudente.",
+ "activites": [
+  {
+   "q": "Écriture. Écris 19,8 × 10¹⁵ en chiffres.",
+   "r": "19 800 000 000 000 000 (19,8 suivi de 15 rangs)."
+  },
+  {
+   "q": "Conversion. Combien de millimètres y a-t-il dans 1 km ?",
+   "r": "1 km = 1 000 m = 1 000 000 mm (10⁶ mm)."
+  },
+  {
+   "q": "Calcul. Vérifie la longueur de la file : 19,8 × 10¹⁵ fourmis de 5 mm.",
+   "r": "19,8 × 10¹⁵ × 5 = 9,9 × 10¹⁶ mm ; ÷ 10⁶ = 9,9 × 10¹⁰ km, soit 99 milliards de km."
+  },
+  {
+   "q": "Incertitude. Avec 14,8 × 10¹⁵ et 24,8 × 10¹⁵ fourmis, quelle serait la longueur de la file ?",
+   "r": "14,8 × 10¹⁵ × 5 mm = 7,4 × 10¹⁰ km (74 milliards) et 24,8 × 10¹⁵ × 5 mm = 1,24 × 10¹¹ km (124 milliards)."
+  },
+  {
+   "q": "Esprit critique. Dans ce calcul, qu’est-ce qui vient de l’étude et qu’est-ce qui est une hypothèse ?",
+   "r": "Le nombre de fourmis vient de l’étude ; la longueur de 5 mm par fourmi est une hypothèse choisie pour l’image."
+  }
+ ],
+ "vocabulaire": [
+  [
+   "Estimation",
+   "valeur approchée calculée à partir de mesures partielles."
+  ],
+  [
+   "Notation scientifique",
+   "écriture d’un nombre sous la forme a × 10ⁿ."
+  ],
+  [
+   "Extrapoler",
+   "étendre à un ensemble ce qui a été mesuré sur une partie."
+  ],
+  [
+   "Échantillon",
+   "partie d’un ensemble que l’on étudie pour en tirer des conclusions."
+  ],
+  [
+   "Incertitude",
+   "marge d’erreur d’une estimation, notée ± (plus ou moins)."
+  ]
+ ],
+ "sources": [
+  [
+   "Schultheiss et al., « The abundance, biomass, and distribution of ants on Earth », PNAS (2022)",
+   "https://doi.org/10.1073/pnas.2201550119"
+  ],
+  [
+   "NASA, Earth Fact Sheet (circonférence équatoriale)",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  ]
+ ]
+}
